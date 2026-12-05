@@ -1,0 +1,12 @@
+{
+  "ro.product.model": "PKT110",
+  "ro.build.version.release": "15",
+  "ro.build.version.sdk": "35",
+  "ro.soc.model": "MT6991",
+  "ro.product.cpu.abi": "arm64-v8a",
+  "pid": "8026",
+  "package": "com.smoking.smoking_detector",
+  "seconds": 60,
+  "started_utc": "2026-12-05T02:33:46.845091+00:00",
+  "cpu_count": "8"
+}

@@ -1,0 +1,688 @@
+D/ResourcesManagerExtImpl(29686): applyConfigurationToAppResourcesLocked app.getDisplayId() return callback.displayId:-1
+D/ResourcesManagerExtImpl(29686): applyConfigurationToAppResourcesLocked app.getDisplayId() return callback.displayId:0
+D/OplusInputMethodUtil(29686): init sDebug to false, init sDebugIme to false, init sAlwaysOn to false
+D/OplusInputMethodUtil(29686): updateDebugToClass InputMethodManager.DEBUG = false
+D/OplusInputMethodUtil(29686): updateDebugToClass ImeFocusController.DEBUG = false
+D/OplusInputMethodUtil(29686): updateDebugToClass InsetsController.DEBUG = false
+D/OplusInputMethodUtil(29686): updateDebugToClass BaseInputConnection.DEBUG = false
+D/ActivityThread(29686): ComponentInfo{com.smoking.smoking_detector/com.smoking.smoking_detector.MainActivity} checkFinished=false 2
+D/ResourcesManagerExtImpl(29686): applyConfigurationToAppResourcesLocked app.getDisplayId() return callback.displayId:0
+D/ResourcesManagerExtImpl(29686): applyConfigurationToAppResourcesLocked app.getDisplayId() return callback.displayId:0
+D/VRI[MainActivity](29686): relayoutWindow result, sizeChanged:true, surfaceControlChanged:true, transformHintChanged:false, mSurfaceSize:Point(1080, 2344), mLastSurfaceSize:Point(0, 0), mWidth:-1, mHeight:-1, requestedWidth:1080, requestedHeight:2344, transformHint:0, installOrientation:0, displayRotation:0, isSurfaceValid:true, attr.flag:-2122252032, tmpFrames:ClientWindowFrames{frame=[0,0][1080,2344] display=[0,0][1080,2344] parentFrame=[0,0][0,0]}, relayoutAsync:false, mSyncSeqId:0
+W/VRI[MainActivity](29686): updateBlastSurfaceIfNeeded, surfaceSize:Point(1080, 2344), lastSurfaceSize:Point(0, 0), format:-3, blastBufferQueue:null
+W/VRI[MainActivity](29686): handleResized, msg:, frameChanged:false, configChanged:false, displayChanged:false, attachedFrameChanged:false, compatScaleChanged:false, pendingDragResizing=false
+E/OplusCustomizeRestrictionManager(29686): sInstance is null, start a new sInstance
+E/ActivityThread(29686): Failed to find provider info for com.google.android.gms.fonts
+D/OplusInputMethodManagerInternal(29686): get inputMethodManager extension: com.android.internal.view.IInputMethodManager$Stub$Proxy@4b01ef6
+D/VRI[MainActivity](29686): relayoutWindow result, sizeChanged:false, surfaceControlChanged:true, transformHintChanged:false, mSurfaceSize:Point(1080, 2344), mLastSurfaceSize:Point(1080, 2344), mWidth:1080, mHeight:2344, requestedWidth:1080, requestedHeight:2344, transformHint:0, installOrientation:0, displayRotation:0, isSurfaceValid:false, attr.flag:-2122252032, tmpFrames:ClientWindowFrames{frame=[0,0][1080,2344] display=[0,0][1080,2344] parentFrame=[0,0][0,0]}, relayoutAsync:false, mSyncSeqId:0
+I/Quality (29686): MonitorInfo:com.smoking.smoking_detector,onCaptureStarted,CameraDeviceImpl.java_2280,91
+D/ActivityThread(29686): ComponentInfo{com.smoking.smoking_detector/com.smoking.smoking_detector.MainActivity} checkFinished=false 2
+D/ResourcesManagerExtImpl(29686): applyConfigurationToAppResourcesLocked app.getDisplayId() return callback.displayId:0
+D/ResourcesManagerExtImpl(29686): applyConfigurationToAppResourcesLocked app.getDisplayId() return callback.displayId:0
+D/VRI[MainActivity](29686): relayoutWindow result, sizeChanged:false, surfaceControlChanged:true, transformHintChanged:false, mSurfaceSize:Point(1080, 2344), mLastSurfaceSize:Point(1080, 2344), mWidth:1080, mHeight:2344, requestedWidth:1080, requestedHeight:2344, transformHint:0, installOrientation:0, displayRotation:0, isSurfaceValid:true, attr.flag:-2122252032, tmpFrames:ClientWindowFrames{frame=[0,0][1080,2344] display=[0,0][1080,2344] parentFrame=[0,0][0,0]}, relayoutAsync:false, mSyncSeqId:0
+W/VRI[MainActivity](29686): updateBlastSurfaceIfNeeded, surfaceSize:Point(1080, 2344), lastSurfaceSize:Point(1080, 2344), format:-3, blastBufferQueue:null
+W/VRI[MainActivity](29686): handleResized abandoned!
+D/ResourcesManagerExtImpl(31604): applyConfigurationToAppResourcesLocked app.getDisplayId() return callback.displayId:-1
+D/ResourcesManagerExtImpl(31604): applyConfigurationToAppResourcesLocked app.getDisplayId() return callback.displayId:0
+D/OplusInputMethodUtil(31604): init sDebug to false, init sDebugIme to false, init sAlwaysOn to false
+D/OplusInputMethodUtil(31604): updateDebugToClass InputMethodManager.DEBUG = false
+D/OplusInputMethodUtil(31604): updateDebugToClass ImeFocusController.DEBUG = false
+D/OplusInputMethodUtil(31604): updateDebugToClass InsetsController.DEBUG = false
+D/OplusInputMethodUtil(31604): updateDebugToClass BaseInputConnection.DEBUG = false
+D/ActivityThread(31604): ComponentInfo{com.smoking.smoking_detector/com.smoking.smoking_detector.MainActivity} checkFinished=false 2
+D/ResourcesManagerExtImpl(31604): applyConfigurationToAppResourcesLocked app.getDisplayId() return callback.displayId:0
+D/ResourcesManagerExtImpl(31604): applyConfigurationToAppResourcesLocked app.getDisplayId() return callback.displayId:0
+D/VRI[MainActivity](31604): relayoutWindow result, sizeChanged:true, surfaceControlChanged:true, transformHintChanged:false, mSurfaceSize:Point(1080, 2344), mLastSurfaceSize:Point(0, 0), mWidth:-1, mHeight:-1, requestedWidth:1080, requestedHeight:2344, transformHint:0, installOrientation:0, displayRotation:0, isSurfaceValid:true, attr.flag:-2122252032, tmpFrames:ClientWindowFrames{frame=[0,0][1080,2344] display=[0,0][1080,2344] parentFrame=[0,0][0,0]}, relayoutAsync:false, mSyncSeqId:0
+W/VRI[MainActivity](31604): updateBlastSurfaceIfNeeded, surfaceSize:Point(1080, 2344), lastSurfaceSize:Point(0, 0), format:-3, blastBufferQueue:null
+W/VRI[MainActivity](31604): handleResized, msg:, frameChanged:false, configChanged:false, displayChanged:false, attachedFrameChanged:false, compatScaleChanged:false, pendingDragResizing=false
+E/OplusCustomizeRestrictionManager(31604): sInstance is null, start a new sInstance
+D/OplusInputMethodManagerInternal(31604): get inputMethodManager extension: com.android.internal.view.IInputMethodManager$Stub$Proxy@5b742f7
+I/moking_detector(32168): isSwordfishLaunchAppEnabled_ 1 isSwordfishInstallAppEnabled_ 1
+E/moking_detector(32168): Unknown bits set in runtime_flags: 0x40000000
+I/moking_detector(32168): Using CollectorTypeCMC GC.
+E/moking_detector(32168): Not starting debugger since process cannot load the jdwp agent.
+D/nativeloader(32168): Load libframework-connectivity-tiramisu-jni.so using APEX ns com_android_tethering for caller /apex/com.android.tethering/javalib/framework-connectivity-t.jar: ok
+I/OneTrace(32168): Mark active for pid=32168? true
+D/cutils-dev(32168): otrace_set_tracing_enabled? true tag:0
+D/cutils-dev(32168): properties changed in otrace_seq_number_changed!
+D/SurfaceSyncGroup(32168): preCreateSurfaceSyncGroupTimerThread
+D/OplusActivityManager(32168): get AMS extension: android.os.BinderProxy@52e55fa
+D/CompactWindowAppManager(32168): initCompactApplicationInfo CompactMode: , NormalMode: 
+D/OplusScrollToTopManager(32168): setIsInWhiteList false
+D/OplusViewDebugManager(32168): OplusViewDebugManager Constructor android.view.debug.OplusViewDebugManager@fc9be08 [mHasViewDebugProperty true] [mHasMsgDebugProperty false] [DEBUG false] [EXTRAINFOENABLE false] [LIGHT_OS false]
+W/libc    (32168): Access denied finding property "ro.odm.prev.product.name"
+W/libc    (32168): Access denied finding property "ro.vendor.oplus.gundam"
+D/ApplicationLoaders(32168): Returning zygote-cached class loader: /system_ext/framework/androidx.window.extensions.jar
+D/ApplicationLoaders(32168): Returning zygote-cached class loader: /system_ext/framework/androidx.window.sidecar.jar
+D/nativeloader(32168): Configuring clns-7 for other apk /data/app/~~-KeoOZROqHFx0Aupo1nuWA==/com.smoking.smoking_detector-exOjGA81xggptUgyR9YXbA==/base.apk. target_sdk_version=36, uses_libraries=libOpenCL.so:libneuronusdk_adapter.mtk.so:libneuron_adapter_mgvi.so:libapuwareutils_v2.mtk.so:libapuwareutils.mtk.so:libapuwareapusys_v2.mtk.so:libmvpuop_mtk_nn.mtk.so:libmvpuop_mtk_cv.mtk.so:libmvpu_runtime_pub.mtk.so:libmvpu_engine_pub.mtk.so:libmvpu_pattern_pub.mtk.so:libmvpuop25_mtk_nn.mtk.so:libmvpuop25_mtk_cv.mtk.so:libmvpu_runtime_25_pub.mtk.so:libmvpu_engine_25_pub.mtk.so:libmvpu_pattern_25_pub.mtk.so, library_path=/data/app/~~-KeoOZROqHFx0Aupo1nuWA==/com.smoking.smoking_detector-exOjGA81xggptUgyR9YXbA==/lib/arm64:/data/app/~~-KeoOZROqHFx0Aupo1nuWA==/com.smoking.smoking_detector-exOjGA81xggptUgyR9YXbA==/base.apk!/lib/arm64-v8a, permitted_path=/data:/mnt/expand:/data/user/0/com.smoking.smoking_detector
+D/nativeloader(32168): Extending system_exposed_libraries: libneuronusdk_adapter.mtk.so:libapuwareutils_v2.mtk.so:libapuwareutils.mtk.so:libapuwareapusys_v2.mtk.so:libmvpuop_mtk_nn.mtk.so:libmvpuop_mtk_cv.mtk.so:libmvpu_runtime_pub.mtk.so:libmvpu_engine_pub.mtk.so:libmvpu_pattern_pub.mtk.so:libmvpuop25_mtk_nn.mtk.so:libmvpuop25_mtk_cv.mtk.so:libmvpu_runtime_25_pub.mtk.so:libmvpu_engine_25_pub.mtk.so:libmvpu_pattern_25_pub.mtk.so
+V/GraphicsEnvironment(32168): Currently set values for:
+V/GraphicsEnvironment(32168):   angle_gl_driver_selection_pkgs=[]
+V/GraphicsEnvironment(32168):   angle_gl_driver_selection_values=[]
+V/GraphicsEnvironment(32168): Global.Settings values are invalid: number of packages: 0, number of values: 0
+V/GraphicsEnvironment(32168): App is not on the allowlist for updatable production driver.
+D/ResourcesManagerExtImpl(32168): applyConfigurationToAppResourcesLocked app.getDisplayId() return callback.displayId:-1
+D/OplusGraphicsEvent(32168): OplusGraphicsEventListener create now!
+D/OplusGraphicsEvent(32168): addEventListener success!
+D/nativeloader(32168): Load libpowerhalwrap_jni.so using system ns (caller=/system_ext/framework/mediatek-framework.jar): ok
+I/PowerHalWrapper(32168): PowerHalWrapper.getInstance 
+I/M-ProMotion(32168): M-ProMotion is disabled
+D/WM-WrkMgrInitializer(32168): Initializing WorkManager with default configuration.
+D/WM-PackageManagerHelper(32168): Skipping component enablement for androidx.work.impl.background.systemjob.SystemJobService
+D/WM-Schedulers(32168): Created SystemJobScheduler and enabled SystemJobService
+I/HWUI    (32168): SupportApps size 0
+D/ResourcesManagerExtImpl(32168): applyConfigurationToAppResourcesLocked app.getDisplayId() return callback.displayId:0
+D/ExtensionsLoader(32168): createInstance(64bit) : createExtendedFactory
+D/ExtensionsLoader(32168): Opened libSchedAssistExtImpl.so
+E/SchedAssist(32168): ofbOpen failed with error=No such file or directory
+E/SchedAssist(32168): sysOpen failed with error=No such file or directory
+E/SchedAssist(32168): open sharedFd failed with error=Permission denied
+E/SchedAssist(32168): open sharedFd failed with error=Permission denied
+E/SchedAssist(32168): open sharedFd failed with error=Permission denied
+E/SchedAssist(32168): open sharedFd failed with error=No such file or directory
+D/vulkan  (32168): searching for layers in '/data/app/~~-KeoOZROqHFx0Aupo1nuWA==/com.smoking.smoking_detector-exOjGA81xggptUgyR9YXbA==/lib/arm64'
+D/vulkan  (32168): searching for layers in '/data/app/~~-KeoOZROqHFx0Aupo1nuWA==/com.smoking.smoking_detector-exOjGA81xggptUgyR9YXbA==/base.apk!/lib/arm64-v8a'
+D/colorx  (32168): I can't find colorx layer , let's enumerate colorx layers first.
+I/mali-WL (32168): Loaded config from file: /my_product/vendor/etc/crc.cfg (9 packages)
+I/mali-WL (32168): GPU config initialized successfully for package: com.smoking.smoking_detector
+D/MMUD    (32168): mtk_memory_debug_init com.smoking.smoking_detector 0xb400006fa1083c80
+D/MTK_COMPILER_OPT(32168): Conctrol flag is 0 for MTKInlineSIMD
+D/MTK_COMPILER_OPT(32168): Disable MTKInlineSIMD
+D/nativeloader(32168): Load /data/app/~~-KeoOZROqHFx0Aupo1nuWA==/com.smoking.smoking_detector-exOjGA81xggptUgyR9YXbA==/base.apk!/lib/arm64-v8a/libflutter.so using ns clns-7 from class loader (caller=/data/app/~~-KeoOZROqHFx0Aupo1nuWA==/com.smoking.smoking_detector-exOjGA81xggptUgyR9YXbA==/base.apk): ok
+D/skia    (32168): [SkFontMgr Android Parser] '/product/etc/fonts_customization.xml' could not be opened
+D/colorx  (32168): I can't find colorx layer , let's enumerate colorx layers first.
+D/MMUD    (32168): mtk_memory_debug_init com.smoking.smoking_detector 0xb400006eded21680
+D/MTK_COMPILER_OPT(32168): Conctrol flag is 0 for MTKInlineSIMD
+D/MTK_COMPILER_OPT(32168): Disable MTKInlineSIMD
+I/flutter (32168): [IMPORTANT:flutter/shell/platform/android/android_context_vk_impeller.cc(74)] Using the Impeller rendering backend (Vulkan).
+D/nativeloader(32168): Load /data/app/~~-KeoOZROqHFx0Aupo1nuWA==/com.smoking.smoking_detector-exOjGA81xggptUgyR9YXbA==/base.apk!/lib/arm64-v8a/libdartjni.so using ns clns-7 from class loader (caller=/data/app/~~-KeoOZROqHFx0Aupo1nuWA==/com.smoking.smoking_detector-exOjGA81xggptUgyR9YXbA==/base.apk): ok
+I/oplus.android.OplusFrameworkFactoryImpl(32168): Unknow feature:IOplusTextViewRTLUtilForUG
+I/SurfaceFactory(32168): [static] sSurfaceFactory = com.mediatek.view.impl.SurfaceFactoryImpl@f6ce3ae
+D/OplusInputMethodUtil(32168): init sDebug to false, init sDebugIme to false, init sAlwaysOn to false
+D/OplusInputMethodUtil(32168): updateDebugToClass InputMethodManager.DEBUG = false
+D/OplusInputMethodUtil(32168): updateDebugToClass ImeFocusController.DEBUG = false
+D/OplusInputMethodUtil(32168): updateDebugToClass InsetsController.DEBUG = false
+D/OplusInputMethodUtil(32168): updateDebugToClass BaseInputConnection.DEBUG = false
+D/OplusWindowManager(32168): get WMS extension: android.os.BinderProxy@a2b003f
+D/ActivityThread(32168): ComponentInfo{com.smoking.smoking_detector/com.smoking.smoking_detector.MainActivity} checkFinished=false 2
+D/ResourcesManagerExtImpl(32168): applyConfigurationToAppResourcesLocked app.getDisplayId() return callback.displayId:0
+I/PowerHalWrapper(32168): PowerHalWrapper.getInstance 
+D/WindowManager(32168): Add to mViews: com.android.internal.policy.DecorView{4a3d136 I.E...... R.....ID 0,0-0,0 alpha=1.0 viewInfo = }[MainActivity],pkg= com.smoking.smoking_detector
+D/ExtensionsLoader(32168): createInstance(64bit) : createExtendedFactory
+D/ExtensionsLoader(32168): Opened libhwuiextimpl.so
+D/skia    (32168): setRusSupported enable 1
+D/ExtensionsLoader(32168): createInstance(64bit) : createExtendedFactory
+D/ExtensionsLoader(32168): Opened libSchedAssistExtImpl.so
+D/ViewRootImplExtImpl(32168): onDisplayChanged -1 for VRI android.view.ViewRootImpl@553cac2
+D/ResourcesManagerExtImpl(32168): applyConfigurationToAppResourcesLocked app.getDisplayId() return callback.displayId:0
+E/OplusBracketLog(32168): [OplusViewMirrorManager] updateHostViewRootIfNeeded, not support android.view.ViewRootImpl@553cac2
+I/WindowExtensionsImpl(32168): Initializing Window Extensions, vendor API level=6, activity embedding enabled=true
+I/SurfaceView(32168): 12853910 onAttachedToWindow
+D/ViewRootImplExtImpl(32168): wrapConfigInfoIntoFlags rotation=0, smallestScreenWidthDp=0, residentWS=false, scenario=0, bounds=Rect(0, 0 - 1080, 2344), relayoutAsync=false, flags=0, newFlags=1228931072, title=com.smoking.smoking_detector/com.smoking.smoking_detector.MainActivity
+D/VRI[MainActivity](32168): relayoutWindow result, sizeChanged:true, surfaceControlChanged:true, transformHintChanged:false, mSurfaceSize:Point(1080, 2344), mLastSurfaceSize:Point(0, 0), mWidth:-1, mHeight:-1, requestedWidth:1080, requestedHeight:2344, transformHint:0, installOrientation:0, displayRotation:0, isSurfaceValid:true, attr.flag:-2122252032, tmpFrames:ClientWindowFrames{frame=[0,0][1080,2344] display=[0,0][1080,2344] parentFrame=[0,0][0,0]}, relayoutAsync:false, mSyncSeqId:0
+W/VRI[MainActivity](32168): updateBlastSurfaceIfNeeded, surfaceSize:Point(1080, 2344), lastSurfaceSize:Point(0, 0), format:-3, blastBufferQueue:null
+D/BufferQueueConsumer(32168): [](id:7da800000000,api:0,p:-1,c:32168) connect: controlledByApp=false
+D/SurfaceView(32168): 12853910, SurfaceView[com.smoking.smoking_detector/com.smoking.smoking_detector.MainActivity], layerid: 971304 createBlastSurfaceControls
+D/BufferQueueConsumer(32168): [](id:7da800000001,api:0,p:-1,c:32168) connect: controlledByApp=false
+I/SurfaceView(32168): 12853910 visibleChanged -- surfaceCreated 
+D/Surface (32168): Surface::dispatchSetGameApi
+D/Surface (32168): dispatchSetGameApi pid[32168] tid[32210] GameApi[1]
+D/Surface (32168): dispatchSetGameApi res:0
+D/vulkan  (32168): set game api vulkan successfully
+D/MAGT_SYNC_FRAME(32168): MAGT Frame Sync [MEM]: create object, fd = 163, size = 1600
+D/MAGT_SYNC_FRAME(32168): MAGT Frame Sync [MEM]: map object, fd = 163, size = 1600, addr = 0x704a5d4000
+W/libc    (32168): Access denied finding property "ro.vendor.mbrain.mode"
+D/moking_detector(32168): Can't load libmbrainSDK
+D/SurfaceView(32168): 12853910 handleSyncNoBuffer
+W/VRI[MainActivity](32168): performTraversals: cancelAndRedraw, mLastPerformTraversalsSkipDrawReasonpredraw_yx
+I/DynamicFramerate [FRTCConfigManager](32168): initFrameRateConfig: init with OplusDynamicFRTCConfig
+I/DynamicFramerate [FRTCConfigManager](32168): 	levelsFor120hz: [120, 60]
+I/DynamicFramerate [FRTCConfigManager](32168): 	thresholdsFor120hz: [300]
+I/DynamicFramerate [FRTCConfigManager](32168): 	levelsFor90hz: [90, 45]
+I/DynamicFramerate [FRTCConfigManager](32168): 	thresholdsFor90hz: [214]
+I/DynamicFramerate [FRTCConfigManager](32168): FRTCConfigManager: FRTC_CAPABILITY = 120, package name = com.smoking.smoking_detector, WINDOW_ANIMATION_SPEED_RATE = 10, SCROLL_ANIMATION_SPEED_RATE = 20, PACKAGE_ENABLE = false
+I/DynamicFramerate [DynamicFrameRateController](32168): init info: mPackageName = com.smoking.smoking_detector, mIsEnabled = false
+D/MMUD    (32168): get_leak_baseline 3246391296
+W/VRI[MainActivity](32168): performTraversals: cancelAndRedraw, mLastPerformTraversalsSkipDrawReasonpredraw_yx
+W/VRI[MainActivity](32168): handleResized, msg:, frameChanged:false, configChanged:false, displayChanged:false, attachedFrameChanged:false, compatScaleChanged:false, pendingDragResizing=false
+D/WindowLayoutComponentImpl(32168): app addWindowLayoutInfoListener activity:com.smoking.smoking_detector.MainActivity@e9a5df8 consumer :pe0@38dba70
+I/GrallocExtra(32168): gralloc_extra_query:is_SW3D 0
+I/GrallocExtra(32168): gralloc_extra_query:is_SW3D 0
+D/BLASTBufferQueue(32168): [SurfaceView[com.smoking.smoking_detector/com.smoking.smoking_detector.MainActivity]#1](f:0,a:1) acquireNextBufferLocked size=1080x2344 mFrameNumber=1 applyTransaction=true mTimestamp=1174701680458632(auto) mPendingTransactions.size=0 graphicBufferId=138160507977738 transform=0
+W/libc    (32168): Access denied finding property "ro.vendor.mbrain.mode"
+D/moking_detector(32168): Can't load libmbrainSDK
+D/SurfaceView(32168): 12853910 finishedDrawing
+D/SurfaceView(32168): 12853910 performDrawFinished mAttachedToWindow true
+I/SurfaceControl(32168):  setExtendedRangeBrightness sc=Surface(name=com.smoking.smoking_detector/com.smoking.smoking_detector.MainActivity)/@0x604ee6e,currentBufferRatio=1.0,desiredRatio=1.0
+D/SurfaceView(32168): 12853910 dispatchDraw mDrawFinished true isAboveParent false (mPrivateFlags & PFLAG_SKIP_DRAW) 128
+D/SurfaceView(32168): 12853910 clearSurfaceViewPort mCornerRadius 0.0
+D/BLASTBufferQueue(32168): [VRI[MainActivity]#0](f:0,a:1) acquireNextBufferLocked size=1080x2344 mFrameNumber=1 applyTransaction=true mTimestamp=1174701687153170(auto) mPendingTransactions.size=0 graphicBufferId=138160507977744 transform=0
+D/VRI[MainActivity](32168): Received frameCommittedCallback lastAttemptedDrawFrameNum=1 didProduceBuffer=true syncBuffer=false
+D/ExtensionsLoader(32168): createInstance(64bit) : createExtendedFactory
+D/ExtensionsLoader(32168): Opened libSchedAssistExtImpl.so
+D/VRI[MainActivity](32168): draw finished. seqId=0
+E/OplusCustomizeRestrictionManager(32168): sInstance is null, start a new sInstance
+D/BufferQueueConsumer(32168): [](id:7da800000002,api:0,p:-1,c:32168) connect: controlledByApp=true
+D/skia    (32168): setRusSupported enable 1
+D/nativeloader(32168): Load /data/app/~~-KeoOZROqHFx0Aupo1nuWA==/com.smoking.smoking_detector-exOjGA81xggptUgyR9YXbA==/base.apk!/lib/arm64-v8a/libultralytics.so using ns clns-7 from class loader (caller=/data/app/~~-KeoOZROqHFx0Aupo1nuWA==/com.smoking.smoking_detector-exOjGA81xggptUgyR9YXbA==/base.apk): ok
+I/ObjectDetector(32168): Labels loaded from model metadata.
+D/nativeloader(32168): Load /data/app/~~-KeoOZROqHFx0Aupo1nuWA==/com.smoking.smoking_detector-exOjGA81xggptUgyR9YXbA==/base.apk!/lib/arm64-v8a/liblitert_jni.so using ns clns-7 from class loader (caller=/data/app/~~-KeoOZROqHFx0Aupo1nuWA==/com.smoking.smoking_detector-exOjGA81xggptUgyR9YXbA==/base.apk): ok
+I/litert  (32168): [litert_runtime_builtin.cc:63] Loaded runtime library and found kLiteRtRuntimeBuiltin.
+I/litert  (32168): [environment.cc:36] Creating LiteRT environment with options
+W/litert  (32168): [npu_registry.cc:34] NPU accelerator could not be loaded and registered: kLiteRtStatusErrorNotFound.
+I/litert  (32168): [gpu_registry.cc:130] Attempting to load GPU accelerator(libLiteRtGpuAccelerator.so).
+I/litert  (32168): [gpu_registry.cc:130] Attempting to load GPU accelerator(libLiteRtClGlAccelerator.so).
+I/litert  (32168): [accelerator_registry.cc:54] RegisterAccelerator: ptr=0xb400006ec2df0bc0, name=LiteRT GPU
+I/litert  (32168): [gpu_registry.cc:138] Dynamically loaded GPU accelerator(libLiteRtClGlAccelerator.so) registered.
+I/litert  (32168): [accelerator_registry.cc:54] RegisterAccelerator: ptr=0xb400006ec2df0c80, name=CpuAccelerator
+I/litert  (32168): [cpu_registry.cc:75] XNNPACK CPU accelerator registered.
+D/BufferQueueConsumer(32168): [](id:7da800000003,api:0,p:-1,c:32168) connect: controlledByApp=true
+D/skia    (32168): setRusSupported enable 1
+I/litert  (32168): [compiled_model.cc:829] Flatbuffer model initialized directly from incoming litert model.
+I/tflite  (32168): Initialized TensorFlow Lite runtime.
+D/MMUD    (32168): mtk_memory_debug_init com.smoking.smoking_detector 0xb400006ec217d3c0
+D/OPENCL_ICD_LOADER(32168): initCLTraceLevel sCLTraceLevel = 0
+D/OPENCL_ICD_LOADER(32168): initCLTraceLevel CL_TARGET_OPENCL_VERSION = 300
+D/OPENCL_ICD_LOADER(32168): Init clImportMemoryARM_fptr 0x6f3c9b20a0
+I/native  (32168): I0000 00:00:1796441144.618303   32236 delegate_opencl.cc:604] options->hint_waiting_for_completion: false
+I/native  (32168): I0000 00:00:1796441144.618339   32236 delegate_opencl.cc:606] options->kernel_batch_size: -1
+W/libc    (32168): Access denied finding property "ro.hardware.chipname"
+D/VRI[MainActivity](32168): onFocusEvent true
+D/libMEOW (32168): meow new tls: 0xb400006e307c0500
+D/libMEOW (32168): meow reload base cfg path: na
+D/libMEOW (32168): meow reload overlay cfg path: na
+D/libMEOW (32168): applied 0 plugin for [com.smoking.smoking_detector].
+E/libEGL  (32168): call to OpenGL ES API with no current context (logged once per thread)
+I/litert  (32168): [environment.cc:47] Adding options to the existing LiteRT environment
+I/tflite  (32168): Loaded OpenCL library with dlopen.
+I/litert  (32168): [gpu_environment.cc:241] Created OpenCL device from provided device id and platform id.
+I/litert  (32168): [gpu_environment.cc:306] Reusing provided EGL environment.
+I/litert  (32168): [gpu_environment.h:155] Created LiteRT GpuEnvironment.
+I/litert  (32168): [environment.cc:47] Adding options to the existing LiteRT environment
+D/HWUI    (32168): RenderProxy::destroy: this=0xb400006ec2534900, mContext=0xb400006ec1ce00c0
+D/HWUI    (32168): SkiaVulkanPipeline::setSurface: this=0xb400006ec253cdc0, surface=NULL
+I/tflite  (32168): Replacing 256 out of 256 node(s) with delegate (LITERT_CL) node, yielding 1 partitions for subgraph 0 (main).
+D/BufferQueueConsumer(32168): [ImageReader-1x1f22m7-32168-0](id:7da800000002,api:0,p:-1,c:32168) disconnect
+I/native  (32168): I0000 00:00:1796441144.641060   32236 delegate_kernel.cc:979] Initializing OpenCL-based API from serialized data.
+I/MTK_APPList( 1150): [updateFPS] pid(32168) : 30 => -1
+I/native  (32168): I0000 00:00:1796441144.672455   32236 delegate_kernel.cc:866] Initialized InferenceContext from serialized data.
+E/litert  (32168): [litert_compiled_model_jni.cc:1205] Failed to get input tensor type: Input tensor not found: images
+I/ObjectDetector(32168): LiteRT compiled on GPU; inputDims=[1, 640, 640, 3] outputDims=[[1, 8, 8400]] outputCounts=[67200]
+D/QuirkSettingsLoader(32168): QuirkSettings$MetadataHolderService is not found.
+D/CameraX (32168): QuirkSettings from app metadata: null
+D/CameraX (32168): QuirkSettings by default: QuirkSettings{enabledWhenDeviceHasQuirk=true, forceEnabledQuirks=[], forceDisabledQuirks=[]}
+D/DeviceQuirks(32168): camera2 DeviceQuirks = 
+D/CXCP    (32168): Created UseCaseConfigurationMap
+D/CXCP    (32168): Created CameraPipe in 0.105 ms
+D/CXCP    (32168): Camera2DeviceCache: Expected minimum camera count = 2
+D/CXCP    (32168): Created CameraFactoryAdapter in 0.005 ms
+I/CameraManagerExtImpl(32168): packagename is com.smoking.smoking_detector
+I/OplusCameraManager(32168): saveOpPackageName, mOpPackageName: com.smoking.smoking_detector
+I/OplusCameraManagerGlobal(32168): setClientInfo, packageName: com.smoking.smoking_detector, uid: 10320, pid: 32168
+I/OplusCameraManagerGlobal(32168): Connecting to camera service
+I/CameraManagerGlobal(32168): Connecting to camera service
+I/CXCP    (32168): Loaded CameraIdList [CameraId-0, CameraId-1, CameraId-2, CameraId-3, CameraId-4]
+D/CXCP    (32168): Loading metadata for CameraId-2
+I/OplusCameraManagerGlobal(32168): setClientInfo, packageName: com.smoking.smoking_detector, uid: 10320, pid: 32168
+I/CXCP    (32168): Loaded metadata for CameraId-2 in 3.089 ms
+D/CXCP    (32168): Loading metadata for CameraId-3
+I/OplusCameraManagerGlobal(32168): setClientInfo, packageName: com.smoking.smoking_detector, uid: 10320, pid: 32168
+I/CXCP    (32168): Loaded metadata for CameraId-3 in 2.515 ms
+D/CXCP    (32168): Loading metadata for CameraId-4
+I/OplusCameraManagerGlobal(32168): setClientInfo, packageName: com.smoking.smoking_detector, uid: 10320, pid: 32168
+I/CXCP    (32168): Loaded metadata for CameraId-4 in 1.796 ms
+D/CXCP    (32168): Updated available camera list: [] -> [0, 1, 2, 3, 4]
+D/CXCP    (32168): Creating new surface combinations for: [0, 1, 2, 3, 4]
+D/CXCP    (32168): Loading metadata for CameraId-0
+I/OplusCameraManagerGlobal(32168): setClientInfo, packageName: com.smoking.smoking_detector, uid: 10320, pid: 32168
+I/CXCP    (32168): Loaded metadata for CameraId-0 in 6.040 ms
+D/CameraQuirks(32168): camera2 CameraQuirks = CloseCaptureSessionOnVideoQuirk | FinalizeSessionOnCloseQuirk
+D/CXCP    (32168): Loading metadata for CameraId-1
+I/OplusCameraManagerGlobal(32168): setClientInfo, packageName: com.smoking.smoking_detector, uid: 10320, pid: 32168
+I/CXCP    (32168): Loaded metadata for CameraId-1 in 8.573 ms
+D/CameraQuirks(32168): camera2 CameraQuirks = CloseCaptureSessionOnVideoQuirk | FinalizeSessionOnCloseQuirk
+D/CameraQuirks(32168): camera2 CameraQuirks = CloseCaptureSessionOnVideoQuirk | FinalizeSessionOnCloseQuirk
+D/CameraQuirks(32168): camera2 CameraQuirks = CloseCaptureSessionOnVideoQuirk | FinalizeSessionOnCloseQuirk
+D/CameraQuirks(32168): camera2 CameraQuirks = CloseCaptureSessionOnVideoQuirk | FinalizeSessionOnCloseQuirk
+D/CXCP    (32168): Committed new surface combination map. Total cameras: 5
+D/CameraRepository(32168): Added camera: 0
+D/CameraQuirks(32168): camera2 CameraQuirks = CloseCaptureSessionOnVideoQuirk | FinalizeSessionOnCloseQuirk
+I/CXCP    (32168): Device Level: INFO_SUPPORTED_HARDWARE_LEVEL_3
+D/CXCP    (32168): Created CameraInternalAdapter<CameraId-0(1)> for CameraId-0
+D/CameraRepository(32168): Added camera: 1
+D/CameraQuirks(32168): camera2 CameraQuirks = CloseCaptureSessionOnVideoQuirk | FinalizeSessionOnCloseQuirk
+I/CXCP    (32168): Device Level: INFO_SUPPORTED_HARDWARE_LEVEL_FULL
+D/CXCP    (32168): Created CameraInternalAdapter<CameraId-1(2)> for CameraId-1
+D/CameraRepository(32168): Added camera: 2
+D/CameraQuirks(32168): camera2 CameraQuirks = CloseCaptureSessionOnVideoQuirk | FinalizeSessionOnCloseQuirk
+I/CXCP    (32168): Device Level: INFO_SUPPORTED_HARDWARE_LEVEL_3
+D/CXCP    (32168): Created CameraInternalAdapter<CameraId-2(3)> for CameraId-2
+D/CameraRepository(32168): Added camera: 3
+D/CameraQuirks(32168): camera2 CameraQuirks = CloseCaptureSessionOnVideoQuirk | FinalizeSessionOnCloseQuirk
+I/CXCP    (32168): Device Level: INFO_SUPPORTED_HARDWARE_LEVEL_3
+D/CXCP    (32168): Created CameraInternalAdapter<CameraId-3(4)> for CameraId-3
+D/CameraRepository(32168): Added camera: 4
+D/CameraQuirks(32168): camera2 CameraQuirks = CloseCaptureSessionOnVideoQuirk | FinalizeSessionOnCloseQuirk
+I/CXCP    (32168): Device Level: INFO_SUPPORTED_HARDWARE_LEVEL_3
+D/CXCP    (32168): Created CameraInternalAdapter<CameraId-4(5)> for CameraId-4
+I/OplusCameraManagerGlobal(32168): setClientInfo, packageName: com.smoking.smoking_detector, uid: 10320, pid: 32168
+D/CXCP    (32168): Loaded ConcurrentCameraIdsSet {{0, 1}}
+I/CameraPresencePrvdr(32168): Starting CameraPresenceProvider monitoring.
+I/CameraPresenceSrc(32168): First observer added. Starting monitoring.
+I/PipePresenceSrc(32168): Starting to collect camera ID flow.
+D/CameraPresencePrvdr(32168): Registered state observer for camera: 0
+D/CameraPresencePrvdr(32168): Registered state observer for camera: 1
+D/CameraPresencePrvdr(32168): Registered state observer for camera: 2
+D/CameraPresencePrvdr(32168): Registered state observer for camera: 3
+D/CameraPresencePrvdr(32168): Registered state observer for camera: 4
+D/CameraValidator(32168): Verifying camera lens facing on OP5DCBL1
+I/CameraManagerExtImpl(32168): packagename is com.smoking.smoking_detector
+I/OplusCameraManager(32168): saveOpPackageName, mOpPackageName: com.smoking.smoking_detector
+I/OplusCameraManagerGlobal(32168): setClientInfo, packageName: com.smoking.smoking_detector, uid: 10320, pid: 32168
+I/OplusCameraManagerGlobal(32168): setClientInfo, packageName: com.smoking.smoking_detector, uid: 10320, pid: 32168
+I/OplusCameraManagerGlobal(32168): setClientInfo, packageName: com.smoking.smoking_detector, uid: 10320, pid: 32168
+D/CXCP    (32168): Emitting camera ID list: [CameraId-0, CameraId-1, CameraId-2, CameraId-3, CameraId-4]
+D/CXCP    (32168): Emitting camera ID list: [CameraId-0, CameraId-1, CameraId-2, CameraId-3, CameraId-4]
+D/CXCP    (32168): Emitting camera ID list: [CameraId-0, CameraId-1, CameraId-2, CameraId-3, CameraId-4]
+D/PipePresenceSrc(32168): Flow emitted new camera set: CameraIdentifier{cameraIds=0}, CameraIdentifier{cameraIds=1}, CameraIdentifier{cameraIds=2}, CameraIdentifier{cameraIds=3}, CameraIdentifier{cameraIds=4}
+I/PipePresenceSrc(32168): Handling first camera set, triggering fresh query.
+D/CXCP    (32168): Emitting camera ID list: [CameraId-0, CameraId-1, CameraId-2, CameraId-3, CameraId-4]
+D/CXCP    (32168): Emitting camera ID list: [CameraId-0, CameraId-1, CameraId-2, CameraId-3, CameraId-4]
+D/CXCP    (32168): Emitting camera ID list: [CameraId-0, CameraId-1, CameraId-2, CameraId-3, CameraId-4]
+I/OplusCameraManagerGlobal(32168): setClientInfo, packageName: com.smoking.smoking_detector, uid: 10320, pid: 32168
+D/PipePresenceSrc(32168): [FetchData] Refreshed camera list from hardware: [CameraIdentifier{cameraIds=0}, CameraIdentifier{cameraIds=1}, CameraIdentifier{cameraIds=2}, CameraIdentifier{cameraIds=3}, CameraIdentifier{cameraIds=4}]
+I/OplusCameraManagerGlobal(32168): setClientInfo, packageName: com.smoking.smoking_detector, uid: 10320, pid: 32168
+I/OplusCameraManagerGlobal(32168): setClientInfo, packageName: com.smoking.smoking_detector, uid: 10320, pid: 32168
+I/OplusCameraManagerGlobal(32168): setClientInfo, packageName: com.smoking.smoking_detector, uid: 10320, pid: 32168
+I/OplusCameraManagerGlobal(32168): setClientInfo, packageName: com.smoking.smoking_detector, uid: 10320, pid: 32168
+I/OplusCameraManagerGlobal(32168): setClientInfo, packageName: com.smoking.smoking_detector, uid: 10320, pid: 32168
+I/OplusCameraManagerGlobal(32168): setClientInfo, packageName: com.smoking.smoking_detector, uid: 10320, pid: 32168
+I/OplusCameraManagerGlobal(32168): setClientInfo, packageName: com.smoking.smoking_detector, uid: 10320, pid: 32168
+D/DeviceQuirks(32168): core DeviceQuirks = SurfaceOrderQuirk
+D/ExtensionsLoader(32168): createInstance(64bit) : createExtendedFactory
+D/ExtensionsLoader(32168): Opened libsensorextimpl.so
+W/CXCP    (32168): Detaching [] from UseCaseManager<CameraGraphConfigProvider<CameraId-0>> (Ignored)
+D/ResolvedFeatureGroup(32168): resolveFeatureGroup: sessionConfig = SessionConfig@8d4ab77 {useCases=[Preview:jj0-57d50590-f67b-4300-b076-e46271e6e760, ImageAnalysis:u40-937ad9de-e868-4166-90bf-208b02188151, ImageCapture:f50-51d0170f-5d4f-40e0-82e8-bda8b0fde642], frameRateRange=[0, 0], requiredFeatureGroup=[], preferredFeatureGroup=[], effects=[], viewPort=null}, lensFacing = 1
+D/CameraUseCaseAdapter(32168): addUseCases: appUseCasesToAdd = [Preview:jj0-57d50590-f67b-4300-b076-e46271e6e760, ImageAnalysis:u40-937ad9de-e868-4166-90bf-208b02188151, ImageCapture:f50-51d0170f-5d4f-40e0-82e8-bda8b0fde642], featureGroup = null
+D/CXCP    (32168): Creating config for PREVIEW
+D/CXCP    (32168): Creating config for IMAGE_ANALYSIS
+D/CXCP    (32168): Creating config for IMAGE_CAPTURE
+D/CXCP    (32168): Creating config for PREVIEW
+D/CXCP    (32168): Creating config for IMAGE_ANALYSIS
+D/CXCP    (32168): Creating config for IMAGE_CAPTURE
+D/UseCase (32168): applyFeaturesToConfig: mFeatureGroup = null, this = Preview:jj0-57d50590-f67b-4300-b076-e46271e6e760
+D/UseCase (32168): applyFeaturesToConfig: mFeatureGroup = null, this = ImageAnalysis:u40-937ad9de-e868-4166-90bf-208b02188151
+D/UseCase (32168): applyFeaturesToConfig: mFeatureGroup = null, this = ImageCapture:f50-51d0170f-5d4f-40e0-82e8-bda8b0fde642
+D/UseCase (32168): applyFeaturesToConfig: mFeatureGroup = null, this = Preview:jj0-57d50590-f67b-4300-b076-e46271e6e760
+D/UseCase (32168): applyFeaturesToConfig: mFeatureGroup = null, this = ImageAnalysis:u40-937ad9de-e868-4166-90bf-208b02188151
+D/UseCase (32168): applyFeaturesToConfig: mFeatureGroup = null, this = ImageCapture:f50-51d0170f-5d4f-40e0-82e8-bda8b0fde642
+D/UseCase (32168): applyFeaturesToConfig: mFeatureGroup = null, this = Preview:jj0-57d50590-f67b-4300-b076-e46271e6e760
+D/UseCase (32168): applyFeaturesToConfig: mFeatureGroup = null, this = ImageAnalysis:u40-937ad9de-e868-4166-90bf-208b02188151
+D/UseCase (32168): applyFeaturesToConfig: mFeatureGroup = null, this = ImageCapture:f50-51d0170f-5d4f-40e0-82e8-bda8b0fde642
+D/CXCP    (32168): DynamicRangeResolver: Resolved dynamic range for use case jj0-57d50590-f67b-4300-b076-e46271e6e760 to no compatible HDR dynamic ranges.
+D/CXCP    (32168): DynamicRange@45e8813{encoding=UNSPECIFIED, bitDepth=0}
+D/CXCP    (32168): ->
+D/CXCP    (32168): DynamicRange@b67ea50{encoding=SDR, bitDepth=8}
+D/CXCP    (32168): resolvedDynamicRanges = {g50@c67c702=DynamicRange@b67ea50{encoding=SDR, bitDepth=8}, y40@18a004d=DynamicRange@b67ea50{encoding=SDR, bitDepth=8}, kj0@3d573e4=DynamicRange@b67ea50{encoding=SDR, bitDepth=8}}
+D/CXCP    (32168): getSuggestedStreamSpecifications: isPreviewStabilizationSupported = true, isFeatureComboInvocation = false
+D/CXCP    (32168): resolveSpecsByCheckingMethod: checkingMethod = WITHOUT_FEATURE_COMBO
+D/CXCP    (32168): resolveSpecsBySettings: featureSettings = FeatureSettings(cameraMode=0, requiredMaxBitDepth=8, hasVideoCapture=false, videoStabilization=UNSPECIFIED, isUltraHdrOn=false, isHighSpeedOn=false, isFeatureComboInvocation=false, requiresFeatureComboQuery=false, targetFpsRange=[0, 0], isStrictFpsRequired=false)
+D/CameraQuirks(32168): camera2 CameraQuirks = CloseCaptureSessionOnVideoQuirk | FinalizeSessionOnCloseQuirk
+D/CameraQuirks(32168): camera2 CameraQuirks = CloseCaptureSessionOnVideoQuirk | FinalizeSessionOnCloseQuirk
+D/CameraQuirks(32168): camera2 CameraQuirks = CloseCaptureSessionOnVideoQuirk | FinalizeSessionOnCloseQuirk
+D/CXCP    (32168): orderedSurfaceConfigListForStreamUseCase = [SurfaceConfig(configType=JPEG, configSize=MAXIMUM, streamUseCase=STILL_CAPTURE), SurfaceConfig(configType=PRIV, configSize=PREVIEW, streamUseCase=PREVIEW), SurfaceConfig(configType=YUV, configSize=PREVIEW, streamUseCase=PREVIEW)]
+D/CXCP    (32168): resolveSpecsBySettings: bestSizesAndFps = BestSizesAndMaxFpsForConfigs(bestSizes=[4096x3072, 1440x1088, 640x480], bestSizesForStreamUseCase=[4096x3072, 1440x1088, 640x480], maxFpsForBestSizes=30, maxFpsForStreamUseCase=30, maxFpsForAllSizes=2147483647)
+W/CXCP    (32168): Detaching [] from UseCaseManager<CameraGraphConfigProvider<CameraId-0>> (Ignored)
+D/UseCase (32168): applyFeaturesToConfig: mFeatureGroup = null, this = Preview:jj0-57d50590-f67b-4300-b076-e46271e6e760
+D/Preview (32168): onSuggestedStreamSpecUpdated: primaryStreamSpec = StreamSpec{resolution=1440x1088, originalConfiguredResolution=1440x1088, dynamicRange=DynamicRange@b67ea50{encoding=SDR, bitDepth=8}, sessionType=0, expectedFrameRateRange=[0, 0], implementationOptions=ma@c7c4381, zslDisabled=false}, secondaryStreamSpec null
+D/DeferrableSurface(32168): Surface created[total_surfaces=1, used_surfaces=0](yx0@4403c26}
+D/DeferrableSurface(32168): Surface created[total_surfaces=2, used_surfaces=0](h60@963f4b2}
+D/DeferrableSurface(32168): New surface in use[total_surfaces=2, used_surfaces=1](h60@963f4b2}
+D/DeferrableSurface(32168): use count+1, useCount=1 h60@963f4b2
+D/UseCase (32168): applyFeaturesToConfig: mFeatureGroup = null, this = ImageAnalysis:u40-937ad9de-e868-4166-90bf-208b02188151
+D/ImageAnalysis(32168): onSuggestedStreamSpecUpdated: primaryStreamSpec = StreamSpec{resolution=640x480, originalConfiguredResolution=640x480, dynamicRange=DynamicRange@b67ea50{encoding=SDR, bitDepth=8}, sessionType=0, expectedFrameRateRange=[0, 0], implementationOptions=ma@13ff55f, zslDisabled=false}, secondaryStreamSpec null
+D/BufferQueueConsumer(32168): [](id:7da800000004,api:0,p:-1,c:32168) connect: controlledByApp=true
+D/BufferQueueConsumer(32168): [](id:7da800000005,api:0,p:-1,c:32168) connect: controlledByApp=true
+D/DeferrableSurface(32168): Surface created[total_surfaces=3, used_surfaces=1](h60@b789bac}
+D/UseCase (32168): applyFeaturesToConfig: mFeatureGroup = null, this = ImageCapture:f50-51d0170f-5d4f-40e0-82e8-bda8b0fde642
+D/ImageCapture(32168): onSuggestedStreamSpecUpdated: primaryStreamSpec = StreamSpec{resolution=4096x3072, originalConfiguredResolution=4096x3072, dynamicRange=DynamicRange@b67ea50{encoding=SDR, bitDepth=8}, sessionType=0, expectedFrameRateRange=[0, 0], implementationOptions=ma@898887b, zslDisabled=false}, secondaryStreamSpec null
+D/ImageCapture(32168): createPipeline(cameraId: 0, streamSpec: StreamSpec{resolution=4096x3072, originalConfiguredResolution=4096x3072, dynamicRange=DynamicRange@b67ea50{encoding=SDR, bitDepth=8}, sessionType=0, expectedFrameRateRange=[0, 0], implementationOptions=ma@898887b, zslDisabled=false})
+D/BufferQueueConsumer(32168): [](id:7da800000006,api:0,p:-1,c:32168) connect: controlledByApp=true
+D/DeferrableSurface(32168): Surface created[total_surfaces=4, used_surfaces=1](h60@ca9c698}
+D/CXCP    (32168): Attaching [Preview:jj0-57d50590-f67b-4300-b076-e46271e6e760, ImageAnalysis:u40-937ad9de-e868-4166-90bf-208b02188151, ImageCapture:f50-51d0170f-5d4f-40e0-82e8-bda8b0fde642] from UseCaseManager<CameraGraphConfigProvider<CameraId-0>>
+D/CXCP    (32168): Prepared UseCaseGraphContext (Deferred)
+W/LOG_FLOWCTRL(32168): ==LOGS OVER PROC QUOTA(300), rows(310) bytes(28813) com.smoking.smoking_detector DROPPED==
+D/OplusScrollToTopManager(32168): com.smoking.smoking_detector/com.smoking.smoking_detector.MainActivity,This com.android.internal.policy.DecorView{4a3d136 V.E...... R....... 0,0-1080,2344 aid=0 alpha=1.0 viewInfo = }[MainActivity] change focus to true
+I/MTK_APPList( 1150): [updateFPS] pid(32168) : -1 => 30
+D/HWUI    (32168): SkiaVulkanPipeline::setSurface: this=0xb400006ec253cdc0, surface=NULL
+D/libMEOW (32168): meow delete tls: 0xb400006e307c0500
+D/ProfileInstaller(32168): Skipping profile installation for com.smoking.smoking_detector
+D/OplusInputMethodManagerInternal(32168): get inputMethodManager extension: com.android.internal.view.IInputMethodManager$Stub$Proxy@f260325
+D/OplusViewDragTouchViewHelper(32168): dispatchTouchView action = 1
+D/ViewRootImplExtImpl(32168): the up motion event handled by client, just return
+D/CXCP    (32168): UseCaseCameraRequestControlImpl: Building SessionConfig...
+D/CXCP    (32168): UseCaseCameraRequestControlImpl: SessionConfig built. Updating state...
+D/CXCP    (32168): UseCaseCameraRequestControlImpl: State update processing.
+D/CXCP    (32168): UseCaseCameraState#updateState: parameters = {CaptureRequest.Key(android.control.aeExposureCompensation)=0, CaptureRequest.Key(android.control.aeMode)=1, CaptureRequest.Key(android.control.afMode)=4, CaptureRequest.Key(android.control.awbMode)=1, CaptureRequest.Key(android.control.zoomRatio)=1.0}, internalParameters = {Metadata.Key(camerax.tag_bundle)=android.hardware.camera2.CaptureRequest.setTag.CX}, streams = [Stream-5], template = RequestTemplate(value=1)
+D/CXCP    (32168): Update RepeatingRequest: Request(streams=[Stream-5], template=RequestTemplate(value=1))@b1971b4
+D/CXCP    (32168): Building CaptureRequest for Request(streams=[Stream-5], template=RequestTemplate(value=1))@b1971b4
+D/CXCP    (32168): CXCP#createCaptureRequest-0 - 0.363 ms
+D/CXCP    (32168): GraphRequestProcessor-1 submitting Camera2CaptureSequence-2
+D/CXCP    (32168): CXCP#setRepeatingRequest-0 - 1.367 ms
+D/CXCP    (32168): GraphRequestProcessor-1 submitted Camera2CaptureSequence-2
+D/DeferrableSurface(32168): surface closed,  useCount=2 closed=true h60@1f83a1e
+D/DeferrableSurface(32168): surface closed,  useCount=0 closed=true yx0@6b4c2d2
+D/DeferrableSurface(32168): Surface terminated[total_surfaces=3, used_surfaces=3](yx0@6b4c2d2}
+D/DeferrableSurface(32168): use count-1,  useCount=1 closed=true h60@1f83a1e
+D/DeferrableSurface(32168): surface closed,  useCount=1 closed=true h60@475e3b3
+W/ScreenFlashWrapper(32168): completePendingScreenFlashClear: none pending!
+D/ImageCapture(32168): clearPipeline
+D/DeferrableSurface(32168): surface closed,  useCount=1 closed=true h60@e61080f
+D/CXCP    (32168): Detaching [Preview:jj0-bee9f120-f95f-47fd-904b-5e4fe8c4fdf3, ImageAnalysis:u40-0fe84e50-0c19-464b-bdb4-1985f6f780d7, ImageCapture:f50-bafbe4e8-bf08-4693-a8b3-44bd65b0dc9d] from UseCaseManager<CameraGraphConfigProvider<CameraId-0>>
+W/ScreenFlashWrapper(32168): completePendingScreenFlashClear: none pending!
+D/CXCP    (32168): LowLightBoostControl#setLowLightBoostAsync: lowLightBoost = false
+D/CXCP    (32168): UseCaseCameraRequestControl: closed
+D/CXCP    (32168): reset: videoUsage = 0
+D/CXCP    (32168): setFlashAsync: flashMode = 2, requestControl = null
+D/CXCP    (32168): setFlashAsync: flashMode = 2, requestControl = null
+W/CXCP    (32168): Attach [] from UseCaseManager<CameraGraphConfigProvider<CameraId-0>> (Ignored)
+W/CXCP    (32168): Detaching [] from UseCaseManager<CameraGraphConfigProvider<CameraId-0>> (Ignored)
+D/CXCP    (32168): Closing UseCaseCamera-4
+I/CXCP    (32168): Closing CameraGraph-3
+W/CXCP    (32168): Detaching [] from UseCaseManager<CameraGraphConfigProvider<CameraId-1>> (Ignored)
+D/ResolvedFeatureGroup(32168): resolveFeatureGroup: sessionConfig = SessionConfig@5b94838 {useCases=[Preview:jj0-074e1afa-76c3-4578-a764-d8eaf38d0f1f, ImageAnalysis:u40-807f0798-ab8f-4bca-8749-782bfe3a959f, ImageCapture:f50-52352a4d-1f28-4ef9-9277-fe50a37f3c0f], frameRateRange=[0, 0], requiredFeatureGroup=[], preferredFeatureGroup=[], effects=[], viewPort=null}, lensFacing = 0
+D/CameraUseCaseAdapter(32168): addUseCases: appUseCasesToAdd = [Preview:jj0-074e1afa-76c3-4578-a764-d8eaf38d0f1f, ImageAnalysis:u40-807f0798-ab8f-4bca-8749-782bfe3a959f, ImageCapture:f50-52352a4d-1f28-4ef9-9277-fe50a37f3c0f], featureGroup = null
+D/CXCP    (32168): Creating config for PREVIEW
+D/CXCP    (32168): Closed Camera2CameraController(CameraGraph-3)
+D/CXCP    (32168): Closing GraphRequestProcessor-1
+D/CXCP    (32168): Closing GraphRequestProcessor-1
+D/CXCP    (32168): Creating config for IMAGE_ANALYSIS
+D/CXCP    (32168): Creating config for IMAGE_CAPTURE
+D/CXCP    (32168): GraphProcessor(cameraGraph: CameraGraph-3) onGraphStopping
+D/CXCP    (32168): CameraGraph-3 state updated to GRAPH_STOPPING
+D/CXCP    (32168): Updated current camera internal state to CombinedCameraState(state=CLOSING, error=null)
+D/CXCP    (32168): CaptureSessionState-3 Shutdown
+D/CXCP    (32168): Creating config for PREVIEW
+D/CXCP    (32168): Creating config for IMAGE_ANALYSIS
+D/CXCP    (32168): Creating config for IMAGE_CAPTURE
+D/UseCase (32168): applyFeaturesToConfig: mFeatureGroup = null, this = Preview:jj0-074e1afa-76c3-4578-a764-d8eaf38d0f1f
+D/CXCP    (32168): Camera2CaptureSequenceProcessor-1#stopRepeating
+D/UseCase (32168): applyFeaturesToConfig: mFeatureGroup = null, this = ImageAnalysis:u40-807f0798-ab8f-4bca-8749-782bfe3a959f
+D/UseCase (32168): applyFeaturesToConfig: mFeatureGroup = null, this = ImageCapture:f50-52352a4d-1f28-4ef9-9277-fe50a37f3c0f
+D/CXCP    (32168): CXCP#stopRepeating-0 - 0.878 ms
+D/CXCP    (32168): Camera2CaptureSequenceProcessor-1#abortCaptures
+D/UseCase (32168): applyFeaturesToConfig: mFeatureGroup = null, this = Preview:jj0-074e1afa-76c3-4578-a764-d8eaf38d0f1f
+D/UseCase (32168): applyFeaturesToConfig: mFeatureGroup = null, this = ImageAnalysis:u40-807f0798-ab8f-4bca-8749-782bfe3a959f
+D/UseCase (32168): applyFeaturesToConfig: mFeatureGroup = null, this = ImageCapture:f50-52352a4d-1f28-4ef9-9277-fe50a37f3c0f
+D/UseCase (32168): applyFeaturesToConfig: mFeatureGroup = null, this = Preview:jj0-074e1afa-76c3-4578-a764-d8eaf38d0f1f
+D/UseCase (32168): applyFeaturesToConfig: mFeatureGroup = null, this = ImageAnalysis:u40-807f0798-ab8f-4bca-8749-782bfe3a959f
+D/UseCase (32168): applyFeaturesToConfig: mFeatureGroup = null, this = ImageCapture:f50-52352a4d-1f28-4ef9-9277-fe50a37f3c0f
+D/CXCP    (32168): DynamicRangeResolver: Resolved dynamic range for use case jj0-074e1afa-76c3-4578-a764-d8eaf38d0f1f to no compatible HDR dynamic ranges.
+D/CXCP    (32168): DynamicRange@45e8813{encoding=UNSPECIFIED, bitDepth=0}
+D/CXCP    (32168): ->
+D/CXCP    (32168): DynamicRange@b67ea50{encoding=SDR, bitDepth=8}
+D/CXCP    (32168): resolvedDynamicRanges = {g50@3016302=DynamicRange@b67ea50{encoding=SDR, bitDepth=8}, y40@a588c4d=DynamicRange@b67ea50{encoding=SDR, bitDepth=8}, kj0@7655777=DynamicRange@b67ea50{encoding=SDR, bitDepth=8}}
+D/CXCP    (32168): getSuggestedStreamSpecifications: isPreviewStabilizationSupported = true, isFeatureComboInvocation = false
+D/CXCP    (32168): resolveSpecsByCheckingMethod: checkingMethod = WITHOUT_FEATURE_COMBO
+D/CXCP    (32168): resolveSpecsBySettings: featureSettings = FeatureSettings(cameraMode=0, requiredMaxBitDepth=8, hasVideoCapture=false, videoStabilization=UNSPECIFIED, isUltraHdrOn=false, isHighSpeedOn=false, isFeatureComboInvocation=false, requiresFeatureComboQuery=false, targetFpsRange=[0, 0], isStrictFpsRequired=false)
+D/CameraQuirks(32168): camera2 CameraQuirks = CloseCaptureSessionOnVideoQuirk | FinalizeSessionOnCloseQuirk
+D/CameraQuirks(32168): camera2 CameraQuirks = CloseCaptureSessionOnVideoQuirk | FinalizeSessionOnCloseQuirk
+D/CameraQuirks(32168): camera2 CameraQuirks = CloseCaptureSessionOnVideoQuirk | FinalizeSessionOnCloseQuirk
+D/CXCP    (32168): orderedSurfaceConfigListForStreamUseCase = [SurfaceConfig(configType=JPEG, configSize=MAXIMUM, streamUseCase=STILL_CAPTURE), SurfaceConfig(configType=PRIV, configSize=PREVIEW, streamUseCase=PREVIEW), SurfaceConfig(configType=YUV, configSize=PREVIEW, streamUseCase=PREVIEW)]
+D/CXCP    (32168): resolveSpecsBySettings: bestSizesAndFps = BestSizesAndMaxFpsForConfigs(bestSizes=[3264x2448, 1440x1088, 640x480], bestSizesForStreamUseCase=[3264x2448, 1440x1088, 640x480], maxFpsForBestSizes=30, maxFpsForStreamUseCase=30, maxFpsForAllSizes=2147483647)
+W/CXCP    (32168): Detaching [] from UseCaseManager<CameraGraphConfigProvider<CameraId-1>> (Ignored)
+D/UseCase (32168): applyFeaturesToConfig: mFeatureGroup = null, this = Preview:jj0-074e1afa-76c3-4578-a764-d8eaf38d0f1f
+D/Preview (32168): onSuggestedStreamSpecUpdated: primaryStreamSpec = StreamSpec{resolution=1440x1088, originalConfiguredResolution=1440x1088, dynamicRange=DynamicRange@b67ea50{encoding=SDR, bitDepth=8}, sessionType=0, expectedFrameRateRange=[0, 0], implementationOptions=ma@3aea049, zslDisabled=false}, secondaryStreamSpec null
+D/DeferrableSurface(32168): Surface created[total_surfaces=4, used_surfaces=3](yx0@7a6ad4e}
+D/DeferrableSurface(32168): Surface created[total_surfaces=5, used_surfaces=3](h60@c44505a}
+D/DeferrableSurface(32168): New surface in use[total_surfaces=5, used_surfaces=4](h60@c44505a}
+D/DeferrableSurface(32168): use count+1, useCount=1 h60@c44505a
+D/UseCase (32168): applyFeaturesToConfig: mFeatureGroup = null, this = ImageAnalysis:u40-807f0798-ab8f-4bca-8749-782bfe3a959f
+D/ImageAnalysis(32168): onSuggestedStreamSpecUpdated: primaryStreamSpec = StreamSpec{resolution=640x480, originalConfiguredResolution=640x480, dynamicRange=DynamicRange@b67ea50{encoding=SDR, bitDepth=8}, sessionType=0, expectedFrameRateRange=[0, 0], implementationOptions=ma@7250c67, zslDisabled=false}, secondaryStreamSpec null
+D/BufferQueueConsumer(32168): [](id:7da80000000b,api:0,p:-1,c:32168) connect: controlledByApp=true
+D/BufferQueueConsumer(32168): [](id:7da80000000c,api:0,p:-1,c:32168) connect: controlledByApp=true
+D/DeferrableSurface(32168): Surface created[total_surfaces=6, used_surfaces=4](h60@337da14}
+D/UseCase (32168): applyFeaturesToConfig: mFeatureGroup = null, this = ImageCapture:f50-52352a4d-1f28-4ef9-9277-fe50a37f3c0f
+D/ImageCapture(32168): onSuggestedStreamSpecUpdated: primaryStreamSpec = StreamSpec{resolution=3264x2448, originalConfiguredResolution=3264x2448, dynamicRange=DynamicRange@b67ea50{encoding=SDR, bitDepth=8}, sessionType=0, expectedFrameRateRange=[0, 0], implementationOptions=ma@d6c0803, zslDisabled=false}, secondaryStreamSpec null
+D/ImageCapture(32168): createPipeline(cameraId: 1, streamSpec: StreamSpec{resolution=3264x2448, originalConfiguredResolution=3264x2448, dynamicRange=DynamicRange@b67ea50{encoding=SDR, bitDepth=8}, sessionType=0, expectedFrameRateRange=[0, 0], implementationOptions=ma@d6c0803, zslDisabled=false})
+D/BufferQueueConsumer(32168): [](id:7da80000000d,api:0,p:-1,c:32168) connect: controlledByApp=true
+D/DeferrableSurface(32168): Surface created[total_surfaces=7, used_surfaces=4](h60@6c28380}
+D/CXCP    (32168): Attaching [Preview:jj0-074e1afa-76c3-4578-a764-d8eaf38d0f1f, ImageAnalysis:u40-807f0798-ab8f-4bca-8749-782bfe3a959f, ImageCapture:f50-52352a4d-1f28-4ef9-9277-fe50a37f3c0f] from UseCaseManager<CameraGraphConfigProvider<CameraId-1>>
+D/CXCP    (32168): Prepared UseCaseGraphContext (Deferred)
+D/CXCP    (32168): Configured UseCaseCamera-5
+D/CXCP    (32168): setFlashAsync: flashMode = 2, requestControl = tq@c9d215f
+D/CXCP    (32168): Notifying [] camera control ready
+D/ImageCapture(32168): onCameraControlReady
+E/CXCP    (32168): StreamUseCaseUtil: SessionConfig has stream use case but also contains 0 surfaces, abort populateSurfaceToStreamUseCaseMapping().
+D/CXCP    (32168): setFlashAsync: flashMode = 2, requestControl = tq@c9d215f
+W/CXCP    (32168): Expected stream use case for h60@337da14, null cannot be set!
+D/DeferrableSurface(32168): surface closed,  useCount=1 closed=true h60@c44505a
+W/CXCP    (32168): Expected stream use case for h60@6c28380, null cannot be set!
+D/DeferrableSurface(32168): surface closed,  useCount=0 closed=true yx0@7a6ad4e
+D/DeferrableSurface(32168): Surface terminated[total_surfaces=6, used_surfaces=4](yx0@7a6ad4e}
+D/DeferrableSurface(32168): use count-1,  useCount=0 closed=true h60@c44505a
+D/DeferrableSurface(32168): Surface no longer in use[total_surfaces=6, used_surfaces=3](h60@c44505a}
+D/DeferrableSurface(32168): Surface terminated[total_surfaces=5, used_surfaces=3](h60@c44505a}
+D/DeferrableSurface(32168): Surface created[total_surfaces=6, used_surfaces=3](yx0@3f7204f}
+D/DeferrableSurface(32168): Surface created[total_surfaces=7, used_surfaces=3](h60@75281c8}
+I/CXCP    (32168): CameraGraph-4 (Camera 1)
+I/CXCP    (32168):   Facing:    Front (Physical, Full)
+I/CXCP    (32168):   Mode:      Normal
+I/CXCP    (32168): Outputs:
+I/CXCP    (32168):   Stream-8    Output-8    640x480     YUV_420_888      [DynamicRangeProfile(value=1)] [StreamUseHint(value=0)]
+I/CXCP    (32168):   Stream-9    Output-9    3264x2448   JPEG             [DynamicRangeProfile(value=1)] [StreamUseHint(value=0)]
+I/CXCP    (32168): Session Template: TEMPLATE_PREVIEW
+I/CXCP    (32168): Session Parameters: (None)
+I/CXCP    (32168): Default Template: TEMPLATE_PREVIEW
+I/CXCP    (32168): Default Parameters
+I/CXCP    (32168):   Metadata.Key(androidx.camera.camera2.pipe.captureRequestTag) android.hardware.camera2.CaptureRequest.setTag.CX
+I/CXCP    (32168): Required Parameters: (None)
+D/CXCP    (32168): Camera graph updated from null to CameraGraph-4
+I/CXCP    (32168): Starting CameraGraph-4
+D/CXCP    (32168): GraphProcessor(cameraGraph: CameraGraph-4) onGraphStarting
+D/CXCP    (32168): CameraGraph-4 state updated to GRAPH_STARTING
+D/CXCP    (32168): Updated current camera internal state to CombinedCameraState(state=OPENING, error=null)
+D/DeferrableSurface(32168): New surface in use[total_surfaces=7, used_surfaces=4](h60@75281c8}
+D/DeferrableSurface(32168): use count+1, useCount=1 h60@75281c8
+D/CXCP    (32168): PruningProcessingQueue: Pruning [RequestOpen(virtualCamera=VirtualCamera-4, sharedCameraIds=[], graphListener=GraphProcessor(cameraGraph: CameraGraph-4), isPrewarm=false, isForegroundObserver=f9@79bc39d)]
+I/OplusCameraManagerGlobal(32168): setClientInfo, packageName: com.smoking.smoking_detector, uid: 10320, pid: 32168
+D/CXCP    (32168): Prepared UseCaseGraphContext (Deferred)
+D/CXCP    (32168): Configured UseCaseCamera-6
+D/CXCP    (32168): PruningProcessingQueue: Processing RequestOpen(virtualCamera=VirtualCamera-4, sharedCameraIds=[], graphListener=GraphProcessor(cameraGraph: CameraGraph-4), isPrewarm=false, isForegroundObserver=f9@79bc39d)
+D/CXCP    (32168): setFlashAsync: flashMode = 2, requestControl = tq@b5a5012
+I/CXCP    (32168): PruningCamera2DeviceManager#processRequestOpen(CameraId-1)
+D/CXCP    (32168): handleQuirksBeforeClosing(android.hardware.camera2.impl.CameraDeviceImpl@1895b5e)
+D/CXCP    (32168): CaptureSessionState-3 session disconnecting
+D/CXCP    (32168): Started Camera2CameraController(CameraGraph-4)
+D/CXCP    (32168): Setting up Surfaces with UseCaseSurfaceManager
+D/CXCP    (32168): Notifying [] camera control ready
+D/DeferrableSurface(32168): New surface in use[total_surfaces=7, used_surfaces=5](h60@337da14}
+D/DeferrableSurface(32168): use count+1, useCount=1 h60@337da14
+D/DeferrableSurface(32168): New surface in use[total_surfaces=7, used_surfaces=6](h60@6c28380}
+D/DeferrableSurface(32168): use count+1, useCount=1 h60@6c28380
+D/CXCP    (32168): Configured h31@3a51c0c
+D/CXCP    (32168): UseCaseCamera is closed before setActiveResumeMode, skipping setup.
+D/CXCP    (32168): Closing UseCaseCamera-5
+I/CXCP    (32168): Closing CameraGraph-4
+D/CXCP    (32168): Closed Camera2CameraController(CameraGraph-4)
+D/CXCP    (32168): a41@d8decf8 remove surface listener
+I/CXCP    (32168): Failed to get Surfaces: isActive=false, surfaces=[Surface(name=null mNativeObject=-5476376671177164800)/@0x371a5d1, Surface(name=null mNativeObject=-5476376673813331968)/@0x88f7836]
+D/CXCP    (32168): Camera 1 has become available
+D/DeferrableSurface(32168): use count-1,  useCount=0 closed=false h60@337da14
+D/DeferrableSurface(32168): Surface no longer in use[total_surfaces=7, used_surfaces=5](h60@337da14}
+D/DeferrableSurface(32168): use count-1,  useCount=0 closed=false h60@6c28380
+D/DeferrableSurface(32168): Surface no longer in use[total_surfaces=7, used_surfaces=4](h60@6c28380}
+D/CXCP    (32168): populateSurfaceToStreamUseCaseMapping() - streamUseCaseMap = {h60@75281c8=1, h60@337da14=1, h60@6c28380=2}
+D/CXCP    (32168): PruningProcessingQueue: Pruning [RequestClose(activeCamera=ActiveCamera(cameraId=CameraId-0)@b9e8342)]
+I/CXCP    (32168): CameraGraph-5 (Camera 1)
+I/CXCP    (32168):   Facing:    Front (Physical, Full)
+I/CXCP    (32168):   Mode:      Normal
+I/CXCP    (32168): Outputs:
+I/CXCP    (32168):   Stream-10   Output-10   1440x1088   PRIVATE          [DynamicRangeProfile(value=1)] [StreamUseCase(value=1)] [StreamUseHint(value=0)]
+I/CXCP    (32168):   Stream-11   Output-11   640x480     YUV_420_888      [DynamicRangeProfile(value=1)] [StreamUseCase(value=1)] [StreamUseHint(value=0)]
+I/CXCP    (32168):   Stream-12   Output-12   3264x2448   JPEG             [DynamicRangeProfile(value=1)] [StreamUseCase(value=2)] [StreamUseHint(value=0)]
+I/CXCP    (32168): Session Template: TEMPLATE_PREVIEW
+I/CXCP    (32168): Session Parameters: (None)
+I/CXCP    (32168): Default Template: TEMPLATE_PREVIEW
+I/CXCP    (32168): Default Parameters
+I/CXCP    (32168):   Metadata.Key(androidx.camera.camera2.pipe.captureRequestTag) android.hardware.camera2.CaptureRequest.setTag.CX
+I/CXCP    (32168): Required Parameters: (None)
+D/CXCP    (32168): Camera graph updated from CameraGraph-4 to CameraGraph-5
+I/CXCP    (32168): Starting CameraGraph-5
+D/CXCP    (32168): GraphProcessor(cameraGraph: CameraGraph-5) onGraphStarting
+D/CXCP    (32168): CameraGraph-5 state updated to GRAPH_STARTING
+D/CXCP    (32168): Updated current camera internal state to CombinedCameraState(state=OPENING, error=null)
+D/CXCP    (32168): Started Camera2CameraController(CameraGraph-5)
+D/CXCP    (32168): Setting up Surfaces with UseCaseSurfaceManager
+D/DeferrableSurface(32168): use count+1, useCount=2 h60@75281c8
+D/DeferrableSurface(32168): New surface in use[total_surfaces=7, used_surfaces=5](h60@337da14}
+D/DeferrableSurface(32168): use count+1, useCount=1 h60@337da14
+D/DeferrableSurface(32168): New surface in use[total_surfaces=7, used_surfaces=6](h60@6c28380}
+D/DeferrableSurface(32168): use count+1, useCount=1 h60@6c28380
+D/CXCP    (32168): UseCaseCameraRequestControlImpl#setParametersAsync: [DEFAULT] values = {CaptureRequest.Key(android.control.zoomRatio)=1.0}, optionPriority = OPTIONAL
+D/CXCP    (32168): UseCaseCameraState#updateState: parameters = {CaptureRequest.Key(android.control.zoomRatio)=1.0}, internalParameters = {Metadata.Key(camerax.tag_bundle)=android.hardware.camera2.CaptureRequest.setTag.CX}, streams = null, template = RequestTemplate(value=1)
+D/CXCP    (32168): UseCaseCameraRequestControlImpl#setParametersAsync: [DEFAULT] values = {CaptureRequest.Key(android.control.aeExposureCompensation)=0}, optionPriority = OPTIONAL
+D/CXCP    (32168): UseCaseCameraState#updateState: parameters = {CaptureRequest.Key(android.control.aeExposureCompensation)=0, CaptureRequest.Key(android.control.zoomRatio)=1.0}, internalParameters = {Metadata.Key(camerax.tag_bundle)=android.hardware.camera2.CaptureRequest.setTag.CX}, streams = null, template = RequestTemplate(value=1)
+D/CXCP    (32168): State3AControl.getFinalPreferredAeMode: preferAeMode = 1
+D/CXCP    (32168): UseCaseCameraRequestControlImpl#setParametersAsync: [DEFAULT] values = {CaptureRequest.Key(android.control.aeMode)=1, CaptureRequest.Key(android.control.afMode)=0, CaptureRequest.Key(android.control.awbMode)=1}, optionPriority = OPTIONAL
+D/CXCP    (32168): UseCaseCameraState#updateState: parameters = {CaptureRequest.Key(android.control.aeExposureCompensation)=0, CaptureRequest.Key(android.control.aeMode)=1, CaptureRequest.Key(android.control.afMode)=0, CaptureRequest.Key(android.control.awbMode)=1, CaptureRequest.Key(android.control.zoomRatio)=1.0}, internalParameters = {Metadata.Key(camerax.tag_bundle)=android.hardware.camera2.CaptureRequest.setTag.CX}, streams = null, template = RequestTemplate(value=1)
+D/CXCP    (32168): UseCaseCameraRequestControlImpl#updateCamera2ConfigAsync
+D/CXCP    (32168): UseCaseCameraState#updateState: parameters = {CaptureRequest.Key(android.control.aeExposureCompensation)=0, CaptureRequest.Key(android.control.aeMode)=1, CaptureRequest.Key(android.control.afMode)=0, CaptureRequest.Key(android.control.awbMode)=1, CaptureRequest.Key(android.control.zoomRatio)=1.0}, internalParameters = {Metadata.Key(camerax.tag_bundle)=android.hardware.camera2.CaptureRequest.setTag.CX}, streams = null, template = RequestTemplate(value=1)
+D/CXCP    (32168): UseCaseCameraRequestControlImpl: Building SessionConfig...
+D/CXCP    (32168): UseCaseCameraRequestControlImpl: SessionConfig built. Updating state...
+D/CXCP    (32168): UseCaseCameraRequestControlImpl: State update processing.
+D/CXCP    (32168): UseCaseCameraState#updateState: parameters = {CaptureRequest.Key(android.control.aeExposureCompensation)=0, CaptureRequest.Key(android.control.aeMode)=1, CaptureRequest.Key(android.control.afMode)=0, CaptureRequest.Key(android.control.awbMode)=1, CaptureRequest.Key(android.control.zoomRatio)=1.0}, internalParameters = {Metadata.Key(camerax.tag_bundle)=android.hardware.camera2.CaptureRequest.setTag.CX}, streams = [Stream-11], template = RequestTemplate(value=1)
+D/CXCP    (32168): Update RepeatingRequest: Request(streams=[Stream-11], template=RequestTemplate(value=1))@d28428
+D/CXCP    (32168): UseCaseCameraState: Updating 3A modes: AE(AeMode(value=1), changed=true), AF(AfMode(value=0), changed=true), AWB(AwbMode(value=1), changed=true)
+D/CXCP    (32168): Controller3A#update3A: cancelling previous request null
+D/CXCP    (32168): UseCaseCameraRequestControlImpl: Building SessionConfig...
+D/CXCP    (32168): UseCaseCameraRequestControlImpl: SessionConfig built. Updating state...
+D/CXCP    (32168): UseCaseCameraRequestControlImpl: State update processing.
+D/CXCP    (32168): UseCaseCameraState#updateState: parameters = {CaptureRequest.Key(android.control.aeExposureCompensation)=0, CaptureRequest.Key(android.control.aeMode)=1, CaptureRequest.Key(android.control.afMode)=0, CaptureRequest.Key(android.control.awbMode)=1, CaptureRequest.Key(android.control.zoomRatio)=1.0}, internalParameters = {Metadata.Key(camerax.tag_bundle)=android.hardware.camera2.CaptureRequest.setTag.CX}, streams = [Stream-11, Stream-10], template = RequestTemplate(value=1)
+D/CXCP    (32168): Update RepeatingRequest: Request(streams=[Stream-11, Stream-10], template=RequestTemplate(value=1))@f045ae6
+D/PreviewView(32168): Surface requested by Preview.
+D/CXCP    (32168): PruningProcessingQueue: Pruning [RequestClose(activeCamera=ActiveCamera(cameraId=CameraId-0)@b9e8342), RequestOpen(virtualCamera=VirtualCamera-5, sharedCameraIds=[], graphListener=GraphProcessor(cameraGraph: CameraGraph-5), isPrewarm=false, isForegroundObserver=f9@7e7b040)]
+I/OplusCameraManagerGlobal(32168): setClientInfo, packageName: com.smoking.smoking_detector, uid: 10320, pid: 32168
+D/CXCP    (32168): Camera 1 has become available
+D/CXCP    (32168): Camera2CameraController(CameraGraph-5) (CameraId-1) camera status changed: CameraAvailable(camera=CameraId-1)
+D/CXCP    (32168): Camera2CameraController(CameraGraph-5): Not restarting. Controller state = zb@2dc060b, last camera error = null, camera availability = CameraAvailable(camera=CameraId-1), last camera priorities changed = null, current timestamp = TimestampNs(value=2352765634791151).
+I/flutter (32168): DEPLOY_NATIVE {"ready":true,"frontCamera":false,"accelerator":"GPU","analysisResolution":[640,480],"lastFrameRotationDegrees":90,"modelSize":[640,640],"nativeConfidenceThreshold":0.25,"nativeIouThreshold":0.699999988079071}
+D/TextureView(32168): getHardwareLayer, createNewSurface:true
+D/BufferQueueConsumer(32168): [](id:7da80000000e,api:0,p:-1,c:32168) connect: controlledByApp=true
+D/TextureViewImpl(32168): SurfaceTexture available. Size: 1440x1088
+D/TextureViewImpl(32168): Surface set on Preview.
+D/CXCP    (32168): GraphProcessor(cameraGraph: CameraGraph-4) onGraphStopping
+D/CXCP    (32168): CameraGraph-4 state updated to GRAPH_STOPPING
+D/CXCP    (32168): Ignored stale transition GRAPH_STOPPING for CameraGraph-4
+D/CXCP    (32168): GraphProcessor(cameraGraph: CameraGraph-4) onGraphStopped
+D/CXCP    (32168): CameraGraph-4 state updated to GRAPH_STOPPED
+D/CXCP    (32168): Ignored stale transition GRAPH_STOPPED for CameraGraph-4
+D/CXCP    (32168): Finalizing CaptureSessionState-4
+I/CXCP    (32168): Disconnecting VirtualCamera-4
+D/CXCP    (32168): Camera2CameraController(CameraGraph-4) is closed
+D/CXCP    (32168): Camera2CameraController(CameraGraph-4) finalized
+D/CXCP    (32168): Configured Surface(name=android.graphics.SurfaceTexture@a69e0be mNativeObject=-5476376674014003200)/@0xeb7906c for Stream-10
+I/CXCP    (32168): Configured Stream-10 with Surface(name=android.graphics.SurfaceTexture@a69e0be mNativeObject=-5476376674014003200)/@0xeb7906c
+D/CXCP    (32168): SurfaceActive h60@75281c8 in a41@1b19635
+D/StreamStateObserver(32168): Update Preview stream state to IDLE
+D/DeferrableSurface(32168): use count+1, useCount=3 h60@75281c8
+D/CXCP    (32168): Configured Surface(name=null mNativeObject=-5476376671177164800)/@0x371a5d1 for Stream-11
+D/PreviewView(32168): Preview transformation info updated. TransformationInfo{getCropRect=Rect(0, 0 - 1440, 1088), getRotationDegrees=270, getTargetRotation=0, hasCameraTransform=true, getSensorToBufferTransform=Matrix{[0.44444445, 0.0, -5.3333335][0.0, 0.44444445, -0.0][0.0, 0.0, 1.0]}, isMirroring=true}
+D/PreviewTransform(32168): Transformation info set: TransformationInfo{getCropRect=Rect(0, 0 - 1440, 1088), getRotationDegrees=270, getTargetRotation=0, hasCameraTransform=true, getSensorToBufferTransform=Matrix{[0.44444445, 0.0, -5.3333335][0.0, 0.44444445, -0.0][0.0, 0.0, 1.0]}, isMirroring=true} 1440x1088 true
+I/CXCP    (32168): Configured Stream-11 with Surface(name=null mNativeObject=-5476376671177164800)/@0x371a5d1
+D/CXCP    (32168): SurfaceActive h60@337da14 in a41@1b19635
+D/DeferrableSurface(32168): use count+1, useCount=2 h60@337da14
+D/CXCP    (32168): Configured Surface(name=null mNativeObject=-5476376673813331968)/@0x88f7836 for Stream-12
+I/CXCP    (32168): Configured Stream-12 with Surface(name=null mNativeObject=-5476376673813331968)/@0x88f7836
+D/CXCP    (32168): SurfaceActive h60@6c28380 in a41@1b19635
+D/DeferrableSurface(32168): use count+1, useCount=2 h60@6c28380
+I/CXCP    (32168): Surface setup complete
+D/DeferrableSurface(32168): use count-1,  useCount=2 closed=false h60@75281c8
+D/DeferrableSurface(32168): use count-1,  useCount=1 closed=false h60@337da14
+D/DeferrableSurface(32168): use count-1,  useCount=1 closed=false h60@6c28380
+D/StreamStateObserver(32168): Update Preview stream state to IDLE
+D/CXCP    (32168): CXCP#abortCaptures-0 - 40.549 ms
+D/CXCP    (32168): CaptureSessionState-3 Ready
+D/CXCP    (32168): Closing capture session for CaptureSessionState-3
+D/CXCP    (32168): CaptureSessionState-3 Closed
+D/CXCP    (32168): CaptureSessionState-3 session finalizing
+D/CXCP    (32168): Finalizing CaptureSessionState-3
+D/CXCP    (32168): GraphProcessor(cameraGraph: CameraGraph-3) onGraphStopped
+D/CXCP    (32168): SurfaceInactive h60@1f83a1e in a41@fd29192
+D/DeferrableSurface(32168): use count-1,  useCount=0 closed=true h60@1f83a1e
+D/DeferrableSurface(32168): Surface no longer in use[total_surfaces=7, used_surfaces=5](h60@1f83a1e}
+D/CXCP    (32168): CameraGraph-3 state updated to GRAPH_STOPPED
+D/DeferrableSurface(32168): Surface terminated[total_surfaces=6, used_surfaces=5](h60@1f83a1e}
+D/CXCP    (32168): Updated current camera internal state to CombinedCameraState(state=CLOSED, error=null)
+D/CXCP    (32168): SurfaceInactive h60@475e3b3 in a41@fd29192
+D/DeferrableSurface(32168): use count-1,  useCount=0 closed=true h60@475e3b3
+D/DeferrableSurface(32168): Surface no longer in use[total_surfaces=6, used_surfaces=4](h60@475e3b3}
+D/DeferrableSurface(32168): Surface terminated[total_surfaces=5, used_surfaces=4](h60@475e3b3}
+I/CXCP    (32168): Disconnecting VirtualCamera-3
+D/TextureViewImpl(32168): Safe to release surface.
+D/CXCP    (32168): SurfaceInactive h60@e61080f in a41@fd29192
+D/DeferrableSurface(32168): use count-1,  useCount=0 closed=true h60@e61080f
+D/DeferrableSurface(32168): Surface no longer in use[total_surfaces=5, used_surfaces=3](h60@e61080f}
+D/DeferrableSurface(32168): Surface terminated[total_surfaces=4, used_surfaces=3](h60@e61080f}
+D/CXCP    (32168): a41@fd29192 remove surface listener
+D/TextureViewImpl(32168): SurfaceTexture about to manually be destroyed
+D/BufferQueueConsumer(32168): [SurfaceTexture-0-32168-0](id:7da80000000a,api:0,p:-1,c:32168) disconnect
+D/CXCP    (32168): closeCameraDevice(0)
+D/BufferQueueConsumer(32168): [ImageReader-640x480f23m4-32168-5](id:7da800000007,api:4,p:1502,c:32168) disconnect
+D/BufferQueueConsumer(32168): [ImageReader-640x480f1m4-32168-6](id:7da800000008,api:0,p:-1,c:32168) disconnect
+D/BufferQueueConsumer(32168): [ImageReader-4096x3072f21m4-32168-7](id:7da800000009,api:4,p:1502,c:32168) disconnect
+D/CXCP    (32168): Camera2CameraController(CameraGraph-3) is closed
+D/CXCP    (32168): Camera2CameraController(CameraGraph-3) finalized
+I/CXCP    (32168): Closing Camera 0
+W/CameraDevice-JV-0(32168): Stream configuration failed due to: endConfigure:734: Camera 0: Unsupported set of inputs/outputs provided
+I/BpBinder(32168): onLastStrongRef automatically unlinking death recipients: 
+I/BpBinder(32168): onLastStrongRef automatically unlinking death recipients: 
+D/CXCP    (32168): Emitting camera ID list: [CameraId-0, CameraId-1, CameraId-2, CameraId-3, CameraId-4]
+D/CXCP    (32168): CXCP#CameraDevice-0#close - 52.590 ms
+D/CXCP    (32168): CameraId-0: onClosed
+D/CXCP    (32168): Opening CameraId-1 with retries...
+I/CXCP    (32168): Opening CameraId-1
+D/CXCP    (32168): CameraState-1: onFinalized
+I/OplusCameraManagerGlobal(32168): setClientInfo, packageName: com.smoking.smoking_detector, uid: 10320, pid: 32168
+D/CXCP    (32168): CameraId-1 has become available! Notifying listeners...
+I/OplusCameraManagerGlobal(32168): setClientInfo, packageName: com.smoking.smoking_detector, uid: 10320, pid: 32168
+I/OplusCameraManagerGlobal(32168): setClientInfo, packageName: com.smoking.smoking_detector, uid: 10320, pid: 32168
+I/OplusCameraUtils(32168): current activityName: com.smoking.smoking_detector.MainActivity
+I/OplusCameraUtils(32168): getComponentName, componentName: com.smoking.smoking_detector/com.smoking.smoking_detector.MainActivity, packageName:com.smoking.smoking_detector, activityName:com.smoking.smoking_detector.MainActivity
+I/CameraManager(32168): openCameraDeviceUserAsync, use componentName: com.smoking.smoking_detector/com.smoking.smoking_detector.MainActivity
+I/OplusCameraUtils(32168): current activityName: com.smoking.smoking_detector.MainActivity
+I/OplusCameraUtils(32168): getComponentName, componentName: com.smoking.smoking_detector/com.smoking.smoking_detector.MainActivity, packageName:com.smoking.smoking_detector, activityName:com.smoking.smoking_detector.MainActivity
+I/CXCP    (32168): Unavailable camera 1 detected
+I/OplusCameraManagerGlobal(32168): setClientInfo, packageName: com.smoking.smoking_detector, uid: 10320, pid: 32168
+D/CXCP    (32168): Camera 1 has become unavailable
+D/CXCP    (32168): Camera2CameraController(CameraGraph-5) (CameraId-1) camera status changed: CameraUnavailable(camera=CameraId-1)
+D/CXCP    (32168): Camera2CameraController(CameraGraph-5): Not restarting. Controller state = zb@2dc060b, last camera error = null, camera availability = CameraUnavailable(camera=CameraId-1), last camera priorities changed = null, current timestamp = TimestampNs(value=2352765728926844).
+I/CXCP    (32168): Loaded CameraIdList [CameraId-0, CameraId-1, CameraId-2, CameraId-3, CameraId-4]
+D/CXCP    (32168): Emitting camera ID list: [CameraId-0, CameraId-1, CameraId-2, CameraId-3, CameraId-4]
+D/CXCP    (32168): tryOpenCamera: openCamera() for CameraId-1 returned
+I/CXCP    (32168): Opened CameraId-1 in 35.237 ms
+D/CXCP    (32168): tryOpenCamera: CameraId-1 opened
+I/CXCP    (32168): Camera open completed: OpenCameraResult(cameraState=CameraState-2, errorCode=null)
+I/CXCP    (32168): PruningCameraDeviceManager: CameraId-1 opened successfully
+D/CXCP    (32168): PruningProcessingQueue: Processing RequestClose(activeCamera=ActiveCamera(cameraId=CameraId-0)@b9e8342)
+I/CXCP    (32168): PruningCamera2DeviceManager#processRequestClose(CameraId-0)
+D/CXCP    (32168): PruningProcessingQueue: Processing RequestOpen(virtualCamera=VirtualCamera-5, sharedCameraIds=[], graphListener=GraphProcessor(cameraGraph: CameraGraph-5), isPrewarm=false, isForegroundObserver=f9@7e7b040)
+I/CXCP    (32168): PruningCamera2DeviceManager#processRequestOpen(CameraId-1)
+I/CXCP    (32168): Creating CameraCaptureSession from CameraId-1 using CaptureSessionState-5 with {Stream-10=Surface(name=android.graphics.SurfaceTexture@a69e0be mNativeObject=-5476376674014003200)/@0xeb7906c, Stream-11=Surface(name=null mNativeObject=-5476376671177164800)/@0x371a5d1, Stream-12=Surface(name=null mNativeObject=-5476376673813331968)/@0x88f7836}
+I/OplusCameraManager(32168): parseSessionParameters result: null
+I/OplusCameraManagerGlobal(32168): setIsCameraUnitSession E
+D/CXCP    (32168): CXCP#createCaptureSession-1 - 50.185 ms
+D/CXCP    (32168): CaptureSessionState-5 Configured
+I/CXCP    (32168): Configured CaptureSessionState-5 in 55.568 ms
+D/CXCP    (32168): GraphProcessor(cameraGraph: CameraGraph-5) onGraphStarted
+D/CXCP    (32168): CameraGraph-5 state updated to GRAPH_STARTED
+D/CXCP    (32168): Updated current camera internal state to CombinedCameraState(state=OPEN, error=null)
+D/CXCP    (32168): Building CaptureRequest for Request(streams=[Stream-11, Stream-10], template=RequestTemplate(value=1))@f045ae6
+D/CXCP    (32168): CXCP#createCaptureRequest-1 - 0.255 ms
+D/CXCP    (32168): GraphRequestProcessor-2 submitting Camera2CaptureSequence-3
+D/CXCP    (32168): CXCP#setRepeatingRequest-1 - 1.212 ms
+D/CXCP    (32168): GraphRequestProcessor-2 submitted Camera2CaptureSequence-3
+D/CXCP    (32168): CaptureSessionState-5 Ready
+D/CXCP    (32168): CaptureSessionState-5 Active
+I/MTK_APPList( 1150): [updateFPS] pid(32168) : 30 => 60
+I/MTK_APPList( 1150): [updateFPS] pid(32168) : 60 => 30

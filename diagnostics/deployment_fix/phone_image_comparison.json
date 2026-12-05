@@ -1,0 +1,94 @@
+{
+  "before": {
+    "cases": [
+      {
+        "stage": "before",
+        "image": "person",
+        "conf": 0.25,
+        "iou": 0.5,
+        "count": 1,
+        "accelerator": "GPU",
+        "inferenceMs": 14.549615
+      },
+      {
+        "stage": "before",
+        "image": "crowd",
+        "conf": 0.25,
+        "iou": 0.5,
+        "count": 0,
+        "accelerator": "GPU",
+        "inferenceMs": 13.62923
+      },
+      {
+        "stage": "before",
+        "image": "background",
+        "conf": 0.25,
+        "iou": 0.5,
+        "count": 0,
+        "accelerator": "GPU",
+        "inferenceMs": 13.392923
+      }
+    ],
+    "boxes": [
+      {
+        "stage": "before",
+        "image": "person",
+        "index": 0,
+        "class": "Person",
+        "confidence": 0.94384765625,
+        "xyxyNormalized": [
+          0.2095283716917038,
+          0.2490234524011612,
+          0.9878703951835632,
+          0.9589844346046448
+        ]
+      }
+    ]
+  },
+  "after": {
+    "cases": [
+      {
+        "stage": "after",
+        "image": "person",
+        "conf": 0.25,
+        "iou": 0.7,
+        "count": 1,
+        "accelerator": "GPU",
+        "inferenceMs": 14.946692
+      },
+      {
+        "stage": "after",
+        "image": "crowd",
+        "conf": 0.25,
+        "iou": 0.7,
+        "count": 0,
+        "accelerator": "GPU",
+        "inferenceMs": 15.359
+      },
+      {
+        "stage": "after",
+        "image": "background",
+        "conf": 0.25,
+        "iou": 0.7,
+        "count": 0,
+        "accelerator": "GPU",
+        "inferenceMs": 12.606462
+      }
+    ],
+    "boxes": [
+      {
+        "stage": "after",
+        "image": "person",
+        "index": 0,
+        "class": "Person",
+        "confidence": 0.9384765625,
+        "xyxyNormalized": [
+          0.21117043495178223,
+          0.2495117336511612,
+          0.9911545515060425,
+          0.9643555283546448
+        ]
+      }
+    ]
+  }
+}

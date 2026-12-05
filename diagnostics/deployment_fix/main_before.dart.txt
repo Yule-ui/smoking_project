@@ -1,0 +1,67 @@
+import 'package:material_ui/material_ui.dart';
+import 'package:ultralytics_yolo/ultralytics_yolo.dart';
+
+import 'diagnostics.dart';
+
+final _diagnostics = const bool.fromEnvironment('SMOKE_DIAG')
+    ? SmokeDiagnostics()
+    : null;
+
+void main() {
+  WidgetsFlutterBinding.ensureInitialized();
+  _diagnostics?.start();
+  runApp(const SmokingDetectorApp());
+}
+
+class SmokingDetectorApp extends StatelessWidget {
+  const SmokingDetectorApp({super.key});
+
+  @override
+  Widget build(BuildContext context) {
+    return MaterialApp(
+      debugShowCheckedModeBanner: false,
+      title: '吸烟检测',
+      theme: ThemeData.dark(useMaterial3: true),
+      home: Scaffold(
+        appBar: AppBar(title: const Text('实时吸烟检测')),
+        body: SafeArea(
+          child: Column(
+            children: [
+              Expanded(
+                // 复用插件的摄像头、检测框、类别和置信度叠层。
+                child: YOLOView(
+                  modelPath: 'assets/models/smoke_w8a32.tflite',
+                  task: YOLOTask.detect,
+                  confidenceThreshold: 0.25,
+                  iouThreshold: 0.7,
+                  useGpu: true,
+                  onStreamingData: _diagnostics?.onStreamingData,
+                  onModelLoad: _diagnostics == null
+                      ? null
+                      : (path, task) => _diagnostics!.event('model_resolved', {
+                          'path': path,
+                          'task': task?.name,
+                        }),
+                  onModelError: _diagnostics == null
+                      ? null
+                      : (error, path, task) => _diagnostics!.event(
+                          'model_error',
+                          {'error': '$error', 'path': path},
+                        ),
+                ),
+              ),
+              const Padding(
+                padding: EdgeInsets.all(12),
+                child: Text(
+                  '手机本地推理 · 置信度 ≥ 25%\n'
+                  'Cigarette / Person / Smoke / Vape',
+                  textAlign: TextAlign.center,
+                ),
+              ),
+            ],
+          ),
+        ),
+      ),
+    );
+  }
+}

@@ -1,0 +1,402 @@
+Tasks: 1 total,   0 running,   1 sleeping,   0 stopped,   0 zombie
+  Mem:    15390M total,    14059M used,     1331M free,        2M buffers
+ Swap:    11775M total,     5972M used,     5803M free,     3755M cached
+800%cpu 143%user   4%nice 182%sys 421%idle   0%iow  46%irq   4%sirq   0%host
+  PID USER         PR  NI VIRT  RES  SHR S[%CPU] %MEM     TIME+ ARGS
+16851 u0_a320      10 -10  15G 344M 211M S  100   2.2   4:35.05 com.smoking.smoking_detector
+
+
+
+Tasks: 1 total,   0 running,   1 sleeping,   0 stopped,   0 zombie
+  Mem:    15390M total,    14107M used,     1283M free,        2M buffers
+ Swap:    11775M total,     5972M used,     5803M free,     3755M cached
+800%cpu 167%user   4%nice 182%sys 391%idle   0%iow  52%irq   4%sirq   0%host
+  PID USER         PR  NI VIRT  RES  SHR S[%CPU] %MEM     TIME+ ARGS
+16851 u0_a320      10 -10  15G 355M 211M S  118   2.3   4:35.33 com.smoking.smoking_detector
+
+
+
+Tasks: 1 total,   0 running,   1 sleeping,   0 stopped,   0 zombie
+  Mem:    15390M total,    14150M used,     1240M free,        2M buffers
+ Swap:    11775M total,     5972M used,     5803M free,     3756M cached
+800%cpu 174%user   1%nice 164%sys 408%idle   0%iow  50%irq   3%sirq   0%host
+  PID USER         PR  NI VIRT  RES  SHR S[%CPU] %MEM     TIME+ ARGS
+16851 u0_a320      10 -10  15G 399M 211M S  106   2.5   4:36.51 com.smoking.smoking_detector
+
+
+
+Tasks: 1 total,   0 running,   1 sleeping,   0 stopped,   0 zombie
+  Mem:    15390M total,    14082M used,     1308M free,        2M buffers
+ Swap:    11775M total,     5972M used,     5803M free,     3756M cached
+800%cpu 174%user   4%nice 173%sys 396%idle   0%iow  49%irq   4%sirq   0%host
+  PID USER         PR  NI VIRT  RES  SHR S[%CPU] %MEM     TIME+ ARGS
+16851 u0_a320      10 -10  15G 443M 211M S  115   2.8   4:37.57 com.smoking.smoking_detector
+
+
+
+Tasks: 1 total,   0 running,   1 sleeping,   0 stopped,   0 zombie
+  Mem:    15390M total,    14119M used,     1271M free,        2M buffers
+ Swap:    11775M total,     5972M used,     5803M free,     3757M cached
+800%cpu 161%user   3%nice 167%sys 415%idle   1%iow  50%irq   3%sirq   0%host
+  PID USER         PR  NI VIRT  RES  SHR S[%CPU] %MEM     TIME+ ARGS
+16851 u0_a320      10 -10  15G 342M 211M S  105   2.2   4:38.72 com.smoking.smoking_detector
+
+
+
+Tasks: 1 total,   0 running,   1 sleeping,   0 stopped,   0 zombie
+  Mem:    15390M total,    14144M used,     1245M free,        2M buffers
+ Swap:    11775M total,     5972M used,     5803M free,     3757M cached
+800%cpu 163%user   2%nice 163%sys 418%idle   0%iow  51%irq   3%sirq   0%host
+  PID USER         PR  NI VIRT  RES  SHR S[%CPU] %MEM     TIME+ ARGS
+16851 u0_a320      10 -10  15G 386M 211M S 99.0   2.5   4:39.77 com.smoking.smoking_detector
+
+
+
+Tasks: 1 total,   0 running,   1 sleeping,   0 stopped,   0 zombie
+  Mem:    15390M total,    14181M used,     1208M free,        2M buffers
+ Swap:    11775M total,     5972M used,     5803M free,     3757M cached
+800%cpu 163%user   3%nice 159%sys 422%idle   0%iow  49%irq   4%sirq   0%host
+  PID USER         PR  NI VIRT  RES  SHR S[%CPU] %MEM     TIME+ ARGS
+16851 u0_a320      10 -10  15G 417M 211M S  102   2.7   4:40.76 com.smoking.smoking_detector
+
+
+
+Tasks: 1 total,   0 running,   1 sleeping,   0 stopped,   0 zombie
+  Mem:    15390M total,    14070M used,     1320M free,        2M buffers
+ Swap:    11775M total,     5972M used,     5803M free,     3757M cached
+800%cpu 161%user   6%nice 175%sys 403%idle   0%iow  52%irq   3%sirq   0%host
+  PID USER         PR  NI VIRT  RES  SHR S[%CPU] %MEM     TIME+ ARGS
+16851 u0_a320      10 -10  15G 451M 211M S  109   2.9   4:41.78 com.smoking.smoking_detector
+
+
+
+Tasks: 1 total,   0 running,   1 sleeping,   0 stopped,   0 zombie
+  Mem:    15390M total,    14099M used,     1290M free,        2M buffers
+ Swap:    11775M total,     5972M used,     5803M free,     3757M cached
+800%cpu 155%user   4%nice 159%sys 428%idle   0%iow  51%irq   3%sirq   0%host
+  PID USER         PR  NI VIRT  RES  SHR S[%CPU] %MEM     TIME+ ARGS
+16851 u0_a320      10 -10  15G 344M 211M S  102   2.2   4:42.87 com.smoking.smoking_detector
+
+
+
+Tasks: 1 total,   0 running,   1 sleeping,   0 stopped,   0 zombie
+  Mem:    15390M total,    14135M used,     1255M free,        2M buffers
+ Swap:    11775M total,     5972M used,     5803M free,     3758M cached
+800%cpu 169%user   4%nice 160%sys 414%idle   0%iow  49%irq   4%sirq   0%host
+  PID USER         PR  NI VIRT  RES  SHR S[%CPU] %MEM     TIME+ ARGS
+16851 u0_a320      10 -10  15G 380M 211M S  100   2.4   4:43.89 com.smoking.smoking_detector
+
+
+
+Tasks: 1 total,   0 running,   1 sleeping,   0 stopped,   0 zombie
+  Mem:    15390M total,    14175M used,     1215M free,        2M buffers
+ Swap:    11775M total,     5972M used,     5803M free,     3758M cached
+800%cpu 181%user   3%nice 182%sys 376%idle   0%iow  54%irq   4%sirq   0%host
+  PID USER         PR  NI VIRT  RES  SHR S[%CPU] %MEM     TIME+ ARGS
+16851 u0_a320      10 -10  15G 413M 211M S  119   2.6   4:44.89 com.smoking.smoking_detector
+
+
+
+Tasks: 1 total,   0 running,   1 sleeping,   0 stopped,   0 zombie
+  Mem:    15390M total,    14091M used,     1299M free,        2M buffers
+ Swap:    11775M total,     5972M used,     5803M free,     3758M cached
+800%cpu 173%user   6%nice 169%sys 398%idle   0%iow  50%irq   4%sirq   0%host
+  PID USER         PR  NI VIRT  RES  SHR S[%CPU] %MEM     TIME+ ARGS
+16851 u0_a320      10 -10  15G 449M 211M S  121   2.9   4:46.08 com.smoking.smoking_detector
+
+
+
+Tasks: 1 total,   0 running,   1 sleeping,   0 stopped,   0 zombie
+  Mem:    15390M total,    14126M used,     1264M free,        2M buffers
+ Swap:    11775M total,     5972M used,     5803M free,     3759M cached
+800%cpu 179%user   1%nice 167%sys 398%idle   0%iow  51%irq   4%sirq   0%host
+  PID USER         PR  NI VIRT  RES  SHR S[%CPU] %MEM     TIME+ ARGS
+16851 u0_a320      10 -10  15G 350M 211M S  114   2.2   4:47.29 com.smoking.smoking_detector
+
+
+
+Tasks: 1 total,   0 running,   1 sleeping,   0 stopped,   0 zombie
+  Mem:    15390M total,    14165M used,     1225M free,        2M buffers
+ Swap:    11775M total,     5972M used,     5803M free,     3759M cached
+800%cpu 166%user   4%nice 170%sys 407%idle   0%iow  50%irq   3%sirq   0%host
+  PID USER         PR  NI VIRT  RES  SHR S[%CPU] %MEM     TIME+ ARGS
+16851 u0_a320      10 -10  15G 392M 211M S  114   2.5   4:48.43 com.smoking.smoking_detector
+
+
+
+Tasks: 1 total,   0 running,   1 sleeping,   0 stopped,   0 zombie
+  Mem:    15390M total,    14090M used,     1300M free,        2M buffers
+ Swap:    11775M total,     5972M used,     5803M free,     3759M cached
+800%cpu 179%user   5%nice 160%sys 402%idle   0%iow  51%irq   3%sirq   0%host
+  PID USER         PR  NI VIRT  RES  SHR S[%CPU] %MEM     TIME+ ARGS
+16851 u0_a320      10 -10  15G 436M 211M S  120   2.8   4:49.57 com.smoking.smoking_detector
+
+
+
+Tasks: 1 total,   0 running,   1 sleeping,   0 stopped,   0 zombie
+  Mem:    15390M total,    14144M used,     1246M free,        2M buffers
+ Swap:    11775M total,     5971M used,     5804M free,     3761M cached
+800%cpu 200%user  32%nice 174%sys 351%idle   1%iow  39%irq   3%sirq   0%host
+  PID USER         PR  NI VIRT  RES  SHR S[%CPU] %MEM     TIME+ ARGS
+16851 u0_a320      10 -10  15G 338M 211M S 86.0   2.1   4:50.77 com.smoking.smoking_detector
+
+
+
+Tasks: 1 total,   0 running,   1 sleeping,   0 stopped,   0 zombie
+  Mem:    15390M total,    14148M used,     1242M free,        2M buffers
+ Swap:    11775M total,     5971M used,     5804M free,     3766M cached
+800%cpu 159%user  17%nice 185%sys 387%idle   0%iow  49%irq   3%sirq   0%host
+  PID USER         PR  NI VIRT  RES  SHR S[%CPU] %MEM     TIME+ ARGS
+16851 u0_a320      10 -10  15G 380M 211M S  112   2.4   4:51.63 com.smoking.smoking_detector
+
+
+
+Tasks: 1 total,   1 running,   0 sleeping,   0 stopped,   0 zombie
+  Mem:    15390M total,    14193M used,     1197M free,        2M buffers
+ Swap:    11775M total,     5971M used,     5804M free,     3769M cached
+800%cpu 181%user   3%nice 169%sys 391%idle   0%iow  53%irq   3%sirq   0%host
+  PID USER         PR  NI VIRT  RES  SHR S[%CPU] %MEM     TIME+ ARGS
+16851 u0_a320      10 -10  15G 424M 211M R  116   2.7   4:52.75 com.smoking.smoking_detector
+
+
+
+Tasks: 1 total,   0 running,   1 sleeping,   0 stopped,   0 zombie
+  Mem:    15390M total,    14114M used,     1276M free,        2M buffers
+ Swap:    11775M total,     5971M used,     5804M free,     3769M cached
+800%cpu 172%user   4%nice 178%sys 392%idle   0%iow  51%irq   3%sirq   0%host
+  PID USER         PR  NI VIRT  RES  SHR S[%CPU] %MEM     TIME+ ARGS
+16851 u0_a320      10 -10  15G 468M 211M S  119   3.0   4:53.91 com.smoking.smoking_detector
+
+
+
+Tasks: 1 total,   0 running,   1 sleeping,   0 stopped,   0 zombie
+  Mem:    15390M total,    14152M used,     1237M free,        2M buffers
+ Swap:    11775M total,     5971M used,     5804M free,     3775M cached
+800%cpu 174%user   4%nice 184%sys 380%idle   1%iow  53%irq   4%sirq   0%host
+  PID USER         PR  NI VIRT  RES  SHR S[%CPU] %MEM     TIME+ ARGS
+16851 u0_a320      10 -10  15G 368M 211M S  119   2.3   4:55.10 com.smoking.smoking_detector
+
+
+
+Tasks: 1 total,   0 running,   1 sleeping,   0 stopped,   0 zombie
+  Mem:    15390M total,    14197M used,     1193M free,        2M buffers
+ Swap:    11775M total,     5971M used,     5804M free,     3775M cached
+800%cpu 175%user   3%nice 157%sys 410%idle   0%iow  52%irq   3%sirq   0%host
+  PID USER         PR  NI VIRT  RES  SHR S[%CPU] %MEM     TIME+ ARGS
+16851 u0_a320      10 -10  15G 412M 211M S  115   2.6   4:56.29 com.smoking.smoking_detector
+
+
+
+Tasks: 1 total,   0 running,   1 sleeping,   0 stopped,   0 zombie
+  Mem:    15390M total,    14099M used,     1291M free,        2M buffers
+ Swap:    11775M total,     5971M used,     5804M free,     3775M cached
+800%cpu 188%user   4%nice 173%sys 380%idle   0%iow  52%irq   3%sirq   0%host
+  PID USER         PR  NI VIRT  RES  SHR S[%CPU] %MEM     TIME+ ARGS
+16851 u0_a320      10 -10  15G 455M 211M S  121   2.9   4:57.44 com.smoking.smoking_detector
+
+
+
+Tasks: 1 total,   0 running,   1 sleeping,   0 stopped,   0 zombie
+  Mem:    15390M total,    14140M used,     1250M free,        2M buffers
+ Swap:    11775M total,     5971M used,     5804M free,     3776M cached
+800%cpu 175%user   4%nice 176%sys 389%idle   0%iow  53%irq   3%sirq   0%host
+  PID USER         PR  NI VIRT  RES  SHR S[%CPU] %MEM     TIME+ ARGS
+16851 u0_a320      10 -10  15G 359M 211M S  119   2.3   4:58.65 com.smoking.smoking_detector
+
+
+
+Tasks: 1 total,   0 running,   1 sleeping,   0 stopped,   0 zombie
+  Mem:    15390M total,    14185M used,     1205M free,        2M buffers
+ Swap:    11775M total,     5971M used,     5804M free,     3776M cached
+800%cpu 165%user   2%nice 167%sys 410%idle   0%iow  52%irq   4%sirq   0%host
+  PID USER         PR  NI VIRT  RES  SHR S[%CPU] %MEM     TIME+ ARGS
+16851 u0_a320      10 -10  15G 402M 211M S  116   2.6   4:59.84 com.smoking.smoking_detector
+
+
+
+Tasks: 1 total,   0 running,   1 sleeping,   0 stopped,   0 zombie
+  Mem:    15390M total,    14113M used,     1277M free,        2M buffers
+ Swap:    11775M total,     5971M used,     5804M free,     3781M cached
+800%cpu 169%user   3%nice 167%sys 406%idle   0%iow  52%irq   3%sirq   0%host
+  PID USER         PR  NI VIRT  RES  SHR S[%CPU] %MEM     TIME+ ARGS
+16851 u0_a320      10 -10  15G 446M 211M S  114   2.9   5:01.00 com.smoking.smoking_detector
+
+
+
+Tasks: 1 total,   0 running,   1 sleeping,   0 stopped,   0 zombie
+  Mem:    15390M total,    14150M used,     1240M free,        2M buffers
+ Swap:    11775M total,     5971M used,     5804M free,     3781M cached
+800%cpu 171%user   3%nice 173%sys 400%idle   0%iow  50%irq   3%sirq   0%host
+  PID USER         PR  NI VIRT  RES  SHR S[%CPU] %MEM     TIME+ ARGS
+16851 u0_a320      10 -10  15G 350M 211M S  104   2.2   5:02.14 com.smoking.smoking_detector
+
+
+
+Tasks: 1 total,   0 running,   1 sleeping,   0 stopped,   0 zombie
+  Mem:    15390M total,    14187M used,     1203M free,        2M buffers
+ Swap:    11775M total,     5971M used,     5804M free,     3782M cached
+800%cpu 167%user   6%nice 173%sys 398%idle   0%iow  52%irq   4%sirq   0%host
+  PID USER         PR  NI VIRT  RES  SHR S[%CPU] %MEM     TIME+ ARGS
+16851 u0_a320      10 -10  15G 393M 211M S  103   2.5   5:03.18 com.smoking.smoking_detector
+
+
+
+Tasks: 1 total,   0 running,   1 sleeping,   0 stopped,   0 zombie
+  Mem:    15390M total,    14102M used,     1288M free,        2M buffers
+ Swap:    11775M total,     5971M used,     5804M free,     3783M cached
+800%cpu 170%user   3%nice 169%sys 404%idle   0%iow  51%irq   3%sirq   0%host
+  PID USER         PR  NI VIRT  RES  SHR S[%CPU] %MEM     TIME+ ARGS
+16851 u0_a320      10 -10  15G 437M 211M S  111   2.8   5:04.21 com.smoking.smoking_detector
+
+
+
+Tasks: 1 total,   1 running,   0 sleeping,   0 stopped,   0 zombie
+  Mem:    15390M total,    14137M used,     1252M free,        2M buffers
+ Swap:    11775M total,     5971M used,     5804M free,     3783M cached
+800%cpu 165%user   3%nice 163%sys 412%idle   0%iow  53%irq   4%sirq   0%host
+  PID USER         PR  NI VIRT  RES  SHR S[%CPU] %MEM     TIME+ ARGS
+16851 u0_a320      10 -10  15G 342M 211M R  106   2.2   5:05.32 com.smoking.smoking_detector
+
+
+
+Tasks: 1 total,   1 running,   0 sleeping,   0 stopped,   0 zombie
+  Mem:    15390M total,    14182M used,     1208M free,        2M buffers
+ Swap:    11775M total,     5971M used,     5804M free,     3783M cached
+800%cpu 173%user   4%nice 162%sys 406%idle   1%iow  51%irq   3%sirq   0%host
+  PID USER         PR  NI VIRT  RES  SHR S[%CPU] %MEM     TIME+ ARGS
+16851 u0_a320      10 -10  15G 386M 211M R  103   2.5   5:06.38 com.smoking.smoking_detector
+
+
+
+Tasks: 1 total,   0 running,   1 sleeping,   0 stopped,   0 zombie
+  Mem:    15390M total,    14085M used,     1305M free,        2M buffers
+ Swap:    11775M total,     5971M used,     5804M free,     3783M cached
+800%cpu 165%user   6%nice 170%sys 403%idle   0%iow  52%irq   4%sirq   0%host
+  PID USER         PR  NI VIRT  RES  SHR S[%CPU] %MEM     TIME+ ARGS
+16851 u0_a320      10 -10  15G 430M 211M S  122   2.7   5:07.41 com.smoking.smoking_detector
+
+
+
+Tasks: 1 total,   0 running,   1 sleeping,   0 stopped,   0 zombie
+  Mem:    15390M total,    14119M used,     1271M free,        2M buffers
+ Swap:    11775M total,     5971M used,     5804M free,     3783M cached
+800%cpu 170%user   2%nice 159%sys 412%idle   0%iow  53%irq   4%sirq   0%host
+  PID USER         PR  NI VIRT  RES  SHR S[%CPU] %MEM     TIME+ ARGS
+16851 u0_a320      10 -10  15G 334M 211M S  105   2.1   5:08.63 com.smoking.smoking_detector
+
+
+
+Tasks: 1 total,   0 running,   1 sleeping,   0 stopped,   0 zombie
+  Mem:    15390M total,    14170M used,     1220M free,        2M buffers
+ Swap:    11775M total,     5970M used,     5805M free,     3784M cached
+800%cpu 176%user   7%nice 181%sys 384%idle   0%iow  49%irq   3%sirq   0%host
+  PID USER         PR  NI VIRT  RES  SHR S[%CPU] %MEM     TIME+ ARGS
+16851 u0_a320      10 -10  15G 376M 211M S  109   2.4   5:09.68 com.smoking.smoking_detector
+
+
+
+Tasks: 1 total,   1 running,   0 sleeping,   0 stopped,   0 zombie
+  Mem:    15390M total,    14060M used,     1330M free,        2M buffers
+ Swap:    11775M total,     5970M used,     5805M free,     3785M cached
+800%cpu 144%user  65%nice 152%sys 398%idle   0%iow  39%irq   2%sirq   0%host
+  PID USER         PR  NI VIRT  RES  SHR S[%CPU] %MEM     TIME+ ARGS
+16851 u0_a320      10 -10  15G 416M 211M R 92.0   2.7   5:10.77 com.smoking.smoking_detector
+
+
+
+Tasks: 1 total,   0 running,   1 sleeping,   0 stopped,   0 zombie
+  Mem:    15390M total,    14067M used,     1323M free,        2M buffers
+ Swap:    11775M total,     5970M used,     5805M free,     3785M cached
+800%cpu 158%user   4%nice 158%sys 428%idle   0%iow  49%irq   3%sirq   0%host
+  PID USER         PR  NI VIRT  RES  SHR S[%CPU] %MEM     TIME+ ARGS
+16851 u0_a320      10 -10  15G 334M 211M S  113   2.1   5:11.69 com.smoking.smoking_detector
+
+
+
+Tasks: 1 total,   0 running,   1 sleeping,   0 stopped,   0 zombie
+  Mem:    15390M total,    14110M used,     1280M free,        2M buffers
+ Swap:    11775M total,     5970M used,     5805M free,     3794M cached
+800%cpu 161%user   4%nice 151%sys 427%idle   1%iow  52%irq   4%sirq   0%host
+  PID USER         PR  NI VIRT  RES  SHR S[%CPU] %MEM     TIME+ ARGS
+16851 u0_a320      10 -10  15G 375M 211M S  105   2.4   5:12.82 com.smoking.smoking_detector
+
+
+
+Tasks: 1 total,   0 running,   1 sleeping,   0 stopped,   0 zombie
+  Mem:    15390M total,    14151M used,     1238M free,        2M buffers
+ Swap:    11775M total,     5970M used,     5805M free,     3794M cached
+800%cpu 174%user   2%nice 160%sys 409%idle   0%iow  52%irq   3%sirq   0%host
+  PID USER         PR  NI VIRT  RES  SHR S[%CPU] %MEM     TIME+ ARGS
+16851 u0_a320      10 -10  15G 418M 211M S  115   2.7   5:13.87 com.smoking.smoking_detector
+
+
+
+Tasks: 1 total,   0 running,   1 sleeping,   0 stopped,   0 zombie
+  Mem:    15390M total,    14081M used,     1309M free,        2M buffers
+ Swap:    11775M total,     5970M used,     5805M free,     3794M cached
+800%cpu 171%user   8%nice 184%sys 384%idle   0%iow  50%irq   3%sirq   0%host
+  PID USER         PR  NI VIRT  RES  SHR S[%CPU] %MEM     TIME+ ARGS
+16851 u0_a320      10 -10  15G 464M 211M S  115   3.0   5:15.02 com.smoking.smoking_detector
+
+
+
+Tasks: 1 total,   0 running,   1 sleeping,   0 stopped,   0 zombie
+  Mem:    15390M total,    14109M used,     1281M free,        2M buffers
+ Swap:    11775M total,     5970M used,     5805M free,     3794M cached
+800%cpu 168%user   2%nice 170%sys 407%idle   0%iow  50%irq   3%sirq   0%host
+  PID USER         PR  NI VIRT  RES  SHR S[%CPU] %MEM     TIME+ ARGS
+16851 u0_a320      10 -10  15G 366M 211M S  119   2.3   5:16.17 com.smoking.smoking_detector
+
+
+
+Tasks: 1 total,   0 running,   1 sleeping,   0 stopped,   0 zombie
+  Mem:    15390M total,    14145M used,     1245M free,        2M buffers
+ Swap:    11775M total,     5970M used,     5805M free,     3794M cached
+800%cpu 183%user   4%nice 162%sys 397%idle   0%iow  51%irq   3%sirq   0%host
+  PID USER         PR  NI VIRT  RES  SHR S[%CPU] %MEM     TIME+ ARGS
+16851 u0_a320      10 -10  15G 409M 211M S  112   2.6   5:17.36 com.smoking.smoking_detector
+
+
+
+Tasks: 1 total,   0 running,   1 sleeping,   0 stopped,   0 zombie
+  Mem:    15390M total,    14072M used,     1318M free,        2M buffers
+ Swap:    11775M total,     5970M used,     5805M free,     3794M cached
+800%cpu 170%user   5%nice 177%sys 394%idle   0%iow  51%irq   3%sirq   0%host
+  PID USER         PR  NI VIRT  RES  SHR S[%CPU] %MEM     TIME+ ARGS
+16851 u0_a320      10 -10  15G 449M 211M S  124   2.9   5:18.48 com.smoking.smoking_detector
+
+
+
+Tasks: 1 total,   0 running,   1 sleeping,   0 stopped,   0 zombie
+  Mem:    15390M total,    14096M used,     1294M free,        2M buffers
+ Swap:    11775M total,     5970M used,     5805M free,     3794M cached
+800%cpu 173%user   3%nice 175%sys 394%idle   0%iow  51%irq   4%sirq   0%host
+  PID USER         PR  NI VIRT  RES  SHR S[%CPU] %MEM     TIME+ ARGS
+16851 u0_a320      10 -10  15G 347M 211M S  117   2.2   5:19.72 com.smoking.smoking_detector
+
+
+
+Tasks: 1 total,   0 running,   1 sleeping,   0 stopped,   0 zombie
+  Mem:    15390M total,    14142M used,     1248M free,        2M buffers
+ Swap:    11775M total,     5970M used,     5805M free,     3794M cached
+800%cpu 172%user   3%nice 185%sys 385%idle   0%iow  52%irq   3%sirq   0%host
+  PID USER         PR  NI VIRT  RES  SHR S[%CPU] %MEM     TIME+ ARGS
+16851 u0_a320      10 -10  15G 388M 211M S  119   2.5   5:20.89 com.smoking.smoking_detector
+
+
+
+Tasks: 1 total,   0 running,   1 sleeping,   0 stopped,   0 zombie
+  Mem:    15390M total,    14056M used,     1333M free,        2M buffers
+ Swap:    11775M total,     5970M used,     5805M free,     3794M cached
+800%cpu 180%user   3%nice 164%sys 399%idle   0%iow  51%irq   3%sirq   0%host
+  PID USER         PR  NI VIRT  RES  SHR S[%CPU] %MEM     TIME+ ARGS
+16851 u0_a320      10 -10  15G 432M 211M S  121   2.8   5:22.08 com.smoking.smoking_detector
+
+
+
+Tasks: 1 total,   0 running,   1 sleeping,   0 stopped,   0 zombie
+  Mem:    15390M total,    14093M used,     1297M free,        2M buffers
+ Swap:    11775M total,     5970M used,     5805M free,     3794M cached
+800%cpu 189%user   3%nice 162%sys 392%idle   0%iow  51%irq   3%sirq   0%host
+  PID USER         PR  NI VIRT  RES  SHR S[%CPU] %MEM     TIME+ ARGS
+16851 u0_a320      10 -10  15G 334M 211M S  119   2.1   5:23.29 com.smoking.smoking_detector

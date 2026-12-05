@@ -1,0 +1,49 @@
+{
+  "source": "diagnostics/20261205/baseline",
+  "session": {
+    "ro.product.model": "PKT110",
+    "ro.build.version.release": "15",
+    "ro.build.version.sdk": "35",
+    "ro.soc.model": "MT6991",
+    "ro.product.cpu.abi": "arm64-v8a",
+    "pid": "16851",
+    "package": "com.smoking.smoking_detector",
+    "seconds": 45,
+    "started_utc": "2026-12-05T02:15:34.790522+00:00",
+    "cpu_count": "8"
+  },
+  "logIntegrity": {
+    "events": 0,
+    "invalid": 0,
+    "incompleteFragments": 0
+  },
+  "windows": 0,
+  "frames": 0,
+  "observedSeconds": 0.0,
+  "resultFps": null,
+  "oneSecondFps": null,
+  "zeroResultWindows": 0,
+  "cpuPercentOneCore100": {
+    "count": 44,
+    "mean": 111.70454545454545,
+    "min": 86.0,
+    "max": 124.0,
+    "p50": 114.0,
+    "p95": 121.0
+  },
+  "cpuPercentAllCores": 13.963068181818182,
+  "memoryStartKB": {
+    "TOTAL PSS": 298864,
+    "TOTAL RSS": 437960,
+    "TOTAL SWAP PSS": 217
+  },
+  "memoryEndKB": {
+    "TOTAL PSS": 273252,
+    "TOTAL RSS": 414144,
+    "TOTAL SWAP PSS": 133
+  },
+  "timingsMs": {},
+  "classes": {},
+  "errors": [],
+  "lastNativeSnapshot": null
+}

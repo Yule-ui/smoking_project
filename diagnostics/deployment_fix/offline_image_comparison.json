@@ -1,0 +1,75 @@
+{
+  "method": "电脑 TFLite CPU，同一组 PNG，OpenCV letterbox + 实际原始/补丁 JNI NMS；不是手机 GPU 同图实测",
+  "settings": {
+    "before": {
+      "conf": 0.25,
+      "iou": 0.5,
+      "padding": 0,
+      "classAware": false
+    },
+    "after": {
+      "conf": 0.25,
+      "iou": 0.7,
+      "padding": 114,
+      "classAware": true
+    }
+  },
+  "results": {
+    "before": [
+      {
+        "image": "person",
+        "count": 1,
+        "boxes": [
+          {
+            "class": "Person",
+            "confidence": 0.9444102,
+            "xywhModelNormalized": [
+              0.32706487,
+              0.24954394,
+              0.46266386,
+              0.7102899
+            ]
+          }
+        ]
+      },
+      {
+        "image": "crowd",
+        "count": 0,
+        "boxes": []
+      },
+      {
+        "image": "background",
+        "count": 0,
+        "boxes": []
+      }
+    ],
+    "after": [
+      {
+        "image": "person",
+        "count": 1,
+        "boxes": [
+          {
+            "class": "Person",
+            "confidence": 0.9385741,
+            "xywhModelNormalized": [
+              0.32844365,
+              0.25027922,
+              0.46295235,
+              0.7077574
+            ]
+          }
+        ]
+      },
+      {
+        "image": "crowd",
+        "count": 0,
+        "boxes": []
+      },
+      {
+        "image": "background",
+        "count": 0,
+        "boxes": []
+      }
+    ]
+  }
+}

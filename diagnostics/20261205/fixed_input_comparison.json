@@ -1,0 +1,111 @@
+{
+  "image": "diagnostics/20261205/baseline/screen.png",
+  "crop": "0,288,1080,2104",
+  "sourceSize": [
+    1080,
+    1816
+  ],
+  "limitation": "截图 ROI 含检测叠层、且经过预览裁剪；不是同步原始分析帧，仅用于固定输入数值对照",
+  "checkpointValidationMetrics": {
+    "metrics/precision(B)": 0.66745,
+    "metrics/recall(B)": 0.56549,
+    "metrics/mAP50(B)": 0.6259,
+    "metrics/mAP50-95(B)": 0.36392,
+    "val/box_loss": 1.19011,
+    "val/cls_loss": 0.82367,
+    "val/dfl_loss": 1.48137,
+    "fitness": 0.36392
+  },
+  "trainArgs": {
+    "model": "yolov8n.pt",
+    "imgsz": 640,
+    "epochs": 50,
+    "data": "/content/Smoking_person-1/data.yaml"
+  },
+  "cases": [
+    {
+      "padding": 0,
+      "ptMaxClassScores": [
+        0.011820916086435318,
+        0.945306122303009,
+        0.003661281429231167,
+        0.00041745201451703906
+      ],
+      "tfliteMaxClassScores": [
+        0.011981232091784477,
+        0.9444102048873901,
+        0.007598794065415859,
+        0.0003003711753990501
+      ],
+      "classScoreMAE": 9.939444680640008e-06,
+      "classScoreMaxAbsError": 0.13721224665641785,
+      "ptDetections": [
+        {
+          "class": "Person",
+          "confidence": 0.945306122303009,
+          "xyxy": [
+            209.14796447753906,
+            159.52435302734375,
+            505.8890380859375,
+            585.1900634765625
+          ]
+        }
+      ],
+      "tfliteCoordinateUnits": "模型原始输出为归一化 xywh；此处已换算为 640 像素坐标",
+      "tfliteDetections": [
+        {
+          "class": "Person",
+          "confidence": 0.9444102048873901,
+          "xyxy": [
+            209.321533203125,
+            159.70811462402344,
+            505.4263916015625,
+            614.2936401367188
+          ]
+        }
+      ]
+    },
+    {
+      "padding": 114,
+      "ptMaxClassScores": [
+        0.011307381093502045,
+        0.9416109919548035,
+        0.005139523185789585,
+        0.0004302011802792549
+      ],
+      "tfliteMaxClassScores": [
+        0.011038732714951038,
+        0.9385740756988525,
+        0.006774270441383123,
+        0.00032204482704401016
+      ],
+      "classScoreMAE": 9.077777576749213e-06,
+      "classScoreMaxAbsError": 0.1394605040550232,
+      "ptDetections": [
+        {
+          "class": "Person",
+          "confidence": 0.9416109919548035,
+          "xyxy": [
+            209.46336364746094,
+            159.86549377441406,
+            507.0179443359375,
+            592.3223876953125
+          ]
+        }
+      ],
+      "tfliteCoordinateUnits": "模型原始输出为归一化 xywh；此处已换算为 640 像素坐标",
+      "tfliteDetections": [
+        {
+          "class": "Person",
+          "confidence": 0.9385740756988525,
+          "xyxy": [
+            210.20394897460938,
+            160.17869567871094,
+            506.4934387207031,
+            613.1434326171875
+          ]
+        }
+      ]
+    }
+  ]
+}

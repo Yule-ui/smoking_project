@@ -1,0 +1,53 @@
+[
+  {
+    "name": "person",
+    "file": "diagnostics/deployment_fix/fixtures/person.png",
+    "sha256": "4e835f1c825a35d056db1b7db188c39ceb48a43cc02989a6b149741517f73cb6",
+    "source": "diagnostics/20261205/baseline/screen.png",
+    "crop": [
+      0,
+      288,
+      1080,
+      2104
+    ],
+    "size": [
+      1080,
+      1816
+    ],
+    "limitation": "前两张为含历史检测叠层的预览截图 ROI；background 为无人物天花板裁剪；无香烟/电子烟正样本"
+  },
+  {
+    "name": "crowd",
+    "file": "diagnostics/deployment_fix/fixtures/crowd.png",
+    "sha256": "3df71cf2c7fa7319af696790ca3f57c8efc2643925aa0c7528fd77a57d1424f6",
+    "source": "diagnostics/20261205/single_instance/screen.png",
+    "crop": [
+      0,
+      288,
+      1080,
+      2104
+    ],
+    "size": [
+      1080,
+      1816
+    ],
+    "limitation": "前两张为含历史检测叠层的预览截图 ROI；background 为无人物天花板裁剪；无香烟/电子烟正样本"
+  },
+  {
+    "name": "background",
+    "file": "diagnostics/deployment_fix/fixtures/background.png",
+    "sha256": "739e34dd3dfc6a38a894885e8495ba70810ee82562ea1e06225a18cf82d4fca0",
+    "source": "diagnostics/20261205/single_instance/screen.png",
+    "crop": [
+      0,
+      288,
+      1080,
+      1100
+    ],
+    "size": [
+      1080,
+      812
+    ],
+    "limitation": "前两张为含历史检测叠层的预览截图 ROI；background 为无人物天花板裁剪；无香烟/电子烟正样本"
+  }
+]

@@ -1,0 +1,649 @@
+{
+  "source": "diagnostics/20261205/instrumented",
+  "session": {
+    "ro.product.model": "PKT110",
+    "ro.build.version.release": "15",
+    "ro.build.version.sdk": "35",
+    "ro.soc.model": "MT6991",
+    "ro.product.cpu.abi": "arm64-v8a",
+    "pid": "32284",
+    "package": "com.smoking.smoking_detector",
+    "seconds": 60,
+    "started_utc": "2026-12-05T02:21:54.407316+00:00",
+    "cpu_count": "8"
+  },
+  "logIntegrity": {
+    "events": 64,
+    "invalid": 8,
+    "incompleteFragments": 0
+  },
+  "windows": 52,
+  "frames": 1518,
+  "observedSeconds": 51.992,
+  "resultFps": 29.196799507616557,
+  "oneSecondFps": {
+    "count": 52,
+    "mean": 29.19804651923944,
+    "min": 20.937188434695912,
+    "max": 31.062124248496993,
+    "p50": 30.0,
+    "p95": 31.0
+  },
+  "zeroResultWindows": 0,
+  "cpuPercentOneCore100": {
+    "count": 59,
+    "mean": 106.30508474576271,
+    "min": 74.0,
+    "max": 122.0,
+    "p50": 108.0,
+    "p95": 119.0
+  },
+  "cpuPercentAllCores": 13.288135593220339,
+  "memoryStartKB": {
+    "TOTAL PSS": 245640,
+    "TOTAL RSS": 398388,
+    "TOTAL SWAP PSS": 211
+  },
+  "memoryEndKB": {
+    "TOTAL PSS": 332277,
+    "TOTAL RSS": 487000,
+    "TOTAL SWAP PSS": 125
+  },
+  "timingsMs": {
+    "preMs": {
+      "frameWeightedMean": 9.877524981554677,
+      "min": 3.122231,
+      "max": 23.367923,
+      "oneSecondWindowMeans": {
+        "count": 52,
+        "mean": 9.941952614677943,
+        "min": 6.495953766666665,
+        "max": 14.699040238095238,
+        "p50": 10.1054231,
+        "p95": 11.89082325925926
+      }
+    },
+    "inferenceMs": {
+      "frameWeightedMean": 16.778474058629776,
+      "min": 11.707692,
+      "max": 28.916615,
+      "oneSecondWindowMeans": {
+        "count": 52,
+        "mean": 16.84656898810907,
+        "min": 15.02342193548387,
+        "max": 21.654022095238094,
+        "p50": 16.61957624623656,
+        "p95": 19.338239296296294
+      }
+    },
+    "postMs": {
+      "frameWeightedMean": 0.14332227536231884,
+      "min": 0.043154,
+      "max": 2.612615,
+      "oneSecondWindowMeans": {
+        "count": 52,
+        "mean": 0.14392637961820806,
+        "min": 0.09094353333333334,
+        "max": 0.24383086666666667,
+        "p50": 0.13808174761904762,
+        "p95": 0.20017686666666662
+      }
+    }
+  },
+  "classes": {},
+  "nativeSnapshots": [
+    {
+      "type": "native",
+      "timeUtc": "2026-12-05T02:21:55.365379Z",
+      "ready": true,
+      "cameraPermission": true,
+      "analysisResolution": [
+        640,
+        480
+      ],
+      "analysisRotationDegrees": 90,
+      "lastFrameRotationDegrees": 90,
+      "sensorRotationDegrees": 90,
+      "displayRotation": 0,
+      "viewSize": [
+        1080,
+        1816
+      ],
+      "frontCamera": false,
+      "accelerator": "GPU",
+      "inputDimsNHWC": [
+        1,
+        640,
+        640,
+        3
+      ],
+      "inputUsesNchw": true,
+      "outputDims": [
+        [
+          1,
+          8,
+          8400
+        ]
+      ],
+      "modelSize": [
+        640,
+        640
+      ],
+      "nativeConfidenceThreshold": 0.25,
+      "nativeIouThreshold": 0.5,
+      "classNames": [
+        "Cigarette",
+        "Person",
+        "Smoke",
+        "Vape"
+      ]
+    },
+    {
+      "type": "native",
+      "timeUtc": "2026-12-05T02:22:00.363482Z",
+      "ready": true,
+      "cameraPermission": true,
+      "analysisResolution": [
+        640,
+        480
+      ],
+      "analysisRotationDegrees": 90,
+      "lastFrameRotationDegrees": 90,
+      "sensorRotationDegrees": 90,
+      "displayRotation": 0,
+      "viewSize": [
+        1080,
+        1816
+      ],
+      "frontCamera": false,
+      "accelerator": "GPU",
+      "inputDimsNHWC": [
+        1,
+        640,
+        640,
+        3
+      ],
+      "inputUsesNchw": true,
+      "outputDims": [
+        [
+          1,
+          8,
+          8400
+        ]
+      ],
+      "modelSize": [
+        640,
+        640
+      ],
+      "nativeConfidenceThreshold": 0.25,
+      "nativeIouThreshold": 0.5,
+      "classNames": [
+        "Cigarette",
+        "Person",
+        "Smoke",
+        "Vape"
+      ]
+    },
+    {
+      "type": "native",
+      "timeUtc": "2026-12-05T02:22:05.363939Z",
+      "ready": true,
+      "cameraPermission": true,
+      "analysisResolution": [
+        640,
+        480
+      ],
+      "analysisRotationDegrees": 90,
+      "lastFrameRotationDegrees": 90,
+      "sensorRotationDegrees": 90,
+      "displayRotation": 0,
+      "viewSize": [
+        1080,
+        1816
+      ],
+      "frontCamera": false,
+      "accelerator": "GPU",
+      "inputDimsNHWC": [
+        1,
+        640,
+        640,
+        3
+      ],
+      "inputUsesNchw": true,
+      "outputDims": [
+        [
+          1,
+          8,
+          8400
+        ]
+      ],
+      "modelSize": [
+        640,
+        640
+      ],
+      "nativeConfidenceThreshold": 0.25,
+      "nativeIouThreshold": 0.5,
+      "classNames": [
+        "Cigarette",
+        "Person",
+        "Smoke",
+        "Vape"
+      ]
+    },
+    {
+      "type": "native",
+      "timeUtc": "2026-12-05T02:22:10.366601Z",
+      "ready": true,
+      "cameraPermission": true,
+      "analysisResolution": [
+        640,
+        480
+      ],
+      "analysisRotationDegrees": 90,
+      "lastFrameRotationDegrees": 90,
+      "sensorRotationDegrees": 90,
+      "displayRotation": 0,
+      "viewSize": [
+        1080,
+        1816
+      ],
+      "frontCamera": false,
+      "accelerator": "GPU",
+      "inputDimsNHWC": [
+        1,
+        640,
+        640,
+        3
+      ],
+      "inputUsesNchw": true,
+      "outputDims": [
+        [
+          1,
+          8,
+          8400
+        ]
+      ],
+      "modelSize": [
+        640,
+        640
+      ],
+      "nativeConfidenceThreshold": 0.25,
+      "nativeIouThreshold": 0.5,
+      "classNames": [
+        "Cigarette",
+        "Person",
+        "Smoke",
+        "Vape"
+      ]
+    },
+    {
+      "type": "native",
+      "timeUtc": "2026-12-05T02:22:15.363407Z",
+      "ready": true,
+      "cameraPermission": true,
+      "analysisResolution": [
+        640,
+        480
+      ],
+      "analysisRotationDegrees": 90,
+      "lastFrameRotationDegrees": 90,
+      "sensorRotationDegrees": 90,
+      "displayRotation": 0,
+      "viewSize": [
+        1080,
+        1816
+      ],
+      "frontCamera": false,
+      "accelerator": "GPU",
+      "inputDimsNHWC": [
+        1,
+        640,
+        640,
+        3
+      ],
+      "inputUsesNchw": true,
+      "outputDims": [
+        [
+          1,
+          8,
+          8400
+        ]
+      ],
+      "modelSize": [
+        640,
+        640
+      ],
+      "nativeConfidenceThreshold": 0.25,
+      "nativeIouThreshold": 0.5,
+      "classNames": [
+        "Cigarette",
+        "Person",
+        "Smoke",
+        "Vape"
+      ]
+    },
+    {
+      "type": "native",
+      "timeUtc": "2026-12-05T02:22:20.364880Z",
+      "ready": true,
+      "cameraPermission": true,
+      "analysisResolution": [
+        640,
+        480
+      ],
+      "analysisRotationDegrees": 90,
+      "lastFrameRotationDegrees": 90,
+      "sensorRotationDegrees": 90,
+      "displayRotation": 0,
+      "viewSize": [
+        1080,
+        1816
+      ],
+      "frontCamera": false,
+      "accelerator": "GPU",
+      "inputDimsNHWC": [
+        1,
+        640,
+        640,
+        3
+      ],
+      "inputUsesNchw": true,
+      "outputDims": [
+        [
+          1,
+          8,
+          8400
+        ]
+      ],
+      "modelSize": [
+        640,
+        640
+      ],
+      "nativeConfidenceThreshold": 0.25,
+      "nativeIouThreshold": 0.5,
+      "classNames": [
+        "Cigarette",
+        "Person",
+        "Smoke",
+        "Vape"
+      ]
+    },
+    {
+      "type": "native",
+      "timeUtc": "2026-12-05T02:22:25.365273Z",
+      "ready": true,
+      "cameraPermission": true,
+      "analysisResolution": [
+        640,
+        480
+      ],
+      "analysisRotationDegrees": 90,
+      "lastFrameRotationDegrees": 90,
+      "sensorRotationDegrees": 90,
+      "displayRotation": 0,
+      "viewSize": [
+        1080,
+        1816
+      ],
+      "frontCamera": false,
+      "accelerator": "GPU",
+      "inputDimsNHWC": [
+        1,
+        640,
+        640,
+        3
+      ],
+      "inputUsesNchw": true,
+      "outputDims": [
+        [
+          1,
+          8,
+          8400
+        ]
+      ],
+      "modelSize": [
+        640,
+        640
+      ],
+      "nativeConfidenceThreshold": 0.25,
+      "nativeIouThreshold": 0.5,
+      "classNames": [
+        "Cigarette",
+        "Person",
+        "Smoke",
+        "Vape"
+      ]
+    },
+    {
+      "type": "native",
+      "timeUtc": "2026-12-05T02:22:30.365460Z",
+      "ready": true,
+      "cameraPermission": true,
+      "analysisResolution": [
+        640,
+        480
+      ],
+      "analysisRotationDegrees": 90,
+      "lastFrameRotationDegrees": 90,
+      "sensorRotationDegrees": 90,
+      "displayRotation": 0,
+      "viewSize": [
+        1080,
+        1816
+      ],
+      "frontCamera": false,
+      "accelerator": "GPU",
+      "inputDimsNHWC": [
+        1,
+        640,
+        640,
+        3
+      ],
+      "inputUsesNchw": true,
+      "outputDims": [
+        [
+          1,
+          8,
+          8400
+        ]
+      ],
+      "modelSize": [
+        640,
+        640
+      ],
+      "nativeConfidenceThreshold": 0.25,
+      "nativeIouThreshold": 0.5,
+      "classNames": [
+        "Cigarette",
+        "Person",
+        "Smoke",
+        "Vape"
+      ]
+    },
+    {
+      "type": "native",
+      "timeUtc": "2026-12-05T02:22:35.364925Z",
+      "ready": true,
+      "cameraPermission": true,
+      "analysisResolution": [
+        640,
+        480
+      ],
+      "analysisRotationDegrees": 90,
+      "lastFrameRotationDegrees": 90,
+      "sensorRotationDegrees": 90,
+      "displayRotation": 0,
+      "viewSize": [
+        1080,
+        1816
+      ],
+      "frontCamera": false,
+      "accelerator": "GPU",
+      "inputDimsNHWC": [
+        1,
+        640,
+        640,
+        3
+      ],
+      "inputUsesNchw": true,
+      "outputDims": [
+        [
+          1,
+          8,
+          8400
+        ]
+      ],
+      "modelSize": [
+        640,
+        640
+      ],
+      "nativeConfidenceThreshold": 0.25,
+      "nativeIouThreshold": 0.5,
+      "classNames": [
+        "Cigarette",
+        "Person",
+        "Smoke",
+        "Vape"
+      ]
+    },
+    {
+      "type": "native",
+      "timeUtc": "2026-12-05T02:22:40.364590Z",
+      "ready": true,
+      "cameraPermission": true,
+      "analysisResolution": [
+        640,
+        480
+      ],
+      "analysisRotationDegrees": 90,
+      "lastFrameRotationDegrees": 90,
+      "sensorRotationDegrees": 90,
+      "displayRotation": 0,
+      "viewSize": [
+        1080,
+        1816
+      ],
+      "frontCamera": false,
+      "accelerator": "GPU",
+      "inputDimsNHWC": [
+        1,
+        640,
+        640,
+        3
+      ],
+      "inputUsesNchw": true,
+      "outputDims": [
+        [
+          1,
+          8,
+          8400
+        ]
+      ],
+      "modelSize": [
+        640,
+        640
+      ],
+      "nativeConfidenceThreshold": 0.25,
+      "nativeIouThreshold": 0.5,
+      "classNames": [
+        "Cigarette",
+        "Person",
+        "Smoke",
+        "Vape"
+      ]
+    },
+    {
+      "type": "native",
+      "timeUtc": "2026-12-05T02:22:45.364418Z",
+      "ready": true,
+      "cameraPermission": true,
+      "analysisResolution": [
+        640,
+        480
+      ],
+      "analysisRotationDegrees": 90,
+      "lastFrameRotationDegrees": 90,
+      "sensorRotationDegrees": 90,
+      "displayRotation": 0,
+      "viewSize": [
+        1080,
+        1816
+      ],
+      "frontCamera": false,
+      "accelerator": "GPU",
+      "inputDimsNHWC": [
+        1,
+        640,
+        640,
+        3
+      ],
+      "inputUsesNchw": true,
+      "outputDims": [
+        [
+          1,
+          8,
+          8400
+        ]
+      ],
+      "modelSize": [
+        640,
+        640
+      ],
+      "nativeConfidenceThreshold": 0.25,
+      "nativeIouThreshold": 0.5,
+      "classNames": [
+        "Cigarette",
+        "Person",
+        "Smoke",
+        "Vape"
+      ]
+    },
+    {
+      "type": "native",
+      "timeUtc": "2026-12-05T02:22:50.364685Z",
+      "ready": true,
+      "cameraPermission": true,
+      "analysisResolution": [
+        640,
+        480
+      ],
+      "analysisRotationDegrees": 90,
+      "lastFrameRotationDegrees": 90,
+      "sensorRotationDegrees": 90,
+      "displayRotation": 0,
+      "viewSize": [
+        1080,
+        1816
+      ],
+      "frontCamera": false,
+      "accelerator": "GPU",
+      "inputDimsNHWC": [
+        1,
+        640,
+        640,
+        3
+      ],
+      "inputUsesNchw": true,
+      "outputDims": [
+        [
+          1,
+          8,
+          8400
+        ]
+      ],
+      "modelSize": [
+        640,
+        640
+      ],
+      "nativeConfidenceThreshold": 0.25,
+      "nativeIouThreshold": 0.5,
+      "classNames": [
+        "Cigarette",
+        "Person",
+        "Smoke",
+        "Vape"
+      ]
+    }
+  ],
+  "errors": []
+}

@@ -1,0 +1,7 @@
+--------- beginning of main
+I/flutter (29390): [IMPORTANT:flutter/shell/platform/android/android_context_vk_impeller.cc(74)] Using the Impeller rendering backend (Vulkan).
+I/flutter (29390): DEPLOY_CASE {"stage":"after","image":"person","conf":0.25,"iou":0.7,"count":1,"accelerator":"GPU","inferenceMs":14.946692}
+I/flutter (29390): DEPLOY_BOX {"stage":"after","image":"person","index":0,"class":"Person","confidence":0.9384765625,"xyxyNormalized":[0.21117043495178223,0.2495117336511612,0.9911545515060425,0.9643555283546448]}
+I/flutter (29390): DEPLOY_CASE {"stage":"after","image":"crowd","conf":0.25,"iou":0.7,"count":0,"accelerator":"GPU","inferenceMs":15.359}
+I/flutter (29390): DEPLOY_CASE {"stage":"after","image":"background","conf":0.25,"iou":0.7,"count":0,"accelerator":"GPU","inferenceMs":12.606462}
+I/flutter (29390): DEPLOY_DONE after

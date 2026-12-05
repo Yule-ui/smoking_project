@@ -1,0 +1,63 @@
+Applications Memory Usage (in Kilobytes):
+Uptime: 1170842643 Realtime: 2348567226
+
+** MEMINFO in pid 16851 [com.smoking.smoking_detector] **
+                   Pss  Private  Private  SwapPss      Rss     Heap     Heap     Heap
+                 Total    Dirty    Clean    Dirty    Total     Size    Alloc     Free
+                ------   ------   ------   ------   ------   ------   ------   ------
+  Native Heap   127407   127376       12       27   129244   219136   158145    60990
+  Dalvik Heap    30036    24876     4964       16    31404    41225    10306    30919
+ Dalvik Other     1692     1584       56        0     2272                           
+        Stack     1564     1564        0        0     1572                           
+       Ashmem        8        0        0        0      452                           
+    Other dev       16        0       12        0      736                           
+     .so mmap     6615      356      328        5    70144                           
+    .jar mmap     1180        0      300        0    30448                           
+    .apk mmap     7945      644     7240        0     8764                           
+    .ttf mmap      187        0       32        0     1464                           
+    .dex mmap     2947        8     2932        0     3792                           
+    .oat mmap      438        0       52        0    17752                           
+    .art mmap     3323     1048     1640       84    24792                           
+   Other mmap      151       56       48        0     1032                           
+    GL mtrack    79916    79916        0        0    79916                           
+      Unknown     9694     9228      404        1    10360                           
+        TOTAL   273252   246656    18020      133   414144   260361   168451    91909
+ 
+ App Summary
+                       Pss(KB)                        Rss(KB)
+                        ------                         ------
+           Java Heap:    27564                          56196
+         Native Heap:   127376                         129244
+                Code:    11896                         132460
+               Stack:     1564                           1572
+            Graphics:    79916                          79916
+       Private Other:    16360
+              System:     8576
+             Unknown:                                   14756
+ 
+           TOTAL PSS:   273252            TOTAL RSS:   414144       TOTAL SWAP PSS:      133
+ 
+ Objects
+               Views:       16         ViewRootImpl:        1
+         AppContexts:        6           Activities:        1
+              Assets:       31        AssetManagers:        0
+       Local Binders:       24        Proxy Binders:       93
+       Parcel memory:       22         Parcel count:       88
+    Death Recipients:        3             WebViews:        0
+ 
+ SQL
+         MEMORY_USED:      267
+  PAGECACHE_OVERFLOW:       98          MALLOC_SIZE:       46
+ 
+ DATABASES
+      pgsz     dbsz   Lookaside(b) cache hits cache misses cache size  Dbname
+PER CONNECTION STATS
+         4      104            112     4    35     6  /data/user/0/com.smoking.smoking_detector/no_backup/androidx.work.workdb
+         4        8                    0     0     0    (attached) temp
+         4      104             32     4    18     3  /data/user/0/com.smoking.smoking_detector/no_backup/androidx.work.workdb (2)
+POOL STATS
+     cache hits  cache misses    cache size  Dbname
+             10            74            84  /data/user/0/com.smoking.smoking_detector/no_backup/androidx.work.workdb
+
+
+

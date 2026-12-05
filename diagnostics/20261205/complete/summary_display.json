@@ -1,0 +1,167 @@
+{
+  "source": "diagnostics/20261205/complete",
+  "session": {
+    "ro.product.model": "PKT110",
+    "ro.build.version.release": "15",
+    "ro.build.version.sdk": "35",
+    "ro.soc.model": "MT6991",
+    "ro.product.cpu.abi": "arm64-v8a",
+    "pid": "5662",
+    "package": "com.smoking.smoking_detector",
+    "seconds": 60,
+    "started_utc": "2026-12-05T02:29:40.829833+00:00",
+    "cpu_count": "8"
+  },
+  "logIntegrity": {
+    "events": 93,
+    "invalid": 0,
+    "incompleteFragments": 0
+  },
+  "windows": 73,
+  "frames": 1658,
+  "observedSeconds": 73.005,
+  "resultFps": 22.710773234709954,
+  "oneSecondFps": {
+    "count": 73,
+    "mean": 22.7112619473856,
+    "min": 0.0,
+    "max": 31.31313131313131,
+    "p50": 29.97002997002997,
+    "p95": 31.0
+  },
+  "zeroResultWindows": 17,
+  "cpuPercentOneCore100": {
+    "count": 59,
+    "mean": 107.38983050847457,
+    "min": 62.0,
+    "max": 127.0,
+    "p50": 109.0,
+    "p95": 123.0
+  },
+  "cpuPercentAllCores": 13.423728813559322,
+  "memoryStartKB": {
+    "TOTAL PSS": 356936,
+    "TOTAL RSS": 510688,
+    "TOTAL SWAP PSS": 213
+  },
+  "memoryEndKB": {
+    "TOTAL PSS": 442384,
+    "TOTAL RSS": 602096,
+    "TOTAL SWAP PSS": 131
+  },
+  "timingsMs": {
+    "preMs": {
+      "frameWeightedMean": 10.438243997587454,
+      "min": 3.513154,
+      "max": 63.394692,
+      "oneSecondWindowMeans": {
+        "count": 56,
+        "mean": 10.463504633986457,
+        "min": 8.310553700000002,
+        "max": 14.99374464,
+        "p50": 10.383353783333334,
+        "p95": 11.899341
+      }
+    },
+    "inferenceMs": {
+      "frameWeightedMean": 16.12947740229192,
+      "min": 11.303385,
+      "max": 46.080539,
+      "oneSecondWindowMeans": {
+        "count": 56,
+        "mean": 16.14424537109089,
+        "min": 13.803653833333332,
+        "max": 18.18385151724138,
+        "p50": 16.108347433333336,
+        "p95": 17.774821464285715
+      }
+    },
+    "postMs": {
+      "frameWeightedMean": 0.15581655910735828,
+      "min": 0.033462,
+      "max": 3.104384,
+      "oneSecondWindowMeans": {
+        "count": 56,
+        "mean": 0.15588946456710434,
+        "min": 0.07868312000000001,
+        "max": 0.3252440689655173,
+        "p50": 0.14723206666666666,
+        "p95": 0.22184023076923076
+      }
+    }
+  },
+  "classes": {
+    "Person": {
+      "observations": 2774,
+      "confidenceSum": 2026.18017578125,
+      "min": 0.250244140625,
+      "max": 0.97998046875,
+      "maxScoreBox": {
+        "top": 0.388397216796875,
+        "left": 0.05810546875,
+        "bottom": 0.496368408203125,
+        "right": 0.19482421875
+      },
+      "mean": 0.7304182320768745
+    },
+    "Cigarette": {
+      "observations": 15,
+      "confidenceSum": 4.798828125,
+      "min": 0.2509765625,
+      "max": 0.56005859375,
+      "maxScoreBox": {
+        "top": 0.19370269775390625,
+        "left": 0.44915771484375,
+        "bottom": 0.21205902099609375,
+        "right": 0.5007120966911316
+      },
+      "mean": 0.319921875
+    }
+  },
+  "errors": [],
+  "lastNativeSnapshot": [
+    {
+      "type": "native",
+      "timeUtc": "2026-12-05T02:30:40.116074Z",
+      "ready": true,
+      "cameraPermission": true,
+      "analysisResolution": null,
+      "analysisRotationDegrees": null,
+      "lastFrameRotationDegrees": 90,
+      "sensorRotationDegrees": 90,
+      "displayRotation": 0,
+      "viewSize": [
+        1080,
+        1816
+      ],
+      "frontCamera": false,
+      "accelerator": "GPU",
+      "inputDimsNHWC": [
+        1,
+        640,
+        640,
+        3
+      ],
+      "inputUsesNchw": true,
+      "outputDims": [
+        [
+          1,
+          8,
+          8400
+        ]
+      ],
+      "modelSize": [
+        640,
+        640
+      ],
+      "nativeConfidenceThreshold": 0.25,
+      "nativeIouThreshold": 0.5,
+      "classNames": [
+        "Cigarette",
+        "Person",
+        "Smoke",
+        "Vape"
+      ]
+    }
+  ]
+}

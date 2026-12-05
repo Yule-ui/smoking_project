@@ -1,0 +1,15 @@
+{
+  "method": "直接编译原始/补丁 JNI 源码并调用真实 NMS；Mac JVM 功能检查，非手机 GPU 精度测试",
+  "input": "三个完全重叠框：class0=.9、class1=.8、class0=.7；阈值均为 conf=.25,iou=.7",
+  "results": {
+    "before": [
+      "1",
+      "0:0.9"
+    ],
+    "after": [
+      "2",
+      "0:0.9",
+      "1:0.8"
+    ]
+  }
+}

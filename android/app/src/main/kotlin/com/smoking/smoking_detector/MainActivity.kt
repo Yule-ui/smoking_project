@@ -1,0 +1,130 @@
+package com.smoking.smoking_detector
+
+import android.Manifest
+import android.content.pm.PackageManager
+import android.media.AudioAttributes
+import android.media.MediaPlayer
+import android.view.View
+import android.view.ViewGroup
+import androidx.camera.core.Camera
+import androidx.camera.core.ImageAnalysis
+import com.ultralytics.yolo.BasePredictor
+import com.ultralytics.yolo.InferenceModel
+import com.ultralytics.yolo.YOLOView
+import io.flutter.FlutterInjector
+import io.flutter.embedding.android.FlutterActivity
+import io.flutter.embedding.engine.FlutterEngine
+import io.flutter.plugin.common.MethodChannel
+
+class MainActivity : FlutterActivity() {
+    private var noticePlayer: MediaPlayer? = null
+
+    override fun configureFlutterEngine(flutterEngine: FlutterEngine) {
+        super.configureFlutterEngine(flutterEngine)
+        MethodChannel(flutterEngine.dartExecutor.binaryMessenger, "smoking_detector/audio")
+            .setMethodCallHandler { call, result ->
+                when (call.method) {
+                    "play" -> {
+                        stopNotice()
+                        try {
+                            val player = MediaPlayer()
+                            noticePlayer = player
+                            player.setAudioAttributes(AudioAttributes.Builder()
+                                .setUsage(AudioAttributes.USAGE_MEDIA)
+                                .setContentType(AudioAttributes.CONTENT_TYPE_SPEECH)
+                                .build())
+                            val asset = FlutterInjector.instance().flutterLoader()
+                                .getLookupKeyForAsset("SpongeBob.mp3")
+                            assets.openFd(asset).use { file ->
+                                player.setDataSource(file.fileDescriptor, file.startOffset, file.length)
+                            }
+                            player.setOnCompletionListener { stopNotice() }
+                            player.prepare()
+                            player.start()
+                            result.success(null)
+                        } catch (error: Exception) {
+                            stopNotice()
+                            result.error("audio_playback", error.toString(), null)
+                        }
+                    }
+                    "stop" -> {
+                        stopNotice()
+                        result.success(null)
+                    }
+                    else -> result.notImplemented()
+                }
+            }
+        MethodChannel(flutterEngine.dartExecutor.binaryMessenger, "smoking_detector/diagnostics")
+            .setMethodCallHandler { call, result ->
+                if (call.method != "snapshot") {
+                    result.notImplemented()
+                } else {
+                    try {
+                        result.success(cameraSnapshot())
+                    } catch (error: Exception) {
+                        result.error("diagnostic_snapshot", error.toString(), null)
+                    }
+                }
+            }
+    }
+
+    private fun stopNotice() {
+        noticePlayer?.release()
+        noticePlayer = null
+    }
+
+    override fun onStop() {
+        stopNotice()
+        super.onStop()
+    }
+
+    private fun findYolo(view: View): YOLOView? {
+        if (view is YOLOView) return view
+        if (view is ViewGroup) {
+            for (i in 0 until view.childCount) {
+                findYolo(view.getChildAt(i))?.let { return it }
+            }
+        }
+        return null
+    }
+
+    private fun readField(owner: Any, type: Class<*>, name: String): Any? =
+        type.getDeclaredField(name).apply { isAccessible = true }.get(owner)
+
+    private fun cameraSnapshot(): Map<String, Any?> {
+        val view = findYolo(window.decorView) ?: return mapOf("ready" to false)
+        val analysis = readField(view, YOLOView::class.java, "imageAnalysisUseCase") as? ImageAnalysis
+        val camera = readField(view, YOLOView::class.java, "camera") as? Camera
+        val predictor = readField(view, YOLOView::class.java, "predictor") as? BasePredictor
+        val model = predictor?.let {
+            readField(it, BasePredictor::class.java, "rtModel") as? InferenceModel
+        }
+        val resolution = analysis?.resolutionInfo
+        return mapOf(
+            "ready" to (predictor != null && camera != null && resolution != null),
+            "activityHasWindowFocus" to hasWindowFocus(),
+            "activityDestroyed" to isDestroyed,
+            "analysisBound" to (resolution != null),
+            "cameraPermission" to (checkSelfPermission(Manifest.permission.CAMERA) == PackageManager.PERMISSION_GRANTED),
+            "analysisResolution" to resolution?.resolution?.let { listOf(it.width, it.height) },
+            "analysisCropRect" to resolution?.cropRect?.let { listOf(it.left, it.top, it.right, it.bottom) },
+            "analysisOutputFormat" to analysis?.outputImageFormat?.let {
+                if (it == ImageAnalysis.OUTPUT_IMAGE_FORMAT_RGBA_8888) "RGBA_8888" else it.toString()
+            },
+            "analysisRotationDegrees" to resolution?.rotationDegrees,
+            "lastFrameRotationDegrees" to predictor?.cameraRotationDegrees,
+            "sensorRotationDegrees" to camera?.cameraInfo?.sensorRotationDegrees,
+            "displayRotation" to view.display?.rotation,
+            "viewSize" to listOf(view.width, view.height),
+            "frontCamera" to predictor?.isFrontCamera,
+            "accelerator" to model?.accelerator,
+            "inputDimsNHWC" to model?.inputDims?.toList(),
+            "inputUsesNchw" to model?.inputUsesNchw,
+            "outputDims" to model?.outputDims?.map { it.toList() },
+            "modelSize" to predictor?.inputSize?.let { listOf(it.width, it.height) },
+            "nativeConfidenceThreshold" to predictor?.CONFIDENCE_THRESHOLD,
+            "nativeIouThreshold" to predictor?.IOU_THRESHOLD,
+            "classNames" to predictor?.labels,
+        )
+    }
+}

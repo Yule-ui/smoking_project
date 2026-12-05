@@ -1,0 +1,21 @@
+name: smoking_detector
+description: "使用本地 YOLO 模型的实时吸烟检测。"
+publish_to: 'none'
+version: 0.1.0+1
+
+environment:
+  sdk: ^3.14.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  material_ui: ^1.11.1
+  ultralytics_yolo: 0.8.1
+
+dev_dependencies:
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/models/smoke_w8a32.tflite

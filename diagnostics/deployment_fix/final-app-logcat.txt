@@ -1,0 +1,52 @@
+--------- beginning of system
+D/ResourcesManagerExtImpl(29686): applyConfigurationToAppResourcesLocked app.getDisplayId() return callback.displayId:-1
+D/ResourcesManagerExtImpl(29686): applyConfigurationToAppResourcesLocked app.getDisplayId() return callback.displayId:0
+D/OplusInputMethodUtil(29686): init sDebug to false, init sDebugIme to false, init sAlwaysOn to false
+D/OplusInputMethodUtil(29686): updateDebugToClass InputMethodManager.DEBUG = false
+D/OplusInputMethodUtil(29686): updateDebugToClass ImeFocusController.DEBUG = false
+D/OplusInputMethodUtil(29686): updateDebugToClass InsetsController.DEBUG = false
+D/OplusInputMethodUtil(29686): updateDebugToClass BaseInputConnection.DEBUG = false
+D/ActivityThread(29686): ComponentInfo{com.smoking.smoking_detector/com.smoking.smoking_detector.MainActivity} checkFinished=false 2
+D/ResourcesManagerExtImpl(29686): applyConfigurationToAppResourcesLocked app.getDisplayId() return callback.displayId:0
+D/ResourcesManagerExtImpl(29686): applyConfigurationToAppResourcesLocked app.getDisplayId() return callback.displayId:0
+D/VRI[MainActivity](29686): relayoutWindow result, sizeChanged:true, surfaceControlChanged:true, transformHintChanged:false, mSurfaceSize:Point(1080, 2344), mLastSurfaceSize:Point(0, 0), mWidth:-1, mHeight:-1, requestedWidth:1080, requestedHeight:2344, transformHint:0, installOrientation:0, displayRotation:0, isSurfaceValid:true, attr.flag:-2122252032, tmpFrames:ClientWindowFrames{frame=[0,0][1080,2344] display=[0,0][1080,2344] parentFrame=[0,0][0,0]}, relayoutAsync:false, mSyncSeqId:0
+W/VRI[MainActivity](29686): updateBlastSurfaceIfNeeded, surfaceSize:Point(1080, 2344), lastSurfaceSize:Point(0, 0), format:-3, blastBufferQueue:null
+W/VRI[MainActivity](29686): handleResized, msg:, frameChanged:false, configChanged:false, displayChanged:false, attachedFrameChanged:false, compatScaleChanged:false, pendingDragResizing=false
+E/OplusCustomizeRestrictionManager(29686): sInstance is null, start a new sInstance
+E/ActivityThread(29686): Failed to find provider info for com.google.android.gms.fonts
+D/OplusInputMethodManagerInternal(29686): get inputMethodManager extension: com.android.internal.view.IInputMethodManager$Stub$Proxy@4b01ef6
+D/VRI[MainActivity](29686): relayoutWindow result, sizeChanged:false, surfaceControlChanged:true, transformHintChanged:false, mSurfaceSize:Point(1080, 2344), mLastSurfaceSize:Point(1080, 2344), mWidth:1080, mHeight:2344, requestedWidth:1080, requestedHeight:2344, transformHint:0, installOrientation:0, displayRotation:0, isSurfaceValid:false, attr.flag:-2122252032, tmpFrames:ClientWindowFrames{frame=[0,0][1080,2344] display=[0,0][1080,2344] parentFrame=[0,0][0,0]}, relayoutAsync:false, mSyncSeqId:0
+I/Quality (29686): MonitorInfo:com.smoking.smoking_detector,onCaptureStarted,CameraDeviceImpl.java_2280,91
+D/ActivityThread(29686): ComponentInfo{com.smoking.smoking_detector/com.smoking.smoking_detector.MainActivity} checkFinished=false 2
+D/ResourcesManagerExtImpl(29686): applyConfigurationToAppResourcesLocked app.getDisplayId() return callback.displayId:0
+D/ResourcesManagerExtImpl(29686): applyConfigurationToAppResourcesLocked app.getDisplayId() return callback.displayId:0
+D/VRI[MainActivity](29686): relayoutWindow result, sizeChanged:false, surfaceControlChanged:true, transformHintChanged:false, mSurfaceSize:Point(1080, 2344), mLastSurfaceSize:Point(1080, 2344), mWidth:1080, mHeight:2344, requestedWidth:1080, requestedHeight:2344, transformHint:0, installOrientation:0, displayRotation:0, isSurfaceValid:true, attr.flag:-2122252032, tmpFrames:ClientWindowFrames{frame=[0,0][1080,2344] display=[0,0][1080,2344] parentFrame=[0,0][0,0]}, relayoutAsync:false, mSyncSeqId:0
+W/VRI[MainActivity](29686): updateBlastSurfaceIfNeeded, surfaceSize:Point(1080, 2344), lastSurfaceSize:Point(1080, 2344), format:-3, blastBufferQueue:null
+--------- beginning of main
+D/CXCP    (29686): CXCP#createCaptureSession-0 - 55.121 ms
+D/CXCP    (29686): CaptureSessionState-4 Configured
+I/CXCP    (29686): Configured CaptureSessionState-4 in 55.399 ms
+D/CXCP    (29686): GraphProcessor(cameraGraph: CameraGraph-4) onGraphStarted
+D/CXCP    (29686): CameraGraph-4 state updated to GRAPH_STARTED
+D/CXCP    (29686): Updated current camera internal state to CombinedCameraState(state=OPEN, error=null)
+D/CXCP    (29686): Building CaptureRequest for Request(streams=[Stream-8, Stream-9], template=RequestTemplate(value=1))@783bde7
+D/CXCP    (29686): CXCP#createCaptureRequest-0 - 0.136 ms
+D/CXCP    (29686): GraphRequestProcessor-2 submitting Camera2CaptureSequence-2
+D/CXCP    (29686): CXCP#setRepeatingRequest-0 - 0.952 ms
+D/CXCP    (29686): GraphRequestProcessor-2 submitted Camera2CaptureSequence-2
+W/VRI[MainActivity](29686): handleResized abandoned!
+D/CXCP    (29686): CaptureSessionState-4 Ready
+D/CXCP    (29686): CaptureSessionState-4 Active
+D/StreamStateObserver(29686): Update Preview stream state to STREAMING
+D/CXCP    (29686): Camera access priorities have changed
+D/CXCP    (29686): Camera2CameraController(CameraGraph-4) (CameraId-0) camera status changed: CameraPrioritiesChanged
+D/CXCP    (29686): Camera2CameraController(CameraGraph-4): Not restarting. Controller state = zb@105bd39, last camera error = null, camera availability = CameraUnavailable(camera=CameraId-0), last camera priorities changed = TimestampNs(value=2352585674102910), current timestamp = TimestampNs(value=2352585674104448).
+D/OplusScrollToTopManager(29686): com.smoking.smoking_detector/com.smoking.smoking_detector.MainActivity,This com.android.internal.policy.DecorView{4a3d136 V.E...... R....... 0,0-1080,2344 aid=0 alpha=1.0 viewInfo = }[MainActivity] change focus to true
+D/ViewExtract(29686): [OplusViewExtractManager] OplusViewExtractManager init com.smoking.smoking_detector
+D/ViewExtract(29686): [OplusViewExtractManager] addViewExtractFlag: 10000001
+I/AssistStructure(29686): Flattened final assist data: 5524 bytes, containing 1 windows, 16 views
+I/moking_detector(29686): _Desupression native alloc gc_urgency: 70538 native bytes: 190318610
+I/moking_detector(29686): gc_priority_optimize set prio success0
+I/moking_detector(29686): gc_priority_optimize set prio success0
+I/moking_detector(29686): gc_priority_optimize set prio success0
+I/moking_detector(29686): gc_priority_optimize set prio success0

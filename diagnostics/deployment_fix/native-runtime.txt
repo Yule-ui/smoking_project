@@ -1,0 +1,2 @@
+I/flutter (31604): DEPLOY_NATIVE {"ready":true,"frontCamera":false,"accelerator":"GPU","analysisResolution":[640,480],"lastFrameRotationDegrees":90,"modelSize":[640,640],"nativeConfidenceThreshold":0.25,"nativeIouThreshold":0.699999988079071}
+I/flutter (32168): DEPLOY_NATIVE {"ready":true,"frontCamera":false,"accelerator":"GPU","analysisResolution":[640,480],"lastFrameRotationDegrees":90,"modelSize":[640,640],"nativeConfidenceThreshold":0.25,"nativeIouThreshold":0.699999988079071}
