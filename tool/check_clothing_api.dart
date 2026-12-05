@@ -16,6 +16,7 @@ Future<void> main() async {
   var finish = 'stop';
   var delay = Duration.zero;
   var requests = 0;
+  var expectedMime = 'image/png';
   server.listen((request) async {
     requests++;
     check(
@@ -28,7 +29,7 @@ Future<void> main() async {
     check(payload['thinking']['type'] == 'disabled', '未关闭思考模式');
     check(
       payload['messages'][1]['content'][1]['image_url']['url'] ==
-          'data:image/png;base64,AQID',
+          'data:$expectedMime;base64,AQID',
       '图片编码错误',
     );
     final responseContent = content;
@@ -71,6 +72,14 @@ Future<void> main() async {
   try {
     final result = await client.recognize(image, 'local-test');
     check(result.reminder == '穿蓝色衬衫的朋友，此处禁止吸烟，请配合。', '完整模板错误');
+    expectedMime = 'image/jpeg';
+    final jpeg = await client.recognize(
+      image,
+      'local-test',
+      mimeType: 'image/jpeg',
+    );
+    check(jpeg.reminder == result.reminder, '视频 JPEG 请求结果错误');
+    expectedMime = 'image/png';
     check(
       const ClothingResult('蓝色', '不确定').reminder == '穿蓝色上衣的朋友，此处禁止吸烟，请配合。',
       '颜色模板错误',

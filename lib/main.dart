@@ -7,6 +7,8 @@ import 'package:ultralytics_yolo/ultralytics_yolo.dart';
 
 import 'home_page.dart';
 import 'clothing_page.dart';
+import 'clothing_service.dart';
+import 'detection_vote.dart';
 
 Future<void> main() async {
   WidgetsFlutterBinding.ensureInitialized();
@@ -56,10 +58,21 @@ class DetectionPage extends StatefulWidget {
   State<DetectionPage> createState() => _DetectionPageState();
 }
 
-class _DetectionPageState extends State<DetectionPage> {
+class _DetectionPageState extends State<DetectionPage>
+    with WidgetsBindingObserver {
   static const _audio = MethodChannel('smoking_detector/audio');
   static const _display = MethodChannel('smoking_detector/display');
+  static const _vlm = MethodChannel('smoking_detector/vlm');
   final _controller = YOLOViewController();
+  final _vote = DetectionVote();
+  final _autoService = ClothingService();
+  bool _autoEnabled = false;
+  bool _autoBusy = false;
+  int _autoEpoch = 0;
+  String _autoStatus = '';
+  String _autoLastText = '';
+  DateTime? _cooldownUntil;
+  Timer? _cooldownTimer;
   bool _reported = false;
   bool _frontCamera = false;
   double _zoom = 1.0;
@@ -70,6 +83,7 @@ class _DetectionPageState extends State<DetectionPage> {
   @override
   void initState() {
     super.initState();
+    WidgetsBinding.instance.addObserver(this);
     unawaited(_display.invokeMethod<void>('fullscreen', true));
     _zoomSubscription = _controller.zoomEvents.listen((zoom) {
       if (mounted) setState(() => _zoom = zoom);
@@ -85,6 +99,8 @@ class _DetectionPageState extends State<DetectionPage> {
 
   @override
   void dispose() {
+    WidgetsBinding.instance.removeObserver(this);
+    _stopAuto(refresh: false);
     unawaited(_audio.invokeMethod<void>('stop'));
     unawaited(_display.invokeMethod<void>('fullscreen', false));
     _zoomSubscription?.cancel();
@@ -93,6 +109,7 @@ class _DetectionPageState extends State<DetectionPage> {
   }
 
   Future<void> _playNotice() async {
+    _stopAuto();
     try {
       await _audio.invokeMethod<void>('play');
     } on PlatformException {
@@ -104,6 +121,7 @@ class _DetectionPageState extends State<DetectionPage> {
 
   Future<void> _captureClothing() async {
     if (_capturing) return;
+    _stopAuto();
     setState(() => _capturing = true);
     try {
       await _audio.invokeMethod<void>('stop');
@@ -131,11 +149,13 @@ class _DetectionPageState extends State<DetectionPage> {
   }
 
   Future<void> _apiSettings() async {
+    _stopAuto();
     await showDeepSeekSettings(context);
     if (mounted) await _display.invokeMethod<void>('fullscreen', true);
   }
 
   Future<void> _switchCamera() async {
+    _stopAuto();
     await _controller.switchCamera();
     if (!mounted) return;
     setState(() {
@@ -173,6 +193,7 @@ class _DetectionPageState extends State<DetectionPage> {
     required double minimum,
     required double maximum,
   }) async {
+    _stopAuto();
     final input = TextEditingController(text: initial);
     final value = await showDialog<double>(
       context: context,
@@ -254,6 +275,188 @@ class _DetectionPageState extends State<DetectionPage> {
     }
   }
 
+  @override
+  void didChangeAppLifecycleState(AppLifecycleState state) {
+    if (state != AppLifecycleState.resumed) _stopAuto();
+  }
+
+  void _autoLog(String message) {
+    if (const bool.fromEnvironment('DEPLOY_CHECK')) {
+      debugPrint('AUTO_WARNING $message');
+    }
+  }
+
+  bool _currentAuto(int epoch) =>
+      mounted &&
+      _autoEnabled &&
+      _autoEpoch == epoch &&
+      (ModalRoute.of(context)?.isCurrent ?? false);
+
+  void _stopAuto({bool refresh = true}) {
+    if (!_autoEnabled && !_autoBusy) return;
+    _autoEpoch++;
+    _autoEnabled = false;
+    _autoBusy = false;
+    _autoService.cancel();
+    _cooldownTimer?.cancel();
+    _cooldownTimer = null;
+    _cooldownUntil = null;
+    _vote.reset();
+    unawaited(_vlm.invokeMethod<void>('stopSpeech'));
+    _autoLog('OFF');
+    if (refresh && mounted) setState(() => _autoStatus = '自动警告已关闭');
+  }
+
+  Future<void> _toggleAuto() async {
+    if (_autoEnabled) {
+      _stopAuto();
+      return;
+    }
+    try {
+      final key = await _vlm.invokeMethod<String>('getApiKey') ?? '';
+      if (!mounted || !(ModalRoute.of(context)?.isCurrent ?? false)) return;
+      if (key.isEmpty) {
+        setState(() => _autoStatus = '请先在 API 设置中保存 DeepSeek Key');
+        await _apiSettings();
+        return;
+      }
+      await _audio.invokeMethod<void>('stop');
+      if (!mounted || !(ModalRoute.of(context)?.isCurrent ?? false)) return;
+      _autoEpoch++;
+      _vote.reset();
+      setState(() {
+        _autoEnabled = true;
+        _autoLastText = '';
+        _autoStatus = '自动检测 0/10 帧 · 命中 0';
+      });
+      _autoLog('ON batch=10 minimumHits=5 cooldownSeconds=30');
+    } on PlatformException {
+      if (mounted) setState(() => _autoStatus = '读取 API 设置失败，请重新保存密钥');
+    }
+  }
+
+  void _onStream(Map<String, dynamic> data) {
+    // 插件启用 onStreamingData 后不会再调用 onResult，首帧诊断也从这里执行。
+    if (!_reported && const bool.fromEnvironment('DEPLOY_CHECK')) {
+      _checkOnce(const []);
+    }
+    if (!_autoEnabled ||
+        _autoBusy ||
+        _cooldownUntil != null ||
+        !(ModalRoute.of(context)?.isCurrent ?? false)) {
+      return;
+    }
+    final frame = data['frameNumber'];
+    final detections = data['detections'];
+    if (frame is! num || detections is! List) return;
+    final hit = detections.any(
+      (item) =>
+          item is Map &&
+          item['className'] == 'cigarette' &&
+          item['confidence'] is num &&
+          (item['confidence'] as num) >= _confidence,
+    );
+    final batch = _vote.add(frame.toInt(), hit);
+    if (batch == null) {
+      setState(
+        () => _autoStatus = '自动检测 ${_vote.frames}/10 帧 · 命中 ${_vote.hits}',
+      );
+      return;
+    }
+    _autoLog(
+      'BATCH first=${batch.firstFrame} last=${batch.lastFrame} total=10 hits=${batch.hits} trigger=${batch.shouldTrigger}',
+    );
+    if (!batch.shouldTrigger) {
+      setState(() => _autoStatus = '上一组 ${batch.hits}/10 命中 · 继续检测');
+      return;
+    }
+    setState(() {
+      _autoBusy = true;
+      _autoLastText = '';
+      _autoStatus = '命中 ${batch.hits}/10 帧 · 正在取帧';
+    });
+    unawaited(_runAuto(_autoEpoch));
+  }
+
+  Future<void> _runAuto(int epoch) async {
+    try {
+      final image = await _controller
+          .captureFrame(withOverlays: false)
+          .timeout(const Duration(seconds: 5));
+      if (!_currentAuto(epoch)) return;
+      if (image == null || image.isEmpty) throw const ClothingException('取帧失败');
+      final key = await _vlm.invokeMethod<String>('getApiKey') ?? '';
+      if (!_currentAuto(epoch)) return;
+      setState(() => _autoStatus = '正在上传并识别着装…');
+      _autoLog('UPLOAD bytes=${image.length}');
+      final result = await _autoService.recognize(
+        image,
+        key,
+        mimeType: 'image/jpeg',
+      );
+      if (!_currentAuto(epoch)) return;
+      _autoLog('RESULT color=${result.color} type=${result.type}');
+      setState(() {
+        _autoStatus = '正在语音警告…';
+        _autoLastText = result.reminder;
+      });
+      await _vlm
+          .invokeMethod<void>('speakAndWait', result.reminder)
+          .timeout(const Duration(seconds: 45));
+      if (!_currentAuto(epoch)) return;
+      _autoLog('SPEECH_DONE');
+      _beginCooldown(epoch);
+    } on ClothingException catch (error) {
+      if (_currentAuto(epoch)) {
+        setState(() => _autoLastText = error.message);
+        _autoLog('REQUEST_FAILED');
+        _beginCooldown(epoch);
+      }
+    } on PlatformException catch (error) {
+      if (_currentAuto(epoch)) {
+        setState(() => _autoLastText = error.message ?? '手机端操作失败');
+        _autoLog('NATIVE_FAILED');
+        _beginCooldown(epoch);
+      }
+    } catch (_) {
+      if (_currentAuto(epoch)) {
+        unawaited(_vlm.invokeMethod<void>('stopSpeech'));
+        setState(() => _autoLastText = '自动警告未完成，请检查网络或语音设置');
+        _autoLog('FAILED');
+        _beginCooldown(epoch);
+      }
+    }
+  }
+
+  void _beginCooldown(int epoch) {
+    _vote.reset();
+    _cooldownUntil = DateTime.now().add(const Duration(seconds: 30));
+    setState(() {
+      _autoBusy = false;
+      _autoStatus = '冷却 30 秒';
+    });
+    _autoLog('COOLDOWN_START seconds=30');
+    _cooldownTimer?.cancel();
+    _cooldownTimer = Timer.periodic(const Duration(seconds: 1), (timer) {
+      if (!_currentAuto(epoch)) {
+        timer.cancel();
+        return;
+      }
+      final seconds =
+          (_cooldownUntil!.difference(DateTime.now()).inMilliseconds / 1000)
+              .ceil();
+      if (seconds <= 0) {
+        timer.cancel();
+        _cooldownUntil = null;
+        _vote.reset();
+        setState(() => _autoStatus = '自动检测 0/10 帧 · 命中 0');
+        _autoLog('COOLDOWN_END');
+      } else {
+        setState(() => _autoStatus = '冷却 $seconds 秒');
+      }
+    });
+  }
+
   Widget _compactButton({
     required String tooltip,
     required Widget child,
@@ -288,6 +491,12 @@ class _DetectionPageState extends State<DetectionPage> {
             confidenceThreshold: _confidence,
             iouThreshold: 0.7,
             useGpu: true,
+            streamingConfig: const YOLOStreamingConfig(
+              includeClassifications: false,
+              includeProcessingTimeMs: false,
+              includeFps: false,
+            ),
+            onStreamingData: _onStream,
             onResult: const bool.fromEnvironment('DEPLOY_CHECK')
                 ? _checkOnce
                 : null,
@@ -354,11 +563,57 @@ class _DetectionPageState extends State<DetectionPage> {
                       onPressed: _apiSettings,
                       child: const Icon(Icons.settings_outlined, size: 20),
                     ),
+                    const SizedBox(width: 6),
+                    _compactButton(
+                      tooltip: '自动警告',
+                      onPressed: _toggleAuto,
+                      child: Text(
+                        _autoEnabled ? '自动开' : '自动关',
+                        style: TextStyle(
+                          fontSize: 13,
+                          color: _autoEnabled ? Colors.orangeAccent : null,
+                        ),
+                      ),
+                    ),
                   ],
                 ),
               ),
             ),
           ),
+          if (_autoStatus.isNotEmpty)
+            Positioned(
+              left: 8,
+              right: 8,
+              bottom: 8,
+              child: IgnorePointer(
+                child: Align(
+                  alignment: Alignment.bottomLeft,
+                  child: DecoratedBox(
+                    decoration: BoxDecoration(
+                      color: const Color(0xAA000000),
+                      borderRadius: BorderRadius.circular(6),
+                    ),
+                    child: Padding(
+                      padding: const EdgeInsets.symmetric(
+                        horizontal: 10,
+                        vertical: 5,
+                      ),
+                      child: Text(
+                        _autoLastText.isEmpty
+                            ? _autoStatus
+                            : '$_autoStatus\n$_autoLastText',
+                        maxLines: 3,
+                        overflow: TextOverflow.ellipsis,
+                        style: const TextStyle(
+                          fontSize: 13,
+                          color: Colors.white,
+                        ),
+                      ),
+                    ),
+                  ),
+                ),
+              ),
+            ),
         ],
       ),
     );

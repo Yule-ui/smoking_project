@@ -52,6 +52,10 @@ class MainActivity : FlutterActivity() {
                             stopNotice()
                             speech.speak(call.arguments as? String ?: "", result)
                         }
+                        "speakAndWait" -> {
+                            stopNotice()
+                            speech.speak(call.arguments as? String ?: "", result, true)
+                        }
                         "stopSpeech" -> { speech.stop(); result.success(null) }
                         else -> result.notImplemented()
                     }

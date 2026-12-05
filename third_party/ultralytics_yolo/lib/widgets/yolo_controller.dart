@@ -247,7 +247,8 @@ class YOLOViewController {
   /// `restartCamera()`.
   Future<void> resume() => _invoke('resume');
 
-  Future<Uint8List?> captureFrame() => _invoke<Uint8List>('captureFrame');
+  Future<Uint8List?> captureFrame({bool withOverlays = true}) =>
+      _invoke<Uint8List>('captureFrame', {'withOverlays': withOverlays});
 
   /// Routes a typed native event (`zoom`/`lens`/`focus`) to the matching stream.
   ///

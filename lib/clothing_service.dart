@@ -76,7 +76,11 @@ class ClothingService {
     : endpoint =
           endpoint ?? Uri.parse('https://api.deepseek.com/chat/completions');
 
-  Future<ClothingResult> recognize(Uint8List png, String apiKey) async {
+  Future<ClothingResult> recognize(
+    Uint8List image,
+    String apiKey, {
+    String mimeType = 'image/png',
+  }) async {
     if (apiKey.trim().isEmpty) {
       throw const ClothingException('请先在 API 设置中填写 DeepSeek API Key。');
     }
@@ -84,7 +88,12 @@ class ClothingService {
       ..connectionTimeout = const Duration(seconds: 15);
     _activeClient = client;
     try {
-      return await _request(client, png, apiKey.trim()).timeout(timeout);
+      return await _request(
+        client,
+        image,
+        apiKey.trim(),
+        mimeType,
+      ).timeout(timeout);
     } on TimeoutException {
       throw const ClothingException('识别超时，请检查网络后重试。');
     } on SocketException {
@@ -103,8 +112,9 @@ class ClothingService {
 
   Future<ClothingResult> _request(
     HttpClient client,
-    Uint8List png,
+    Uint8List image,
     String key,
+    String mimeType,
   ) async {
     final request = await client.postUrl(endpoint);
     request.followRedirects = false;
@@ -135,11 +145,11 @@ class ClothingService {
           {
             'role': 'user',
             'content': [
-              {'type': 'text', 'text': '识别这张目标人物裁剪图的上衣颜色和类型，输出约定 JSON。'},
+              {'type': 'text', 'text': '识别这张图片中唯一目标人物的上衣颜色和类型，输出约定 JSON。'},
               {
                 'type': 'image_url',
                 'image_url': {
-                  'url': 'data:image/png;base64,${base64Encode(png)}',
+                  'url': 'data:$mimeType;base64,${base64Encode(image)}',
                   'detail': 'original',
                 },
               },

@@ -471,7 +471,7 @@ class YOLOPlatformView(
                     result.success(null)
                 }
                 "captureFrame" -> {
-                    val imageData = yoloView.captureFrame()
+                    val imageData = yoloView.captureFrame(call.argument<Boolean>("withOverlays") ?: true)
                     if (imageData != null) {
                         result.success(imageData)
                     } else {
