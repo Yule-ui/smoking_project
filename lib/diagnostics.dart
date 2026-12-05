@@ -25,7 +25,7 @@ class SmokeDiagnostics {
   void start() {
     _clock.start();
     event('config', {
-      'model': 'assets/models/smoke_w8a32.tflite',
+      'model': 'assets/models/ours_1_w8a32.tflite',
       'confidenceThreshold': 0.25,
       'iouThreshold': 0.7,
       'requestedGpu': true,

@@ -8,6 +8,9 @@ import android.view.View
 import android.view.ViewGroup
 import androidx.camera.core.Camera
 import androidx.camera.core.ImageAnalysis
+import androidx.core.view.WindowCompat
+import androidx.core.view.WindowInsetsCompat
+import androidx.core.view.WindowInsetsControllerCompat
 import com.ultralytics.yolo.BasePredictor
 import com.ultralytics.yolo.InferenceModel
 import com.ultralytics.yolo.YOLOView
@@ -18,9 +21,30 @@ import io.flutter.plugin.common.MethodChannel
 
 class MainActivity : FlutterActivity() {
     private var noticePlayer: MediaPlayer? = null
+    private var detectionFullscreen = false
+
+    private fun applyFullscreen() {
+        val controller = WindowCompat.getInsetsController(window, window.decorView)
+        controller.systemBarsBehavior = WindowInsetsControllerCompat.BEHAVIOR_SHOW_TRANSIENT_BARS_BY_SWIPE
+        if (detectionFullscreen) controller.hide(WindowInsetsCompat.Type.systemBars())
+        else controller.show(WindowInsetsCompat.Type.systemBars())
+    }
+
+    override fun onWindowFocusChanged(hasFocus: Boolean) {
+        super.onWindowFocusChanged(hasFocus)
+        if (hasFocus) applyFullscreen()
+    }
 
     override fun configureFlutterEngine(flutterEngine: FlutterEngine) {
         super.configureFlutterEngine(flutterEngine)
+        MethodChannel(flutterEngine.dartExecutor.binaryMessenger, "smoking_detector/display")
+            .setMethodCallHandler { call, result ->
+                if (call.method == "fullscreen") {
+                    detectionFullscreen = call.arguments == true
+                    applyFullscreen()
+                    result.success(null)
+                } else result.notImplemented()
+            }
         MethodChannel(flutterEngine.dartExecutor.binaryMessenger, "smoking_detector/audio")
             .setMethodCallHandler { call, result ->
                 when (call.method) {

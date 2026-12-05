@@ -19,5 +19,5 @@ dev_dependencies:
 flutter:
   uses-material-design: true
   assets:
-    - assets/models/smoke_w8a32.tflite
+    - assets/models/ours_1_w8a32.tflite
     - SpongeBob.mp3

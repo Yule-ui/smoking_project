@@ -54,3 +54,4 @@ app.*.map.json
 .widget_preview/
 
 /yolo_world/
+/diagnostics/
