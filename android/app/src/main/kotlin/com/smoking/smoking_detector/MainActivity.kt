@@ -22,6 +22,8 @@ import io.flutter.plugin.common.MethodChannel
 class MainActivity : FlutterActivity() {
     private var noticePlayer: MediaPlayer? = null
     private var detectionFullscreen = false
+    private val speech by lazy { SpeechOutput(this) }
+    private val vlmSettings by lazy { VlmSettings(this) }
 
     private fun applyFullscreen() {
         val controller = WindowCompat.getInsetsController(window, window.decorView)
@@ -37,6 +39,26 @@ class MainActivity : FlutterActivity() {
 
     override fun configureFlutterEngine(flutterEngine: FlutterEngine) {
         super.configureFlutterEngine(flutterEngine)
+        MethodChannel(flutterEngine.dartExecutor.binaryMessenger, "smoking_detector/vlm")
+            .setMethodCallHandler { call, result ->
+                try {
+                    when (call.method) {
+                        "getApiKey" -> result.success(vlmSettings.read())
+                        "setApiKey" -> {
+                            vlmSettings.save(call.arguments as? String ?: "")
+                            result.success(null)
+                        }
+                        "speak" -> {
+                            stopNotice()
+                            speech.speak(call.arguments as? String ?: "", result)
+                        }
+                        "stopSpeech" -> { speech.stop(); result.success(null) }
+                        else -> result.notImplemented()
+                    }
+                } catch (error: Exception) {
+                    result.error("vlm_native", "手机端设置或语音操作失败，请重试", null)
+                }
+            }
         MethodChannel(flutterEngine.dartExecutor.binaryMessenger, "smoking_detector/display")
             .setMethodCallHandler { call, result ->
                 if (call.method == "fullscreen") {
@@ -49,6 +71,7 @@ class MainActivity : FlutterActivity() {
             .setMethodCallHandler { call, result ->
                 when (call.method) {
                     "play" -> {
+                        speech.stop()
                         stopNotice()
                         try {
                             val player = MediaPlayer()
@@ -99,7 +122,13 @@ class MainActivity : FlutterActivity() {
 
     override fun onStop() {
         stopNotice()
+        speech.stop()
         super.onStop()
+    }
+
+    override fun onDestroy() {
+        speech.close()
+        super.onDestroy()
     }
 
     private fun findYolo(view: View): YOLOView? {

@@ -6,6 +6,7 @@ import 'package:material_ui/material_ui.dart';
 import 'package:ultralytics_yolo/ultralytics_yolo.dart';
 
 import 'home_page.dart';
+import 'clothing_page.dart';
 
 Future<void> main() async {
   WidgetsFlutterBinding.ensureInitialized();
@@ -63,6 +64,7 @@ class _DetectionPageState extends State<DetectionPage> {
   bool _frontCamera = false;
   double _zoom = 1.0;
   double _confidence = 0.25;
+  bool _capturing = false;
   StreamSubscription<double>? _zoomSubscription;
 
   @override
@@ -98,6 +100,39 @@ class _DetectionPageState extends State<DetectionPage> {
       ScaffoldMessenger.of(context)
           .showSnackBar(const SnackBar(content: Text('语音播放失败，请重试')));
     }
+  }
+
+  Future<void> _captureClothing() async {
+    if (_capturing) return;
+    setState(() => _capturing = true);
+    try {
+      await _audio.invokeMethod<void>('stop');
+      final photo = await _controller
+          .capturePhoto(withOverlays: false)
+          .timeout(const Duration(seconds: 12));
+      if (!mounted) return;
+      if (photo == null || photo.isEmpty) {
+        throw StateError('未取得相机图片');
+      }
+      await Navigator.of(context).push(
+        MaterialPageRoute<void>(builder: (_) => ClothingPage(photo: photo)),
+      );
+    } catch (_) {
+      if (mounted) {
+        ScaffoldMessenger.of(context)
+            .showSnackBar(const SnackBar(content: Text('取图失败，请等待相机就绪后重试')));
+      }
+    } finally {
+      if (mounted) {
+        setState(() => _capturing = false);
+        await _display.invokeMethod<void>('fullscreen', true);
+      }
+    }
+  }
+
+  Future<void> _apiSettings() async {
+    await showDeepSeekSettings(context);
+    if (mounted) await _display.invokeMethod<void>('fullscreen', true);
   }
 
   Future<void> _switchCamera() async {
@@ -300,6 +335,24 @@ class _DetectionPageState extends State<DetectionPage> {
                       tooltip: '切换前后摄像头',
                       onPressed: _switchCamera,
                       child: const Icon(Icons.flip_camera_android, size: 20),
+                    ),
+                    const SizedBox(width: 6),
+                    _compactButton(
+                      tooltip: '着装取图',
+                      onPressed: _captureClothing,
+                      child: _capturing
+                          ? const SizedBox(
+                              width: 20,
+                              height: 20,
+                              child: CircularProgressIndicator(strokeWidth: 2),
+                            )
+                          : const Icon(Icons.add_a_photo_outlined, size: 20),
+                    ),
+                    const SizedBox(width: 6),
+                    _compactButton(
+                      tooltip: 'API 设置',
+                      onPressed: _apiSettings,
+                      child: const Icon(Icons.settings_outlined, size: 20),
                     ),
                   ],
                 ),
