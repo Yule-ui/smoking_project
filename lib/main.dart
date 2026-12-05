@@ -9,6 +9,7 @@ import 'home_page.dart';
 import 'clothing_page.dart';
 import 'clothing_service.dart';
 import 'detection_vote.dart';
+import 'smoke_signal.dart';
 
 Future<void> main() async {
   WidgetsFlutterBinding.ensureInitialized();
@@ -66,6 +67,11 @@ class _DetectionPageState extends State<DetectionPage>
   final _controller = YOLOViewController();
   final _vote = DetectionVote();
   final _autoService = ClothingService();
+  final _smokeService = SmokeService();
+  final _smokeGate = SmokeGate();
+  Timer? _smokeTimer;
+  int? _smokePollEpoch;
+  String _smokeError = '';
   bool _autoEnabled = false;
   bool _autoBusy = false;
   int _autoEpoch = 0;
@@ -298,6 +304,11 @@ class _DetectionPageState extends State<DetectionPage>
     _autoEnabled = false;
     _autoBusy = false;
     _autoService.cancel();
+    _smokeService.cancel();
+    _smokeTimer?.cancel();
+    _smokeTimer = null;
+    _smokeGate.invalidate();
+    _smokeError = '';
     _cooldownTimer?.cancel();
     _cooldownTimer = null;
     _cooldownUntil = null;
@@ -320,6 +331,10 @@ class _DetectionPageState extends State<DetectionPage>
         await _apiSettings();
         return;
       }
+      final handled = await _vlm.invokeMethod<String>('getHandledSmokeEvent');
+      if (!mounted || !(ModalRoute.of(context)?.isCurrent ?? false)) return;
+      _smokeGate.handledEventId = handled;
+      _smokeGate.invalidate();
       await _audio.invokeMethod<void>('stop');
       if (!mounted || !(ModalRoute.of(context)?.isCurrent ?? false)) return;
       _autoEpoch++;
@@ -327,11 +342,53 @@ class _DetectionPageState extends State<DetectionPage>
       setState(() {
         _autoEnabled = true;
         _autoLastText = '';
-        _autoStatus = '自动检测 0/10 帧 · 命中 0';
+        _smokeError = '连接中';
+        _autoStatus = '等待烟味与视频双条件';
       });
-      _autoLog('ON batch=10 minimumHits=5 cooldownSeconds=30');
+      final epoch = _autoEpoch;
+      _smokeTimer = Timer.periodic(
+        const Duration(seconds: 1),
+        (_) => unawaited(_pollSmoke(epoch)),
+      );
+      unawaited(_pollSmoke(epoch));
+      _autoLog(
+        'ON batch=10 minimumHits=5 cooldownSeconds=30 smokeRequired=true',
+      );
     } on PlatformException {
-      if (mounted) setState(() => _autoStatus = '读取 API 设置失败，请重新保存密钥');
+      if (mounted) setState(() => _autoStatus = '读取手机设置失败，请重新保存密钥');
+    }
+  }
+
+  String get _smokeStatus =>
+      _smokeError.isNotEmpty ? _smokeError : _smokeGate.status(DateTime.now());
+
+  Future<void> _pollSmoke(int epoch) async {
+    if (!_currentAuto(epoch) || _smokePollEpoch == epoch) return;
+    _smokePollEpoch = epoch;
+    final previous = _smokeStatus;
+    try {
+      final signal = await _smokeService.fetch();
+      if (!_currentAuto(epoch)) return;
+      final now = DateTime.now();
+      final before = _smokeGate.eligibleEvent(now);
+      _smokeGate.update(signal, now);
+      if (before != _smokeGate.eligibleEvent(now)) _vote.reset();
+      setState(() => _smokeError = '');
+    } on SmokeException catch (error) {
+      if (!_currentAuto(epoch)) return;
+      _smokeGate.invalidate();
+      _vote.reset();
+      setState(() => _smokeError = error.message);
+    } catch (_) {
+      if (!_currentAuto(epoch)) return;
+      _smokeGate.invalidate();
+      _vote.reset();
+      setState(() => _smokeError = '烟味接口不可用');
+    } finally {
+      if (_smokePollEpoch == epoch) _smokePollEpoch = null;
+      if (_currentAuto(epoch) && previous != _smokeStatus) {
+        _autoLog('NOSE status=$_smokeStatus');
+      }
     }
   }
 
@@ -344,6 +401,17 @@ class _DetectionPageState extends State<DetectionPage>
         _autoBusy ||
         _cooldownUntil != null ||
         !(ModalRoute.of(context)?.isCurrent ?? false)) {
+      return;
+    }
+    final smokeEvent = _smokeGate.eligibleEvent(DateTime.now());
+    if (smokeEvent == null) {
+      _vote.reset();
+      final status =
+          _smokeGate.reading?.detected == true &&
+              _smokeGate.reading?.eventId == _smokeGate.handledEventId
+          ? '等待新烟味事件'
+          : '等待有效烟味信号';
+      if (_autoStatus != status) setState(() => _autoStatus = status);
       return;
     }
     final frame = data['frameNumber'];
@@ -370,16 +438,23 @@ class _DetectionPageState extends State<DetectionPage>
       setState(() => _autoStatus = '上一组 ${batch.hits}/10 命中 · 继续检测');
       return;
     }
+    if (!_smokeGate.consume(smokeEvent, DateTime.now())) return;
     setState(() {
       _autoBusy = true;
       _autoLastText = '';
-      _autoStatus = '命中 ${batch.hits}/10 帧 · 正在取帧';
+      _autoStatus = '双条件满足 · 命中 ${batch.hits}/10 帧 · 正在取帧';
     });
-    unawaited(_runAuto(_autoEpoch));
+    unawaited(_runAuto(_autoEpoch, smokeEvent));
   }
 
-  Future<void> _runAuto(int epoch) async {
+  Future<void> _runAuto(int epoch, String smokeEvent) async {
     try {
+      // 先持久化已消费事件，避免重开自动模式或重启 APP 后重复上传同一事件。
+      await _vlm.invokeMethod<void>('setHandledSmokeEvent', smokeEvent);
+      if (!_currentAuto(epoch)) return;
+      if (!_smokeGate.active(smokeEvent, DateTime.now())) {
+        throw const SmokeException('烟味信号失效，本次不上传');
+      }
       final image = await _controller
           .captureFrame(withOverlays: false)
           .timeout(const Duration(seconds: 5));
@@ -387,8 +462,11 @@ class _DetectionPageState extends State<DetectionPage>
       if (image == null || image.isEmpty) throw const ClothingException('取帧失败');
       final key = await _vlm.invokeMethod<String>('getApiKey') ?? '';
       if (!_currentAuto(epoch)) return;
+      if (!_smokeGate.active(smokeEvent, DateTime.now())) {
+        throw const SmokeException('烟味信号失效，本次不上传');
+      }
       setState(() => _autoStatus = '正在上传并识别着装…');
-      _autoLog('UPLOAD bytes=${image.length}');
+      _autoLog('UPLOAD event=$smokeEvent bytes=${image.length}');
       final result = await _autoService.recognize(
         image,
         key,
@@ -406,6 +484,12 @@ class _DetectionPageState extends State<DetectionPage>
       if (!_currentAuto(epoch)) return;
       _autoLog('SPEECH_DONE');
       _beginCooldown(epoch);
+    } on SmokeException catch (error) {
+      if (_currentAuto(epoch)) {
+        setState(() => _autoLastText = error.message);
+        _autoLog('NOSE_EXPIRED');
+        _beginCooldown(epoch);
+      }
     } on ClothingException catch (error) {
       if (_currentAuto(epoch)) {
         setState(() => _autoLastText = error.message);
@@ -449,7 +533,7 @@ class _DetectionPageState extends State<DetectionPage>
         timer.cancel();
         _cooldownUntil = null;
         _vote.reset();
-        setState(() => _autoStatus = '自动检测 0/10 帧 · 命中 0');
+        setState(() => _autoStatus = '冷却结束 · 等待烟味与视频双条件');
         _autoLog('COOLDOWN_END');
       } else {
         setState(() => _autoStatus = '冷却 $seconds 秒');
@@ -600,8 +684,10 @@ class _DetectionPageState extends State<DetectionPage>
                       ),
                       child: Text(
                         _autoLastText.isEmpty
-                            ? _autoStatus
-                            : '$_autoStatus\n$_autoLastText',
+                            ? (_autoEnabled
+                                  ? '电子鼻：$_smokeStatus · $_autoStatus'
+                                  : _autoStatus)
+                            : '${_autoEnabled ? '电子鼻：$_smokeStatus · ' : ''}$_autoStatus\n$_autoLastText',
                         maxLines: 3,
                         overflow: TextOverflow.ellipsis,
                         style: const TextStyle(

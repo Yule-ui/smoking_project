@@ -15,6 +15,12 @@ class VlmSettings(context: Context) {
     private val preferences = context.getSharedPreferences("vlm_settings", Context.MODE_PRIVATE)
     private val alias = "smoking_detector_deepseek"
 
+    fun handledSmokeEvent(): String? = preferences.getString("handled_smoke_event", null)
+
+    fun saveHandledSmokeEvent(id: String) {
+        check(preferences.edit().putString("handled_smoke_event", id).commit())
+    }
+
     private fun key(): SecretKey {
         val store = KeyStore.getInstance("AndroidKeyStore").apply { load(null) }
         (store.getKey(alias, null) as? SecretKey)?.let { return it }

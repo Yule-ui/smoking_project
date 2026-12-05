@@ -44,6 +44,11 @@ class MainActivity : FlutterActivity() {
                 try {
                     when (call.method) {
                         "getApiKey" -> result.success(vlmSettings.read())
+                        "getHandledSmokeEvent" -> result.success(vlmSettings.handledSmokeEvent())
+                        "setHandledSmokeEvent" -> {
+                            vlmSettings.saveHandledSmokeEvent(call.arguments as String)
+                            result.success(null)
+                        }
                         "setApiKey" -> {
                             vlmSettings.save(call.arguments as? String ?: "")
                             result.success(null)
