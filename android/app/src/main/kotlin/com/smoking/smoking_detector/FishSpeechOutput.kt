@@ -48,7 +48,7 @@ class FishSpeechOutput(private val activity: Activity) {
                 request.setRequestProperty("Content-Type", "application/json")
                 request.setRequestProperty("model", "s3-pro")
                 val body = JSONObject().put("reference_id", VOICE_ID)
-                    .put("text", "[happy] $text").put("format", "mp3")
+                    .put("text", text).put("format", "mp3")
                     .put("latency", "balanced").toString().toByteArray(Charsets.UTF_8)
                 request.outputStream.use { it.write(body) }
                 val status = request.responseCode

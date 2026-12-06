@@ -486,7 +486,7 @@ class _DetectionPageState extends State<DetectionPage>
         _autoLastText = result.reminder;
       });
       await _vlm
-          .invokeMethod<void>('speakAndWait', result.reminder)
+          .invokeMethod<void>('speakAndWait', result.speechText)
           .timeout(const Duration(seconds: 90));
       if (!_currentAuto(epoch)) return;
       _autoLog('SPEECH_DONE');

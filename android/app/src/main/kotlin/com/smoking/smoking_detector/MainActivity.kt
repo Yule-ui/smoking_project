@@ -60,7 +60,7 @@ class MainActivity : FlutterActivity() {
                         }
                         "previewFish" -> {
                             stopNotice()
-                            speech.speak("穿白色衬衫的朋友，烟先歇一歇！这里禁止吸烟，给空气放个假嘛！", call.arguments as? String ?: "", result)
+                            speech.speak("[语气庄重而坚定] 穿白色衬衫的朋友，烟气害及旁人，有伤公共福祉。<emphasis>此处严禁吸烟</emphasis>，<forceful>请勿违规</forceful>，望您配合。", call.arguments as? String ?: "", result)
                         }
                         "speak" -> {
                             stopNotice()

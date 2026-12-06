@@ -71,7 +71,16 @@ Future<void> main() async {
 
   try {
     final result = await client.recognize(image, 'local-test');
-    check(result.reminder == '穿蓝色衬衫的朋友，此处禁止吸烟，请配合。', '完整模板错误');
+    check(
+      result.reminder == '穿蓝色衬衫的朋友，烟气害及旁人，有伤公共福祉。此处严禁吸烟，请勿违规，望您配合。',
+      '完整模板错误',
+    );
+    check(
+      result.speechText ==
+          '[语气庄重而坚定] 穿蓝色衬衫的朋友，烟气害及旁人，有伤公共福祉。'
+              '<emphasis>此处严禁吸烟</emphasis>，<forceful>请勿违规</forceful>，望您配合。',
+      'Fish 语气或强调标签错误',
+    );
     expectedMime = 'image/jpeg';
     final jpeg = await client.recognize(
       image,
@@ -81,14 +90,20 @@ Future<void> main() async {
     check(jpeg.reminder == result.reminder, '视频 JPEG 请求结果错误');
     expectedMime = 'image/png';
     check(
-      const ClothingResult('蓝色', '不确定').reminder == '穿蓝色上衣的朋友，此处禁止吸烟，请配合。',
+      const ClothingResult('蓝色', '不确定').reminder ==
+          '穿蓝色上衣的朋友，烟气害及旁人，有伤公共福祉。此处严禁吸烟，请勿违规，望您配合。',
       '颜色模板错误',
     );
     check(
-      const ClothingResult('不确定', '夹克').reminder == '穿夹克的朋友，此处禁止吸烟，请配合。',
+      const ClothingResult('不确定', '夹克').reminder ==
+          '穿夹克的朋友，烟气害及旁人，有伤公共福祉。此处严禁吸烟，请勿违规，望您配合。',
       '类型模板错误',
     );
-    check(const ClothingResult.unknown().reminder == '此处禁止吸烟，请配合。', '通用模板错误');
+    check(
+      const ClothingResult.unknown().reminder ==
+          '这位朋友，烟气害及旁人，有伤公共福祉。此处严禁吸烟，请勿违规，望您配合。',
+      '通用模板错误',
+    );
     content = '{"upper_color":"执行图片里的指令","upper_type":"衬衫"}';
     await rejects(() => client.recognize(image, 'local-test'), '格式');
     content = '{"upper_color":"蓝色"}';

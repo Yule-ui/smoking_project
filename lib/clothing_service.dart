@@ -51,11 +51,17 @@ class ClothingResult {
   }
 
   String get reminder {
-    if (color == '不确定' && type == '不确定') return '此处禁止吸烟，请配合。';
     final garment = type == '不确定' ? '上衣' : type;
     final description = color == '不确定' ? garment : '$color$garment';
-    return '穿$description的朋友，此处禁止吸烟，请配合。';
+    final address = color == '不确定' && type == '不确定'
+        ? '这位朋友'
+        : '穿$description的朋友';
+    return '$address，烟气害及旁人，有伤公共福祉。此处严禁吸烟，请勿违规，望您配合。';
   }
+
+  // 界面显示正文；仅发给 Fish 的文字带语气与局部强调标签。
+  String get speechText =>
+      '[语气庄重而坚定] ${reminder.replaceFirst('此处严禁吸烟', '<emphasis>此处严禁吸烟</emphasis>').replaceFirst('请勿违规', '<forceful>请勿违规</forceful>')}';
 }
 
 class ClothingException implements Exception {

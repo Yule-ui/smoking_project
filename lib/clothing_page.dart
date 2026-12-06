@@ -266,7 +266,7 @@ class _ClothingPageState extends State<ClothingPage> {
       _speechStatus = null;
     });
     try {
-      await _vlm.invokeMethod<void>('speak', _result!.reminder);
+      await _vlm.invokeMethod<void>('speak', _result!.speechText);
       if (mounted) setState(() => _speechStatus = '播报完成');
     } on PlatformException catch (error) {
       if (mounted) setState(() => _speechStatus = error.message ?? '语音播放失败');
