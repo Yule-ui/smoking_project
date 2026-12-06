@@ -331,6 +331,13 @@ class _DetectionPageState extends State<DetectionPage>
         await _apiSettings();
         return;
       }
+      final fishKey = await _vlm.invokeMethod<String>('getFishApiKey') ?? '';
+      if (!mounted || !(ModalRoute.of(context)?.isCurrent ?? false)) return;
+      if (fishKey.isEmpty) {
+        setState(() => _autoStatus = '请先在 API 设置中保存 Fish Audio Key');
+        await _apiSettings();
+        return;
+      }
       final handled = await _vlm.invokeMethod<String>('getHandledSmokeEvent');
       if (!mounted || !(ModalRoute.of(context)?.isCurrent ?? false)) return;
       _smokeGate.handledEventId = handled;
@@ -480,7 +487,7 @@ class _DetectionPageState extends State<DetectionPage>
       });
       await _vlm
           .invokeMethod<void>('speakAndWait', result.reminder)
-          .timeout(const Duration(seconds: 45));
+          .timeout(const Duration(seconds: 90));
       if (!_currentAuto(epoch)) return;
       _autoLog('SPEECH_DONE');
       _beginCooldown(epoch);

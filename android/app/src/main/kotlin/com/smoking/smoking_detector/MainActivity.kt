@@ -22,7 +22,7 @@ import io.flutter.plugin.common.MethodChannel
 class MainActivity : FlutterActivity() {
     private var noticePlayer: MediaPlayer? = null
     private var detectionFullscreen = false
-    private val speech by lazy { SpeechOutput(this) }
+    private val speech by lazy { FishSpeechOutput(this) }
     private val vlmSettings by lazy { VlmSettings(this) }
 
     private fun applyFullscreen() {
@@ -44,6 +44,11 @@ class MainActivity : FlutterActivity() {
                 try {
                     when (call.method) {
                         "getApiKey" -> result.success(vlmSettings.read())
+                        "getFishApiKey" -> result.success(vlmSettings.read("fish_secret"))
+                        "setFishApiKey" -> {
+                            vlmSettings.save(call.arguments as? String ?: "", "fish_secret")
+                            result.success(null)
+                        }
                         "getHandledSmokeEvent" -> result.success(vlmSettings.handledSmokeEvent())
                         "setHandledSmokeEvent" -> {
                             vlmSettings.saveHandledSmokeEvent(call.arguments as String)
@@ -53,13 +58,17 @@ class MainActivity : FlutterActivity() {
                             vlmSettings.save(call.arguments as? String ?: "")
                             result.success(null)
                         }
+                        "previewFish" -> {
+                            stopNotice()
+                            speech.speak("穿白色衬衫的朋友，烟先歇一歇！这里禁止吸烟，给空气放个假嘛！", call.arguments as? String ?: "", result)
+                        }
                         "speak" -> {
                             stopNotice()
-                            speech.speak(call.arguments as? String ?: "", result)
+                            speech.speak(call.arguments as? String ?: "", vlmSettings.read("fish_secret"), result)
                         }
                         "speakAndWait" -> {
                             stopNotice()
-                            speech.speak(call.arguments as? String ?: "", result, true)
+                            speech.speak(call.arguments as? String ?: "", vlmSettings.read("fish_secret"), result)
                         }
                         "stopSpeech" -> { speech.stop(); result.success(null) }
                         else -> result.notImplemented()

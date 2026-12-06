@@ -10,80 +10,114 @@ import 'clothing_service.dart';
 const _vlm = MethodChannel('smoking_detector/vlm');
 
 Future<void> showDeepSeekSettings(BuildContext context) async {
-  String key;
+  String key = '';
+  String fishKey = '';
   try {
     key = await _vlm.invokeMethod<String>('getApiKey') ?? '';
+    fishKey = await _vlm.invokeMethod<String>('getFishApiKey') ?? '';
   } on PlatformException {
-    key = '';
+    // 读取失败时允许用户重新填写。
   }
   if (!context.mounted) return;
   final input = TextEditingController(text: key);
+  final fishInput = TextEditingController(text: fishKey);
+  bool previewing = false;
+  String? status;
   await showDialog<void>(
     context: context,
-    builder: (context) => AlertDialog(
-      scrollable: true,
-      title: const Text('DeepSeek 设置'),
-      content: SizedBox(
-        width: 360,
-        child: Column(
-          mainAxisSize: MainAxisSize.min,
-          children: [
-            TextField(
-              controller: input,
-              obscureText: true,
-              autocorrect: false,
-              enableSuggestions: false,
-              decoration: const InputDecoration(
-                labelText: 'API Key',
-                hintText: '粘贴你的 DeepSeek API Key',
+    builder: (context) => StatefulBuilder(
+      builder: (context, update) => AlertDialog(
+        scrollable: true,
+        title: const Text('识别与语音设置'),
+        content: SizedBox(
+          width: 360,
+          child: Column(
+            mainAxisSize: MainAxisSize.min,
+            crossAxisAlignment: CrossAxisAlignment.start,
+            children: [
+              TextField(
+                controller: input,
+                obscureText: true,
+                autocorrect: false,
+                enableSuggestions: false,
+                decoration: const InputDecoration(
+                  labelText: 'DeepSeek API Key',
+                ),
               ),
-            ),
-            const SizedBox(height: 12),
-            const Text(
-              '模型：deepseek-flash\n密钥加密保存在本机；留空保存可清除。\n仅点击“上传识别”时发送框选图片。',
-            ),
-          ],
+              TextField(
+                controller: fishInput,
+                obscureText: true,
+                autocorrect: false,
+                enableSuggestions: false,
+                decoration: const InputDecoration(
+                  labelText: 'Fish Audio API Key',
+                ),
+              ),
+              const SizedBox(height: 12),
+              const Text(
+                '着装识别：deepseek-flash\n语音：Fish s3-pro · 指定音色\n'
+                '密钥加密保存在本机；留空保存可清除。\n'
+                '播报时将提醒文字发送至 Fish Audio。',
+              ),
+              if (status != null) Text(status!),
+            ],
+          ),
         ),
-      ),
-      actions: [
-        TextButton(
-          onPressed: () async {
-            try {
-              await _vlm.invokeMethod<void>('speak', '此处禁止吸烟，请配合。');
-            } on PlatformException catch (error) {
-              if (context.mounted) {
-                ScaffoldMessenger.of(context).showSnackBar(
-                  SnackBar(content: Text(error.message ?? '中文语音不可用')),
+        actions: [
+          TextButton(
+            onPressed: previewing
+                ? () async {
+                    await _vlm.invokeMethod<void>('stopSpeech');
+                  }
+                : () async {
+                    update(() {
+                      previewing = true;
+                      status = '正在合成并播放…';
+                    });
+                    try {
+                      // 直接试听当前输入，不必先保存；不打印密钥或接口原文。
+                      await _vlm.invokeMethod<void>(
+                        'previewFish',
+                        fishInput.text.trim(),
+                      );
+                      if (context.mounted) update(() => status = '试听播放完成');
+                    } on PlatformException catch (error) {
+                      if (context.mounted) {
+                        update(() => status = error.message ?? 'Fish 试听失败');
+                      }
+                    } finally {
+                      if (context.mounted) update(() => previewing = false);
+                    }
+                  },
+            child: Text(previewing ? '停止试听' : '试听 Fish 语音'),
+          ),
+          TextButton(
+            onPressed: () => Navigator.pop(context),
+            child: const Text('取消'),
+          ),
+          TextButton(
+            onPressed: () async {
+              try {
+                await _vlm.invokeMethod<void>('setApiKey', input.text.trim());
+                await _vlm.invokeMethod<void>(
+                  'setFishApiKey',
+                  fishInput.text.trim(),
                 );
+                if (context.mounted) Navigator.pop(context);
+              } on PlatformException {
+                if (context.mounted) update(() => status = '密钥保存失败，请重试');
               }
-            }
-          },
-          child: const Text('试听语音'),
-        ),
-        TextButton(
-          onPressed: () => Navigator.pop(context),
-          child: const Text('取消'),
-        ),
-        TextButton(
-          onPressed: () async {
-            try {
-              await _vlm.invokeMethod<void>('setApiKey', input.text.trim());
-              if (context.mounted) Navigator.pop(context);
-            } on PlatformException {
-              if (context.mounted) {
-                ScaffoldMessenger.of(context)
-                    .showSnackBar(const SnackBar(content: Text('密钥保存失败，请重试')));
-              }
-            }
-          },
-          child: const Text('保存'),
-        ),
-      ],
+            },
+            child: const Text('保存'),
+          ),
+        ],
+      ),
     ),
   );
+  await _vlm.invokeMethod<void>('stopSpeech');
   await Future<void>.delayed(const Duration(milliseconds: 250));
   input.dispose();
-  await _vlm.invokeMethod<void>('stopSpeech');
+  fishInput.dispose();
 }
 
 class ClothingPage extends StatefulWidget {
@@ -233,7 +267,7 @@ class _ClothingPageState extends State<ClothingPage> {
     });
     try {
       await _vlm.invokeMethod<void>('speak', _result!.reminder);
-      if (mounted) setState(() => _speechStatus = '已开始播报');
+      if (mounted) setState(() => _speechStatus = '播报完成');
     } on PlatformException catch (error) {
       if (mounted) setState(() => _speechStatus = error.message ?? '语音播放失败');
     } finally {

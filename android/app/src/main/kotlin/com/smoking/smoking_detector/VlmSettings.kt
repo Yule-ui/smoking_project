@@ -31,23 +31,23 @@ class VlmSettings(context: Context) {
         }.generateKey()
     }
 
-    fun read(): String {
-        val encrypted = preferences.getString("secret", null) ?: return ""
+    fun read(name: String = "secret"): String {
+        val encrypted = preferences.getString(name, null) ?: return ""
         val parts = encrypted.split(":")
         val cipher = Cipher.getInstance("AES/GCM/NoPadding")
         cipher.init(Cipher.DECRYPT_MODE, key(), GCMParameterSpec(128, Base64.decode(parts[0], Base64.NO_WRAP)))
         return String(cipher.doFinal(Base64.decode(parts[1], Base64.NO_WRAP)), Charsets.UTF_8)
     }
 
-    fun save(value: String) {
+    fun save(value: String, name: String = "secret") {
         if (value.isBlank()) {
-            preferences.edit().remove("secret").apply()
+            preferences.edit().remove(name).apply()
             return
         }
         val cipher = Cipher.getInstance("AES/GCM/NoPadding")
         cipher.init(Cipher.ENCRYPT_MODE, key())
         val encrypted = cipher.doFinal(value.toByteArray(Charsets.UTF_8))
-        preferences.edit().putString("secret",
+        preferences.edit().putString(name,
             Base64.encodeToString(cipher.iv, Base64.NO_WRAP) + ":" + Base64.encodeToString(encrypted, Base64.NO_WRAP)).apply()
     }
 }
